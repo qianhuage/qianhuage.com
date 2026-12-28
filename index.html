@@ -12,54 +12,34 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400&display=swap" rel="stylesheet">
   <link href="https://api.mapbox.com/mapbox-gl-js/v3.20.0/mapbox-gl.css" rel="stylesheet">
   <link rel="stylesheet" href="system.css?v=1">
-  <link rel="stylesheet" href="styles.css?v=console-4">
+  <link rel="stylesheet" href="styles.css?v=wheel-1">
 </head>
-<body class="console">
-  <header class="topbar">
-    <h1 class="name">Qianhua Ge</h1>
-    <button id="about-open" type="button">About</button>
-  </header>
+<body class="home">
+  <main id="stage" class="stage">
+    <div id="globe"></div>
 
-  <main class="console-main">
-    <section class="stage" aria-label="Globe">
-      <div id="globe"></div>
-      <svg id="ring" class="ring" aria-hidden="true"><g id="ring-ticks"></g><path id="ring-pointer"></path></svg>
-      <svg id="connector" class="connector" aria-hidden="true"><line></line></svg>
-      <article id="project" class="project" aria-live="polite" hidden>
-        <img id="project-image" alt="">
-        <div class="project-info">
-          <div>
-            <h2 id="project-title"></h2>
-            <p id="project-city" class="small muted"></p>
-          </div>
-          <a id="project-link" class="button" target="_blank" rel="noopener noreferrer">Visit</a>
-          <button id="project-close" class="button square" type="button" aria-label="Close project and return to globe">✕</button>
-        </div>
-      </article>
+    <section id="wheel" class="wheel" aria-label="Projects">
+      <button id="picture" class="picture" type="button"></button>
+      <div id="labels" class="labels"></div>
     </section>
 
-    <div class="dock">
-      <section class="panel" id="projects-panel" aria-labelledby="projects-title">
-        <header class="panel-head"><h2 id="projects-title">Projects</h2><span id="projects-count"></span></header>
-        <div id="projects" class="projects panel-body"></div>
-      </section>
-
-      <section class="panel" id="crossing-panel" aria-labelledby="crossing-title">
-        <header class="panel-head"><h2 id="crossing-title"><a href="pacificcrossing/index.html">Pacific crossing</a></h2><span aria-hidden="true">→</span></header>
-        <a class="crossing panel-body" href="pacificcrossing/index.html">
-          <img src="pacificcrossing/media/stern-under-sail.jpg" alt="Atalanta under sail on the open Pacific">
-          <span class="crossing-line"><span>Honolulu to Monterey</span><span>September 2026</span></span>
-        </a>
-      </section>
-
-      <section class="panel" id="index-panel" aria-labelledby="index-title">
-        <header class="panel-head"><h2 id="index-title"><a href="resources/index.html">Index</a></h2><span aria-hidden="true">→</span></header>
-        <div class="shelves panel-body">
-          <div class="shelf film"><a class="shelf-title" href="resources/index.html#watch">Film</a><ul id="shelf-watch"></ul></div>
-          <div class="shelf books"><a class="shelf-title" href="resources/index.html#books">Books</a><ul id="shelf-books"></ul></div>
+    <svg id="connector" class="connector" aria-hidden="true"><line></line></svg>
+    <article id="project" class="project" hidden>
+      <img id="project-image" alt="">
+      <div class="project-info">
+        <div>
+          <h2 id="project-title"></h2>
+          <p id="project-city" class="small muted"></p>
         </div>
-      </section>
-    </div>
+        <a id="project-link" class="button" target="_blank" rel="noopener noreferrer">Visit</a>
+        <button id="project-close" class="button square" type="button" aria-label="Close project and return to globe">✕</button>
+      </div>
+    </article>
+
+    <h1 class="corner top left">Qianhua Ge</h1>
+    <button id="about-open" class="corner top right" type="button">About</button>
+    <a id="crossing-link" class="corner bottom left" href="pacificcrossing/index.html">Pacific crossing</a>
+    <a class="corner bottom right" href="resources/index.html">Index</a>
   </main>
 
   <dialog id="about" class="about" aria-labelledby="about-title">
@@ -74,6 +54,6 @@
   </dialog>
 
   <script defer src="https://api.mapbox.com/mapbox-gl-js/v3.20.0/mapbox-gl.js"></script>
-  <script defer src="script.js?v=console-4"></script>
+  <script defer src="script.js?v=wheel-1"></script>
 </body>
 </html>

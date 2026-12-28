@@ -71,15 +71,4 @@ s = re.sub(r'Explore \d+ tools, articles, books, films, (?:games, )?and referenc
 s = re.sub(r'All \d+ entries are listed here', f'All {total} entries are listed here', s)
 s = re.sub(r'resources\.(css|js)\?v=[^" ]+', r'resources.\1?v=system-1', s)
 p.write_text(s)
-# The home page shows the first few covers of each shelf; very large files stay out.
-shelf = {}
-for kind in primary:
-    shelf[kind] = []
-    for r in items:
-        cover = artwork.get(r['url'], {}).get('path')
-        if r['format'] == kind and cover and (root / cover).stat().st_size < 300_000:
-            shelf[kind].append({'title': r['title'], 'by': r.get('author') or r.get('director') or r.get('creator'), 'url': r['url'], 'cover': cover})
-        if len(shelf[kind]) == 16:
-            break
-(root / 'shelf.json').write_text(json.dumps(shelf, ensure_ascii=False, indent=1))
 print(f'Rendered {total} resources; {counts["read"]} readings; {counts["watch"]} watch entries.')
