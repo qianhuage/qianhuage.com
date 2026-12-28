@@ -34,20 +34,18 @@ export function createSeaScore() {
   const section = document.createElement("section");
   section.className = "sea-score";
   section.id = "sea-score";
-  section.setAttribute("aria-labelledby", "sea-score-title");
+  section.setAttribute("aria-label", "Music from the waves");
   section.innerHTML = `
-    <div class="sea-score-heading"><h3 id="sea-score-title">a score for the water</h3><button class="sea-listen button" type="button" aria-pressed="false"><span aria-hidden="true">▶</span> Listen</button></div>
-    <p class="sea-score-intro">choose a sea. listen to its movement.</p>
-    <div class="sea-scenes tabs" role="group" aria-label="Choose a sea">${Object.entries(
+    <div class="sea-score-heading"><div class="sea-scenes tabs" role="group" aria-label="Choose a sea">${Object.entries(
       scenes,
     )
       .map(
         ([key, scene]) =>
           `<button type="button" class="sea-scene tab" data-scene="${key}" aria-pressed="${key === "blue"}" aria-label="${scene.name}">${scene.name}</button>`,
       )
-      .join("")}</div>
+      .join("")}</div><button class="sea-listen button" type="button" aria-pressed="false"><span aria-hidden="true">▶</span> Listen</button></div>
     <div class="sea-surface"><video muted playsinline loop preload="none" aria-label="Ocean footage used for the musical study"></video><canvas aria-hidden="true"></canvas><div class="sea-frame-footer"><span class="sea-note" aria-hidden="true">sound off</span></div></div>
-    <div class="sea-patch"><dl class="sea-signals" aria-label="How the picture becomes music">${signals.map(([key, label, mapping]) => `<div class="sea-signal" data-signal="${key}"><dt>${label}</dt><dd><span class="sea-result" data-value="${key}">—</span><span class="sea-bar" aria-hidden="true"><i></i></span><span class="sea-mapping">${mapping}</span></dd></div>`).join("")}</dl><canvas class="sea-patch-canvas" role="img" aria-label="Live signal patch: image differences, crest geometry and colour feed a smoothed state, then a note sequencer and stereo synthesizer. The output scope displays the generated sound."></canvas></div><p class="sea-score-status sr-only" role="status"></p>`;
+    <div class="sea-patch"><dl class="sea-signals" aria-label="How the picture becomes music">${signals.map(([key, label, mapping]) => `<div class="sea-signal" data-signal="${key}"><dt>${label}</dt><dd><span class="sea-result" data-value="${key}">—</span><span class="sea-bar" aria-hidden="true"><i></i></span><span class="sea-mapping">${mapping}</span></dd></div>`).join("")}</dl></div><p class="sea-score-status sr-only" role="status"></p>`;
   const film = section.querySelector("video");
   film.muted = true;
   const motionPreference = matchMedia("(prefers-reduced-motion: reduce)");
@@ -83,13 +81,8 @@ export function createSeaScore() {
     direction: 0,
   };
   const volume = 0.38;
-  let audio, master, bus, reverb, wet, limiter, scope, brushNoise;
+  let audio, master, bus, reverb, wet, limiter, brushNoise;
   const outputLevel = () => volume * (sceneKey === "blue" ? 0.95 : 0.42);
-  const scopeData = new Float32Array(512);
-  const patch = section.querySelector(".sea-patch-canvas"),
-    ink = patch.getContext("2d");
-  let patchWidth = 1,
-    patchHeight = 1;
   let playing = false,
     starting = false,
     visible = false;
@@ -387,10 +380,7 @@ export function createSeaScore() {
     reverb.connect(wet);
     wet.connect(limiter);
     limiter.connect(master);
-    scope = audio.createAnalyser();
-    scope.fftSize = 512;
-    master.connect(scope);
-    scope.connect(audio.destination);
+    master.connect(audio.destination);
     audio.addEventListener("statechange", () => {
       if (playing && audio.state !== "running")
         stop("Paused. Press Listen to return.");
@@ -797,7 +787,6 @@ export function createSeaScore() {
       stop("This scene could not load. Choose another sea.");
   });
   function draw() {
-    drawPatch();
     if (!context || width < 2) return;
     context.clearRect(0, 0, width, height);
     const colour = "#eeeeee",
@@ -907,173 +896,6 @@ export function createSeaScore() {
       context.stroke();
     }
   }
-  function drawPatch() {
-    if (!ink || patchWidth < 2) return;
-    const w = patchWidth,
-      h = patchHeight,
-      small = w < 440;
-    ink.clearRect(0, 0, w, h);
-    ink.fillStyle = "#262626";
-    for (let x = 16; x < w; x += 20)
-      for (let y = 10; y < h; y += 20) ink.fillRect(x, y, 1, 1);
-    const nodeWidth = Math.min(168, w * 0.3),
-      boxHeight = 46;
-    const top = 25,
-      middle = 108,
-      bottom = 198,
-      centre = w * 0.5;
-    const nodes = [
-      [
-        w * 0.18,
-        top,
-        small ? "frame Δ" : "frame difference",
-        motion.toFixed(3),
-      ],
-      [
-        centre,
-        top,
-        small ? "crest field" : "crest geometry",
-        spacing.toFixed(1) + " px",
-      ],
-      [
-        w * 0.82,
-        top,
-        small ? "colour" : "colour vector",
-        sampleColour.join(small ? "·" : " / "),
-      ],
-      [centre, middle, "state memory", "0.76x + 0.24u"],
-      [
-        w * 0.28,
-        bottom,
-        small ? "sequence" : "note sequencer",
-        pitchName(basePitch()) + " · " + state.arrival.toFixed(1) + "s",
-      ],
-      [
-        w * 0.72,
-        bottom,
-        small ? "synthesis" : "voice / stereo",
-        String(ensembleSize()) + " voices",
-      ],
-    ];
-    function cable(x1, y1, x2, y2, index) {
-      ink.beginPath();
-      ink.moveTo(x1, y1);
-      const bend = (y1 + y2) / 2;
-      ink.bezierCurveTo(x1, bend, x2, bend, x2, y2);
-      ink.strokeStyle = "#555";
-      ink.lineWidth = 0.8;
-      ink.stroke();
-      if (playing) {
-        const t = (phase + index * 0.19) % 1,
-          u = 1 - t;
-        const x =
-            u * u * u * x1 +
-            3 * u * u * t * x1 +
-            3 * u * t * t * x2 +
-            t * t * t * x2,
-          y =
-            u * u * u * y1 +
-            3 * u * u * t * bend +
-            3 * u * t * t * bend +
-            t * t * t * y2;
-        ink.beginPath();
-        ink.arc(x, y, 1.7, 0, Math.PI * 2);
-        ink.fillStyle = "#eee";
-        ink.fill();
-      }
-    }
-    for (let i = 0; i < 3; i++)
-      cable(
-        nodes[i][0],
-        top + boxHeight,
-        centre + (i - 1) * nodeWidth * 0.3,
-        middle,
-        i,
-      );
-    cable(
-      centre - nodeWidth * 0.22,
-      middle + boxHeight,
-      nodes[4][0],
-      bottom,
-      3,
-    );
-    cable(
-      centre + nodeWidth * 0.22,
-      middle + boxHeight,
-      nodes[5][0],
-      bottom,
-      4,
-    );
-    cable(
-      nodes[4][0] + nodeWidth / 2,
-      bottom + 21,
-      nodes[5][0] - nodeWidth / 2,
-      bottom + 21,
-      5,
-    );
-    // The return connection visualizes the state retained by the smoothing filter.
-    const loopX = centre + nodeWidth * 0.86;
-    ink.beginPath();
-    ink.moveTo(centre + nodeWidth / 2, middle + 30);
-    ink.lineTo(loopX, middle + 30);
-    ink.lineTo(loopX, middle - 16);
-    ink.lineTo(centre + nodeWidth * 0.3, middle - 16);
-    ink.lineTo(centre + nodeWidth * 0.3, middle);
-    ink.strokeStyle = "#888";
-    ink.setLineDash([2, 4]);
-    ink.stroke();
-    ink.setLineDash([]);
-    nodes.forEach(([x, y, title, value], i) => {
-      ink.fillStyle = "#0c0c0c";
-      ink.fillRect(x - nodeWidth / 2, y, nodeWidth, boxHeight);
-      ink.strokeStyle = i === 3 ? "#aaa" : "#505050";
-      ink.strokeRect(
-        x - nodeWidth / 2 + 0.5,
-        y + 0.5,
-        nodeWidth - 1,
-        boxHeight - 1,
-      );
-      ink.textAlign = "center";
-      ink.fillStyle = "#eee";
-      ink.font = "13px Inter, sans-serif";
-      ink.fillText(title, x, y + 18, nodeWidth - 12);
-      ink.fillStyle = "#999";
-      ink.font = "13px Inter, sans-serif";
-      ink.fillText(value, x, y + 36, nodeWidth - 12);
-      ink.fillStyle = "#ddd";
-      for (const portY of [y, y + boxHeight]) {
-        ink.fillRect(x - 2, portY - 1, 4, 3);
-      }
-    });
-    const scopeY = 282,
-      scopeLeft = 22,
-      scopeRight = w - 22;
-    cable(nodes[5][0], bottom + boxHeight, nodes[5][0], scopeY - 8, 6);
-    ink.textAlign = "left";
-    ink.font = "13px Inter, sans-serif";
-    ink.fillStyle = "#999";
-    ink.fillText("sound", scopeLeft, scopeY - 9);
-    ink.textAlign = "right";
-    ink.beginPath();
-    ink.moveTo(scopeLeft, scopeY + 23);
-    ink.lineTo(scopeRight, scopeY + 23);
-    ink.strokeStyle = "#333";
-    ink.stroke();
-    if (scope && playing) scope.getFloatTimeDomainData(scopeData);
-    else scopeData.fill(0);
-    ink.beginPath();
-    for (let i = 0; i < scopeData.length; i++) {
-      const x =
-          scopeLeft + (i / (scopeData.length - 1)) * (scopeRight - scopeLeft),
-        y = scopeY + 23 - clamp(scopeData[i] * 1500, -22, 22);
-      if (i) ink.lineTo(x, y);
-      else ink.moveTo(x, y);
-    }
-    ink.strokeStyle = "#eee";
-    ink.lineWidth = 1;
-    ink.stroke();
-  }
-
   function animate(now) {
     frame = null;
     if (film.paused || !visible || document.hidden) return;
@@ -1113,16 +935,6 @@ export function createSeaScore() {
     context?.setTransform(dpr, 0, 0, dpr, 0, 0);
     draw();
   }).observe(canvas);
-  new ResizeObserver(() => {
-    const rect = patch.getBoundingClientRect();
-    patchWidth = rect.width;
-    patchHeight = rect.height;
-    const ratio = Math.min(devicePixelRatio || 1, 2);
-    patch.width = Math.round(patchWidth * ratio);
-    patch.height = Math.round(patchHeight * ratio);
-    ink?.setTransform(ratio, 0, 0, ratio, 0, 0);
-    drawPatch();
-  }).observe(patch);
   new IntersectionObserver(
     ([entry]) => {
       visible = entry.isIntersecting;

@@ -4,7 +4,7 @@ import { createCivilizationMap } from "./civilization.js?v=21";
 import { trackPoints, trackMeta } from "./track.js";
 import { createPassageReplay } from "./passage-replay.js?v=13";
 import { setupWeatherLayers } from "./weather-layers.js?v=14";
-import { createSeaScore } from "./sea-score.js?v=41";
+import { createSeaScore } from "./sea-score.js?v=42";
 createPassageReplay(document.querySelector("#passage-replay"));
 setupWeatherLayers();
 const $ = (selector) => document.querySelector(selector);
@@ -154,7 +154,7 @@ function closeMobileChart() {
   $("#chart-toggle").setAttribute("aria-expanded", "false");
   }
 async function buildJournal() {
-  const response = await fetch("./entries.json?v=52");
+  const response = await fetch("./entries.json?v=53");
   if (!response.ok) throw new Error("Could not load the journal");
   const manuscript = await response.json();
   const essayResponse = await fetch("./civilization-essay.json?v=22");
@@ -304,15 +304,14 @@ async function buildJournal() {
     chartLinks.forEach((link, i) =>
       link.setAttribute("aria-current", String(i === active)),
     );
-    if (innerWidth <= 700) {
-      const nav = $("#date-nav"),
-        link = dateLinks[index];
-      nav.scrollLeft +=
-        link.getBoundingClientRect().left -
-        nav.getBoundingClientRect().left -
-        nav.clientWidth / 2 +
-        link.clientWidth / 2;
-    }
+    // Keep the current date in sight where the line of dates is wider than its panel.
+    const nav = $("#date-nav"),
+      link = dateLinks[index];
+    nav.scrollLeft +=
+      link.getBoundingClientRect().left -
+      nav.getBoundingClientRect().left -
+      nav.clientWidth / 2 +
+      link.clientWidth / 2;
     $("#chart-day").textContent = `${entry.day} september`;
     $("#chart-place").textContent = entry.location.split("\n")[0];
     const fixIndex = dailyFixes[entry.day] ?? trackPoints.length - 1;

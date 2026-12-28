@@ -16,8 +16,7 @@ h1 { font: var(--type-xxl); letter-spacing: -.065em; }
 .passage { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); border-bottom: 1px solid var(--line); }
 .chart-panel { position: sticky; top: 0; align-self: start; height: 100svh; padding: var(--s5) var(--gutter); overflow: hidden auto; scrollbar-width: none; }
 .journal-writing { min-width: 0; border-left: 1px solid var(--line); }
-.chart-heading { font: var(--type-m); letter-spacing: 0; }
-.chart-wrap { margin: var(--s3) 0; }
+.chart-wrap { margin-bottom: var(--s3); }
 #passage-chart { display: block; width: 100%; overflow: hidden; }
 .port-dot { fill: var(--bg); stroke: var(--text); stroke-width: 1.5; }
 .port-labels, .replay-map-label, .replay-ports text { font-family: var(--font); font-size: calc(13px * var(--unit, 1.8)); }
@@ -28,8 +27,8 @@ h1 { font: var(--type-xxl); letter-spacing: -.065em; }
 #chart-place, #chart-fix { font: var(--type-s); color: var(--muted); }
 .chart-controls { display: flex; gap: var(--s1); }
 .mobile-chart-toggle { display: none; }
-.date-nav { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); padding: var(--s2) 0; border-block: 1px solid var(--line); }
-.date-nav a { display: grid; place-items: center; height: 32px; font: var(--type-s); color: var(--muted); }
+.date-nav { display: flex; padding: var(--s2) 0; border-block: 1px solid var(--line); overflow-x: auto; scrollbar-width: none; }
+.date-nav a { flex: 1 0 20px; display: grid; place-items: center; height: 32px; font: var(--type-s); color: var(--muted); }
 .date-nav a:hover { color: var(--text); }
 .date-nav a[aria-current="true"] { background: var(--text); color: var(--bg); }
 
@@ -109,10 +108,8 @@ h1 { font: var(--type-xxl); letter-spacing: -.065em; }
 
 /* ── A score for the water ── */
 .sea-score { max-width: none; margin-top: var(--s4); border: 1px solid var(--line); }
-.sea-score-heading { display: flex; align-items: center; justify-content: space-between; gap: var(--s2); padding: var(--s3) var(--s3) 0; }
+.sea-score-heading { display: flex; align-items: center; justify-content: space-between; gap: var(--s2); flex-wrap: wrap; padding: var(--s2) var(--s3); }
 .sea-listen[aria-pressed="true"] { background: var(--text); color: var(--bg); }
-.sea-score-intro { padding: var(--s1) var(--s3) var(--s2); color: var(--muted); }
-.sea-scenes { padding: 0 var(--s3); }
 .sea-surface { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: var(--surface); }
 .sea-surface video, .sea-surface canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
 .sea-surface canvas { pointer-events: none; }
@@ -123,7 +120,6 @@ h1 { font: var(--type-xxl); letter-spacing: -.065em; }
 .sea-bar { display: block; height: 2px; background: var(--line); }
 .sea-bar i { display: block; width: var(--signal, 30%); height: 100%; background: var(--text); transition: width .3s linear; }
 .sea-mapping { display: block; margin-top: var(--s1); }
-.sea-patch-canvas { display: block; width: 100%; height: 348px; border-top: 1px solid var(--line); }
 
 /* ── Close ── */
 .site-footer p { font: var(--type-xl); letter-spacing: -.03em; margin-bottom: var(--s5); }
@@ -152,13 +148,13 @@ dialog::backdrop { background: rgb(0 0 0 / .85); }
   html { scroll-padding-top: 147px; }
   .passage { display: block; }
   .chart-panel { z-index: 4; height: auto; padding: var(--s2) var(--gutter) 0; background: var(--bg); border-bottom: 1px solid var(--line); }
-  .chart-heading, .chart-wrap, #chart-fix { display: none; }
+  .chart-wrap, #chart-fix { display: none; }
   .chart-panel.map-open .chart-wrap { display: block; margin: 0 0 var(--s2); }
   .chart-panel.map-open #passage-chart { max-height: 30svh; }
   .chart-readout { padding: 0 0 var(--s2); border: 0; align-items: center; }
   #chart-day { margin: 0; }
   .mobile-chart-toggle { display: inline-flex; }
-  .date-nav { display: flex; padding: 0; border-bottom: 0; overflow-x: auto; scrollbar-width: none; }
+  .date-nav { padding: 0; border-bottom: 0; }
   .date-nav a { flex: 0 0 40px; height: 44px; }
   .journal-writing { border-left: 0; }
   .civilization-intro { grid-template-columns: minmax(0, 1fr); }
@@ -170,4 +166,5 @@ dialog::backdrop { background: rgb(0 0 0 / .85); }
   .atlas-dialog .civilization-atlas { height: auto; }
   .atlas-toolbar, .atlas-chapter-select, .atlas-reading, .passage-replay { padding-inline: var(--s2); }
   .sea-signals { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sea-frame-footer { inset: 0 0 auto; padding: var(--s2); background: none; }
 }

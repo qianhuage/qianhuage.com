@@ -1,15 +1,9 @@
-/* Index: covers for film, books and games; a plain list for everything else. */
+/* Index: one long page. Covers for books, film and games; a plain list for the rest. */
 html { scroll-behavior: smooth; }
 .index { padding: var(--s6) var(--gutter) var(--s4); }
-.index h1 { margin-bottom: var(--s3); }
-
-.toolbar { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: var(--s1); padding: var(--s2) 0; margin-bottom: var(--s3); background: var(--bg); border-bottom: 1px solid var(--line); }
-.categories { display: flex; flex-wrap: wrap; gap: 0 var(--s3); flex: 1; }
-.field input, .field select { height: var(--control); padding: 0 var(--s2); border: 1px solid var(--line); background: var(--bg); }
-.field input { width: 240px; }
-.field input::placeholder { color: var(--muted); }
-.field select { padding-inline: 12px; }
-.field :focus-visible { outline: 0; border-color: var(--text); }
+.index-section { padding-top: var(--s5); }
+.index-section + .index-section { margin-top: var(--s5); border-top: 1px solid var(--line); }
+.index-section h2 { margin-bottom: var(--s4); }
 
 /* List */
 .resource { border-bottom: 1px solid var(--line); }
@@ -18,8 +12,6 @@ html { scroll-behavior: smooth; }
 .resource-name { flex: 1; min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--s3); }
 .resource-title { font: var(--type-m); overflow-wrap: anywhere; }
 .resource-detail { display: flex; flex-direction: column; font: var(--type-s); line-height: 27px; color: var(--muted); overflow-wrap: anywhere; }
-.resource-type, .resource-cover, .resource-arrow { display: none; }
-.show-type .resource-type { display: block; width: 80px; font: var(--type-s); color: var(--muted); }
 .reading-links { display: flex; flex-wrap: wrap; gap: 0 var(--s2); padding-bottom: var(--s2); font: var(--type-s); color: var(--muted); }
 .reading-links a:hover { color: var(--text); }
 
@@ -42,16 +34,9 @@ html { scroll-behavior: smooth; }
 .cover-shelf .resource-detail { line-height: 1.5; }
 .cover-shelf .reading-links { padding: 0; }
 
-.empty-state { padding: var(--s5) 0; }
-.empty-state p { margin: var(--s2) 0 var(--s3); }
 .index footer { padding-top: var(--s5); }
 
 @media (max-width: 700px) {
-  .toolbar { flex-wrap: wrap; }
-  .categories { flex: 1 0 100%; }
-  .search { flex: 1; }
-  .field input { width: 100%; }
-  .field input, .field select { font-size: 16px; }
   .resource-name { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .resource-detail { line-height: 1.5; }
   .cover-shelf { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s3) var(--s2); }

@@ -21,16 +21,12 @@ const PROJECTS = [
   { id:'mundus',     title:'Mundus',         city:'Berkeley',       lat:37.8780, lng:-122.2600, img:'./images/work/mundus.webp',        link:null },
   { id:'collov',     title:'Collov',         city:'Redwood City',   lat:37.4870, lng:-122.2270, img:'./images/work/collov.webp',  link:'https://collov.ai/' },
   { id:'fabrique',   title:'Fabrique',       city:'New York City',  lat:40.7128, lng:-74.0060,   img:'./images/work/fabrique.webp', link:'https://fabrique.se/' },
-  { id:'flowgpt',    title:'FlowGPT',        city:'Washington',     lat:47.6062, lng:-122.3321, img:'./images/work/flowgpt.webp',         link:'https://flowgpt.com/' },
-  { id:'markitai',   title:'MarkitAI',       city:'Berkeley',       lat:37.8716, lng:-122.2727, img:'./images/work/markitai.webp',             link:null },
-  { id:'taormina',   title:'Taormina',       city:'Rome',           lat:41.9028, lng:12.4964,   img:'./images/work/taormina.webp',         link:null },
 ];
 
 const MAPBOX_TOKEN = 'pk.eyJ1IjoicWlhbmh1YSIsImEiOiJjbW5kdWIyNXQxaHA5MnBvdmZ3Y3NzbjhsIn0.nDjkQ8eb0S5MdldDa1dhKg';
 // Your Calendly event link, e.g. 'https://calendly.com/name/30min'. Empty hides the scheduler.
 const CALENDLY = '';
 const CITY = { zoom: 15.5, pitch: 60, duration: 3500 };
-const CROSSING = { lng: -140, lat: 30 };
 const COUNT = PROJECTS.length;
 
 const $ = id => document.getElementById(id);
@@ -41,7 +37,6 @@ const narrow = matchMedia('(max-width: 900px)');
 let map = null;
 let inCity = false;
 let flying = false;
-let peeking = false;   // pointing at the Pacific crossing link
 let arrival = null;    // pending moveend handler
 
 // ── Wheel ──
@@ -95,6 +90,8 @@ function measure() {
 }
 function placeLabels() {
   const step = 40;
+  // Labels fade out before the wheel runs into its own tail.
+  const edge = Math.min(1.25, (COUNT / 2 - .5) * step / shape.labels);
   labels.forEach(([name, city], i) => {
     const away = wrap(i - position, COUNT);
     let left, right, y, fade;
@@ -110,7 +107,7 @@ function placeLabels() {
       y = shape.y + Math.sin(angle) * shape.labels;
       right = shape.x + reach;
       left = shape.x - reach;
-      fade = Math.abs(angle) > 1.25 ? 0 : 1 - Math.abs(angle) / 1.25;
+      fade = Math.max(0, 1 - Math.abs(angle) / edge);
     }
     const near = Math.max(0, 1 - Math.abs(away));
     for (const [label, x] of [[name, right], [city, left]]) {
@@ -150,7 +147,7 @@ function turn(now = performance.now()) {
   placeLabels();
 
   // The globe follows the wheel.
-  const goal = peeking ? CROSSING : PROJECTS[current];
+  const goal = PROJECTS[current];
   const east = wrap(goal.lng - camera.lng, 360), north = goal.lat - camera.lat;
   const follow = reducedMotion.matches ? 1 : 1 - Math.exp(-4.5 * seconds);
   camera.lng += east * follow;
@@ -244,7 +241,6 @@ function travel(options, onArrival) {
 function openCity() {
   const project = PROJECTS[current];
   inCity = true;
-  peeking = false;
   stage.classList.add('in-city');
   const arrive = () => {
     $('project-title').textContent = project.title;
@@ -548,21 +544,6 @@ function startGlobe() {
     map.on('move', drawConnector);
     stage.classList.add('ready');
   });
-
-  import('./pacificcrossing/map-route.js?v=3').then(({ createCrossingMapRoute }) => {
-    createCrossingMapRoute({ map });
-    // The route stays faint until its link is pointed at.
-    const show = on => {
-      peeking = on && !narrow.matches && !inCity;
-      stage.classList.toggle('peeking', peeking);
-      if (map.getLayer('pacific-crossing-line')) map.setPaintProperty('pacific-crossing-line', 'line-opacity', peeking ? 1 : .3);
-      wake();
-    };
-    map.once('idle', () => show(false));
-    for (const [type, on] of [['pointerenter', true], ['focus', true], ['pointerleave', false], ['blur', false]]) {
-      $('crossing-link').addEventListener(type, () => show(on));
-    }
-  }).catch(error => console.error('Pacific Crossing route could not load:', error));
 }
 
 measure();

@@ -12,25 +12,19 @@ items = data['resources']
 artwork_path = root / 'covers.json'
 artwork = json.loads(artwork_path.read_text()) if artwork_path.exists() else {}
 counts = Counter(r['format'] for r in items)
-category_labels = {
-    'watch': 'Film',
+# One page, in this order.
+sections = {
     'books': 'Books',
     'read': 'Readings',
+    'watch': 'Film',
     'explore': 'Museum',
     'game': 'Games',
     'design': 'Design',
     'build': 'Tools',
 }
+shelves = {'books': 'cover-shelf', 'watch': 'cover-shelf watch-shelf', 'game': 'cover-shelf watch-shelf'}
 total = len(items)
-def tab(category, label):
-    return f'<button class="tab category" type="button" data-category="{category}" aria-pressed="false">{label}</button>'
-# Film and books lead; everything else sits behind "More".
-primary = ('watch', 'books')
-filters = ''.join(tab(c, category_labels[c]) for c in primary)
-filters += '<span id="other-categories" class="tabs" hidden>'
-filters += ''.join(tab(c, label) for c, label in category_labels.items() if c not in primary)
-filters += tab('all', 'Everything') + '</span><button id="more-categories" class="tab" type="button" aria-expanded="false" aria-controls="other-categories">More</button>'
-rows = []
+rows = {category: [] for category in sections}
 for i, r in enumerate(items, 1):
     domain = urlparse(r['url']).netloc.removeprefix('www.')
     if r['format'] == 'books':
@@ -51,24 +45,23 @@ for i, r in enumerate(items, 1):
     title = ' title="Details and viewing information"' if r['format'] == 'watch' else ''
     if r['format'] == 'game':
         title = ' title="Play game (opens in a new tab)"'
-    aliases = f' data-search-aliases="{e(" | ".join(r["aliases"]), quote=True)}"' if r.get('aliases') else ''
     language = f' lang="{e(r["title_language"], quote=True)}"' if r.get('title_language') else ''
     cover = ''
     if r['format'] in ('books', 'watch', 'game'):
         art = artwork.get(r['url'], {})
         image = f'<img src="{e(art["path"], quote=True)}" width="{art["width"]}" height="{art["height"]}" alt="" loading="lazy" decoding="async">' if art.get('path') else ''
         cover = f'<span class="resource-cover{" has-artwork" if image else ""}" aria-hidden="true"><span class="cover-placeholder"><span>{e(r["title"])}</span><span>{e(subtitle)}</span></span>{image}</span>'
-    rows.append(f'<li class="resource" data-category="{r["format"]}" data-date="{r["date"]}"{aliases}><a class="resource-link" href="{e(r["url"], quote=True)}"{title} target="_blank" rel="noopener noreferrer" aria-labelledby="resource-title-{i}" aria-describedby="resource-detail-{i}">{cover}<span class="resource-name"><span class="resource-title" id="resource-title-{i}"{language} dir="auto">{e(r["title"])}</span><span id="resource-detail-{i}" class="resource-detail"><span class="resource-domain">{e(subtitle)}</span>{note}<span class="sr-only"> (opens in a new tab)</span></span></span><span class="resource-type">{category_labels[r["format"]]}</span><span class="resource-arrow" aria-hidden="true">↗</span></a></li>')
+    rows[r['format']].append(f'<li class="resource"><a class="resource-link" href="{e(r["url"], quote=True)}"{title} target="_blank" rel="noopener noreferrer" aria-labelledby="resource-title-{i}" aria-describedby="resource-detail-{i}">{cover}<span class="resource-name"><span class="resource-title" id="resource-title-{i}"{language} dir="auto">{e(r["title"])}</span><span id="resource-detail-{i}" class="resource-detail"><span class="resource-domain">{e(subtitle)}</span>{note}<span class="sr-only"> (opens in a new tab)</span></span></span></a></li>')
     if r.get('reading_links'):
         links = ' '.join(f'<a href="{e(link["url"], quote=True)}" target="_blank" rel="noopener noreferrer">{e(link["label"])}<span class="sr-only"> — {e(r["title"])} (opens in a new tab)</span></a>' for link in r['reading_links'])
-        rows[-1] = rows[-1].removesuffix('</li>') + f'<div class="reading-links">{links}</div></li>'
+        rows[r['format']][-1] = rows[r['format']][-1].removesuffix('</li>') + f'<div class="reading-links">{links}</div></li>'
 p = root / 'index.html'
 s = p.read_text()
-s = re.sub(r'(<nav class="categories"[^>]*>).*?(</nav>)', lambda m: m[1] + filters + m[2], s, flags=re.S)
-s = re.sub(r'(<ul class="resource-list" id="resource-list">).*?(</ul>)', lambda m: m[1] + '\n'.join(rows) + m[2], s, flags=re.S)
-s = re.sub(r'(<p id="result-count"[^>]*>).*?</p>', lambda m: m[1] + f'{total} entries</p>', s)
+directory = '\n'.join(
+    f'<section id="{c}" class="index-section" aria-labelledby="{c}-title"><h2 id="{c}-title">{label}</h2><ul class="{shelves.get(c, "resource-list")}">' + '\n'.join(rows[c]) + '</ul></section>'
+    for c, label in sections.items())
+s = re.sub(r'(<div id="directory">).*?(</div><!-- /directory -->)', lambda m: m[1] + '\n' + directory + '\n' + m[2], s, flags=re.S)
 s = re.sub(r'Explore \d+ tools, articles, books, films, (?:games, )?and references\.', f'Explore {total} tools, articles, books, films, games, and references.', s)
-s = re.sub(r'All \d+ entries are listed here', f'All {total} entries are listed here', s)
-s = re.sub(r'resources\.(css|js)\?v=[^" ]+', r'resources.\1?v=system-1', s)
+s = re.sub(r'resources\.(css|js)\?v=[^" ]+', r'resources.\1?v=system-2', s)
 p.write_text(s)
 print(f'Rendered {total} resources; {counts["read"]} readings; {counts["watch"]} watch entries.')

@@ -86,15 +86,7 @@ watch
 
 open pacific
 
-on watch, the conversation turned to music. beyond the rail, a phrase kept forming and dispersing: several short crests, a long interval, then a darker fold travelling across the others. the sea offered no silence between events. deciding where a note began would already be an act of composition.
-
-parameterization begins with that decision. choose a sampling interval, a threshold for an event, a scale against which change becomes perceptible. crest spacing, surface relief, colour, direction: a continuous field reduced to a changing vector. map its components into onset density, pitch intervals, harmonic weight, timbre, stereo position. a cloud crosses the water and several dimensions move together. the score bends before another note has sounded.
-
-the earlier motion-capture patch in max gave an ambient symphony the dimensions of a hand. distance between joints, the velocity of an opening palm, a gesture held long enough to become a sustained tone. with the sea, the difficulty becomes ontological: what counts as a body here? a wave keeps its apparent identity while water passes through it. two crests merge; the tracker must decide whether something has continued, disappeared, or begun. every threshold quietly makes a claim about what exists.
-
-give the patch memory. let each incoming frame revise a state that still contains the previous ones; let that state alter the conditions under which the next event becomes audible. a long swell could gradually widen the harmonic range. repeated turbulence could accumulate voices, then leave them decaying through a calm. the mapping itself could evolve on a slower clock than the waves. a brief disturbance would pass through a system already changed by the afternoon.
-
-composition moves into the choice of constraints: how much history to retain, how readily to change, what must remain invariant for a phrase to be recognizable. the footage can loop; a system carrying its own history need never return to the same place. somewhere between the threshold and its revision, the sea acquires a temporary grammar. another crest arrives and puts it under pressure.
+trying to produce music from the waves.
 
 september 18
 
