@@ -13,13 +13,23 @@
   const categories = Array.from(document.querySelectorAll('.category'));
   const count = document.getElementById('result-count');
   const emptyState = document.getElementById('empty-state');
-  const exploreHint = document.getElementById('explore-hint');
+  const more = document.getElementById('more-categories');
+  const others = document.getElementById('other-categories');
   const requestedCategory = location.hash.slice(1);
   const initialCategory = ['browse', 'use'].includes(requestedCategory) ? 'design' : requestedCategory;
-  let category = categories.some(button => button.dataset.category === initialCategory) ? initialCategory : 'all';
+  let category = categories.some(button => button.dataset.category === initialCategory) ? initialCategory : 'watch';
+
+  function openMore(open) {
+    others.hidden = !open;
+    more.setAttribute('aria-expanded', String(open));
+    more.textContent = open ? 'Less' : 'More';
+  }
+  more.addEventListener('click', () => openMore(others.hidden));
+  openMore(Boolean(others.querySelector(`[data-category="${category}"]`)));
 
   function render() {
     list.classList.toggle('cover-shelf', ['books', 'watch', 'game'].includes(category));
+    list.classList.toggle('show-type', category === 'all');
     list.classList.toggle('watch-shelf', category === 'watch' || category === 'game');
     const terms = normalizeSearch(search.value.trim()).split(/\s+/).filter(Boolean);
     let visible = 0;
@@ -28,27 +38,19 @@
       entry.element.hidden = !matches;
       if (matches) visible++;
     }
-    let number = 0;
-    for (const element of list.children) {
-      if (!element.hidden) {
-        element.querySelector('.resource-number').textContent = String(++number).padStart(3, '0');
-      }
-    }
     for (const button of categories) {
       const active = button.dataset.category === category;
-      button.classList.toggle('active', active);
       button.setAttribute('aria-pressed', String(active));
     }
     count.textContent = `${visible} ${visible === 1 ? 'entry' : 'entries'}${visible < entries.length ? ` / ${entries.length} total` : ''}`;
     emptyState.hidden = visible !== 0;
-    exploreHint.hidden = ['watch', 'game', 'read'].includes(category);
   }
 
   search.addEventListener('input', render);
-  document.querySelector('.directory-toolbar').addEventListener('submit', event => event.preventDefault());
+  document.querySelector('.toolbar').addEventListener('submit', event => event.preventDefault());
   categories.forEach(button => button.addEventListener('click', () => {
     category = button.dataset.category;
-    history.replaceState(null, '', category === 'all' ? location.pathname + location.search : `#${category}`);
+    history.replaceState(null, '', `#${category}`);
     render();
   }));
   list.querySelectorAll('.resource-cover img').forEach(image => {
@@ -70,8 +72,6 @@
   });
   document.getElementById('clear-filters').addEventListener('click', () => {
     search.value = '';
-    category = 'all';
-    history.replaceState(null, '', location.pathname + location.search);
     render();
     search.focus();
   });

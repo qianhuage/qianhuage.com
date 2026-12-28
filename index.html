@@ -2,93 +2,95 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Qianhua Ge</title>
-  <meta name="theme-color" content="#000000">
+  <meta name="description" content="Qianhua Ge. Founder, investor, designer, engineer. Projects, a Pacific crossing, and an index of film and books.">
+  <meta name="theme-color" content="#060606">
   <link rel="icon" type="image/gif" href="favicon.gif">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=natural-image-1">
-</head>
-<body>
-
-  <!-- THREE.JS CONTAINER -->
-  <div id="globe-container"></div>
-
-
-  <!-- HUD -->
-  <div id="hud" class="hud">
-    <div class="hud-left">
-      <button class="hud-brand" id="hud-brand" type="button">Qianhua Ge</button>
-    </div>
-    <div class="hud-center">
-      <div class="hud-location" id="hud-location"></div>
-    </div>
-    <div class="hud-right">
-      <button class="hud-btn" id="btn-autopilot" type="button" title="Start project tour" aria-label="Start project tour" aria-pressed="false">
-        <span id="autopilot-icon" aria-hidden="true">▶</span>
-        <span id="autopilot-label">Tour</span>
-      </button>
-      <a class="hud-btn" href="resources/index.html">Index <span aria-hidden="true">↗</span></a>
-    </div>
-  </div>
-
-  <!-- LOCATION LIST (LEFT SIDEBAR) -->
-  <nav id="location-list" class="location-list">
-    <div class="location-list-header">Projects</div>
-    <div id="location-items" class="location-items"></div>
-  </nav>
-
-  <!-- SVG CONNECTOR LINE (marker → panel) -->
-  <svg id="panel-connector" class="panel-connector" width="100%" height="100%">
-    <line id="connector-line" x1="0" y1="0" x2="0" y2="0"/>
-  </svg>
-
-  <!-- PROJECT PANEL (FLOATING CARD) -->
-  <div id="project-panel" class="project-panel hidden">
-    <button id="panel-close" class="panel-close" type="button" title="Close project and return to globe" aria-label="Close project and return to globe">✕</button>
-    <div class="panel-image-wrap">
-      <img id="panel-image" src="" alt="">
-    </div>
-    <div class="panel-info">
-      <h2 id="panel-title" class="panel-title"></h2>
-      <p id="panel-city" class="panel-city"></p>
-      <a id="panel-link" class="panel-link" href="#" target="_blank" rel="noopener">Visit Project →</a>
-    </div>
-  </div>
-
-  <!-- BIO OVERLAY (hidden by default, toggled via QG brand) -->
-  <div id="bio-overlay" class="bio-overlay">
-    <div id="bio-panel" class="bio-panel">
-      <button id="bio-close" class="panel-close">✕</button>
-      <div class="bio-body">
-        <h2 class="bio-name">Qianhua Ge</h2>
-        <p class="bio-role">Founder · Investor · Designer · Engineer</p>
-        <div class="bio-text">
-          <p>Behind products used by millions.</p>
-          <p>Recognized by TechCrunch, Red Dot, IDA, iF, A'Design, EPDA, MUSE, AIGA, and NY Product Design Awards.</p>
-          <p>Clients across Asia, North America, and Europe.</p>
-          <p>LEED-accredited architect and ASA-certified sailor beyond tech.</p>
-        </div>
-        <a href="https://www.linkedin.com/in/qianhuage/" class="bio-email" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a href="https://www.instagram.com/geqianhua/" class="bio-email" target="_blank" rel="noopener noreferrer">Instagram</a>
-      </div>
-    </div>
-  </div>
-
-  <!-- FLIGHT INFO STRIP -->
-  <div id="flight-strip" class="flight-strip hidden">
-    <div class="strip-from" id="strip-from"></div>
-    <div class="strip-line">
-      <div class="strip-plane" id="strip-plane">✈</div>
-    </div>
-    <div class="strip-to" id="strip-to"></div>
-  </div>
-
-  <!-- MAPBOX GL JS -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400&display=swap" rel="stylesheet">
   <link href="https://api.mapbox.com/mapbox-gl-js/v3.20.0/mapbox-gl.css" rel="stylesheet">
-  <script src="https://api.mapbox.com/mapbox-gl-js/v3.20.0/mapbox-gl.js"></script>
-  <script defer src="script.js?v=opoplan-industrial-1"></script>
+  <link rel="stylesheet" href="system.css?v=1">
+  <link rel="stylesheet" href="styles.css?v=console-1">
+</head>
+<body class="console">
+  <header class="topbar">
+    <h1 class="name">Qianhua Ge</h1>
+    <button id="about-open" type="button">About</button>
+  </header>
+
+  <main class="console-main">
+    <section class="stage" aria-label="Globe">
+      <div id="globe"></div>
+      <svg id="ring" class="ring" aria-hidden="true"><g id="ring-ticks"></g><path id="ring-pointer"></path></svg>
+      <svg id="connector" class="connector" aria-hidden="true"><line></line></svg>
+      <article id="project" class="project" aria-live="polite" hidden>
+        <img id="project-image" alt="">
+        <div class="project-info">
+          <div>
+            <h2 id="project-title"></h2>
+            <p id="project-city" class="small muted"></p>
+          </div>
+          <a id="project-link" class="button" target="_blank" rel="noopener noreferrer">Visit</a>
+          <button id="project-close" class="button square" type="button" aria-label="Close project and return to globe">✕</button>
+        </div>
+      </article>
+    </section>
+
+    <div class="dock">
+      <section class="panel" id="projects-panel" aria-labelledby="projects-title">
+        <header class="panel-head"><h2 id="projects-title">Projects</h2><span id="projects-count"></span></header>
+        <div id="projects" class="projects panel-body"></div>
+      </section>
+
+      <section class="panel" id="crossing-panel" aria-labelledby="crossing-title">
+        <header class="panel-head"><h2 id="crossing-title"><a href="pacificcrossing/">Pacific crossing</a></h2><span aria-hidden="true">→</span></header>
+        <a class="crossing panel-body" href="pacificcrossing/" aria-label="Read the Pacific crossing journal, Honolulu to Monterey">
+          <svg id="crossing-chart" viewBox="90 125 575 275" aria-hidden="true">
+            <image href="pacificcrossing/coastline.svg" width="760" height="500" opacity=".7"/>
+            <path id="crossing-route"/>
+            <circle cx="152" cy="373" r="4"/><circle cx="601" cy="174" r="4"/>
+          </svg>
+          <dl id="crossing-stats" class="stats">
+            <div><dt>Honolulu to Monterey</dt><dd>Sept 2026</dd></div>
+            <div><dt>Nautical miles</dt><dd id="stat-distance">–</dd></div>
+            <div><dt>Days</dt><dd id="stat-days">–</dd></div>
+            <div><dt>Average knots</dt><dd id="stat-speed">–</dd></div>
+          </dl>
+        </a>
+      </section>
+
+      <section class="panel" id="index-panel" aria-labelledby="index-title">
+        <header class="panel-head"><h2 id="index-title"><a href="resources/index.html">Index</a></h2><span aria-hidden="true">→</span></header>
+        <div class="shelves panel-body">
+          <div class="shelf film"><a class="shelf-title" href="resources/index.html#watch">Film</a><ul id="shelf-watch"></ul></div>
+          <div class="shelf books"><a class="shelf-title" href="resources/index.html#books">Books</a><ul id="shelf-books"></ul></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <dialog id="about" class="about" aria-labelledby="about-title">
+    <button id="about-close" class="button square" type="button" aria-label="Close">✕</button>
+    <h2 id="about-title">Qianhua Ge</h2>
+    <p>Founder, investor, designer, engineer.</p>
+    <p>Behind products used by millions.</p>
+    <dl class="awards">
+      <div><dt>French Design Award</dt><dd>Gold, 2026</dd></div>
+      <div><dt>IDA</dt><dd>Gold and Bronze, 2026</dd></div>
+    </dl>
+    <p>Also recognized by TechCrunch, Red Dot, iF, <a href="https://competition.adesignaward.com/design.php?ID=164183" target="_blank" rel="noopener noreferrer">A’Design</a>, EPDA, MUSE, AIGA, and NY Product Design Awards.</p>
+    <p>Clients across Asia, North America, and Europe.</p>
+    <p>LEED-accredited architect and ASA-certified sailor beyond tech.</p>
+    <div class="about-links">
+      <a class="button" href="https://www.linkedin.com/in/qianhuage/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a class="button" href="https://www.instagram.com/geqianhua/" target="_blank" rel="noopener noreferrer">Instagram</a>
+    </div>
+    <p class="small muted">Map © <a href="https://www.mapbox.com/about/maps/" target="_blank" rel="noopener noreferrer">Mapbox</a> © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a></p>
+  </dialog>
+
+  <script defer src="https://api.mapbox.com/mapbox-gl-js/v3.20.0/mapbox-gl.js"></script>
+  <script defer src="script.js?v=console-1"></script>
 </body>
 </html>

@@ -9,21 +9,19 @@ export const passagePoints = trackPoints.filter(
 
 export function createPassageReplay(host) {
   if (!host || !passagePoints.length) return;
-  host.innerHTML = `<div class="replay-topline"><span>ATALANTA · PASSAGE ARCHIVE</span><span>13—29 SEPTEMBER 2026</span></div>
-    <svg class="replay-chart" viewBox="90 95 580 340" role="img" aria-labelledby="replay-title replay-description">
+  host.innerHTML = `<svg class="replay-chart" viewBox="90 95 580 340" role="img" aria-labelledby="replay-title replay-description">
       <title id="replay-title">September 13–29, Honolulu to Monterey</title>
       <desc id="replay-description">Archived GPS positions recorded by PredictWind. Use the time slider or play button to retrace the crossing. Dashed lines mark missing recordings.</desc>
-      <defs><pattern id="replay-grid" width="125" height="130" patternUnits="userSpaceOnUse"><path d="M125 0H0V130" fill="none" stroke="#97b5bb" stroke-opacity=".09" stroke-width=".6"/></pattern></defs>
+      <defs><pattern id="replay-grid" width="125" height="130" patternUnits="userSpaceOnUse"><path d="M125 0H0V130" fill="none" stroke="#f2f2f2" stroke-opacity=".09" stroke-width=".6"/></pattern></defs>
       <rect x="90" y="95" width="580" height="340" fill="url(#replay-grid)"/>
       <image href="./coastline.svg" width="760" height="500" opacity=".6"/>
       <g class="replay-map-label"><text x="100" y="126">40° N</text><text x="100" y="256">30° N</text><text x="100" y="386">20° N</text><text x="135" y="430">160° W</text><text x="385" y="430">140° W</text><text x="625" y="430">120° W</text></g>
-      <text class="replay-ocean" x="385" y="323" text-anchor="middle">NORTH PACIFIC</text>
       <path class="replay-route"/><path class="replay-gaps"/><path class="replay-traveled"/>
-      <g class="replay-ports"><circle cx="152" cy="373" r="3"/><text x="152" y="392">HONOLULU</text><circle cx="601" cy="174" r="3"/><text x="601" y="159" text-anchor="middle">MONTEREY</text></g>
-      <g class="replay-boat"><circle r="11" fill="#d4e8d6" opacity=".1"/><circle r="5" fill="none" stroke="#d9e9dc" stroke-opacity=".5"/><circle r="2.5" fill="#f0f5e9"/></g>
+      <g class="replay-ports"><circle cx="152" cy="373" r="3"/><text x="152" y="392">honolulu</text><circle cx="601" cy="174" r="3"/><text x="601" y="159" text-anchor="middle">monterey</text></g>
+      <g class="replay-boat"><circle r="11" fill="#f2f2f2" opacity=".1"/><circle r="5" fill="none" stroke="#f2f2f2" stroke-opacity=".5"/><circle r="2.5" fill="#f2f2f2"/></g>
     </svg>
-    <div class="replay-readout"><div><span class="replay-label">RECORDED FIX / UTC</span><output class="replay-date"></output></div><output class="replay-coordinates"></output></div>
-    <div class="replay-controls"><button class="replay-play" type="button" aria-label="Play passage replay" aria-pressed="false">▶</button><div class="replay-timeline"><label class="sr-only" for="passage-time">Passage date and time</label><input id="passage-time" type="range" step="1"/><div class="replay-range"><span>13 SEP</span><span>21 SEP</span><span>29 SEP</span></div></div></div>`;
+    <div class="replay-readout"><div><output class="replay-date"></output></div><output class="replay-coordinates"></output></div>
+    <div class="replay-controls"><button class="replay-play button square" type="button" aria-label="Play passage replay" aria-pressed="false">▶</button><div class="replay-timeline"><label class="sr-only" for="passage-time">Passage date and time</label><input id="passage-time" type="range" step="1"/><div class="replay-range"><span>13 september</span><span>21 september</span><span>29 september</span></div></div></div>`;
   const $ = (selector) => host.querySelector(selector);
   const projected = passagePoints.map(([lat, lon]) => [
     (lon + 170) * 12.5,
@@ -78,9 +76,9 @@ export function createPassageReplay(host) {
       "transform",
       `translate(${projected[low].join(" ")})`,
     );
-    $(".replay-date").textContent = formatter.format(timestamp * 1000);
+    $(".replay-date").textContent = `${formatter.format(timestamp * 1000)} UTC`;
     $(".replay-coordinates").textContent =
-      `${lat.toFixed(3)}° N · ${Math.abs(lon).toFixed(3)}° W`;
+      `${lat.toFixed(3)}° N, ${Math.abs(lon).toFixed(3)}° W`;
     slider.setAttribute(
       "aria-valuetext",
       `${formatter.format(timestamp * 1000)} UTC, last recorded position`,

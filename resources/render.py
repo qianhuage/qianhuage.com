@@ -13,18 +13,23 @@ artwork_path = root / 'covers.json'
 artwork = json.loads(artwork_path.read_text()) if artwork_path.exists() else {}
 counts = Counter(r['format'] for r in items)
 category_labels = {
-    'read': 'Readings',
+    'watch': 'Film',
     'books': 'Books',
-    'watch': 'Screen',
+    'read': 'Readings',
     'explore': 'Museum',
     'game': 'Games',
     'design': 'Design',
     'build': 'Tools',
 }
 total = len(items)
-filters = f'<button class="category active" type="button" data-category="all" aria-pressed="true"><span>All entries</span><span>{total}</span></button>'
-for category, label in category_labels.items():
-    filters += f'<button class="category" type="button" data-category="{category}" aria-pressed="false"><span>{label}</span><span>{counts[category]:02}</span></button>'
+def tab(category, label):
+    return f'<button class="tab category" type="button" data-category="{category}" aria-pressed="false">{label}</button>'
+# Film and books lead; everything else sits behind "More".
+primary = ('watch', 'books')
+filters = ''.join(tab(c, category_labels[c]) for c in primary)
+filters += '<span id="other-categories" class="tabs" hidden>'
+filters += ''.join(tab(c, label) for c, label in category_labels.items() if c not in primary)
+filters += tab('all', 'Everything') + '</span><button id="more-categories" class="tab" type="button" aria-expanded="false" aria-controls="other-categories">More</button>'
 rows = []
 for i, r in enumerate(items, 1):
     domain = urlparse(r['url']).netloc.removeprefix('www.')
@@ -53,7 +58,7 @@ for i, r in enumerate(items, 1):
         art = artwork.get(r['url'], {})
         image = f'<img src="{e(art["path"], quote=True)}" width="{art["width"]}" height="{art["height"]}" alt="" loading="lazy" decoding="async">' if art.get('path') else ''
         cover = f'<span class="resource-cover{" has-artwork" if image else ""}" aria-hidden="true"><span class="cover-placeholder"><span>{e(r["title"])}</span><span>{e(subtitle)}</span></span>{image}</span>'
-    rows.append(f'<li class="resource" data-category="{r["format"]}" data-date="{r["date"]}"{aliases}><a class="resource-link" href="{e(r["url"], quote=True)}"{title} target="_blank" rel="noopener noreferrer" aria-labelledby="resource-title-{i}" aria-describedby="resource-detail-{i}">{cover}<span class="resource-number" aria-hidden="true">{i:03}</span><span class="resource-name"><span class="resource-title" id="resource-title-{i}"{language} dir="auto">{e(r["title"])}</span><span id="resource-detail-{i}" class="resource-detail"><span class="resource-domain">{e(subtitle)}</span>{note}<span class="sr-only"> (opens in a new tab)</span></span></span><span class="resource-type">{category_labels[r["format"]]}</span><span class="resource-arrow" aria-hidden="true">↗</span></a></li>')
+    rows.append(f'<li class="resource" data-category="{r["format"]}" data-date="{r["date"]}"{aliases}><a class="resource-link" href="{e(r["url"], quote=True)}"{title} target="_blank" rel="noopener noreferrer" aria-labelledby="resource-title-{i}" aria-describedby="resource-detail-{i}">{cover}<span class="resource-name"><span class="resource-title" id="resource-title-{i}"{language} dir="auto">{e(r["title"])}</span><span id="resource-detail-{i}" class="resource-detail"><span class="resource-domain">{e(subtitle)}</span>{note}<span class="sr-only"> (opens in a new tab)</span></span></span><span class="resource-type">{category_labels[r["format"]]}</span><span class="resource-arrow" aria-hidden="true">↗</span></a></li>')
     if r.get('reading_links'):
         links = ' '.join(f'<a href="{e(link["url"], quote=True)}" target="_blank" rel="noopener noreferrer">{e(link["label"])}<span class="sr-only"> — {e(r["title"])} (opens in a new tab)</span></a>' for link in r['reading_links'])
         rows[-1] = rows[-1].removesuffix('</li>') + f'<div class="reading-links">{links}</div></li>'
@@ -61,10 +66,20 @@ p = root / 'index.html'
 s = p.read_text()
 s = re.sub(r'(<nav class="categories"[^>]*>).*?(</nav>)', lambda m: m[1] + filters + m[2], s, flags=re.S)
 s = re.sub(r'(<ul class="resource-list" id="resource-list">).*?(</ul>)', lambda m: m[1] + '\n'.join(rows) + m[2], s, flags=re.S)
-s = re.sub(r'(<span class="index-total">)\d+', lambda m: m[1] + str(total), s)
 s = re.sub(r'(<p id="result-count"[^>]*>).*?</p>', lambda m: m[1] + f'{total} entries</p>', s)
 s = re.sub(r'Explore \d+ tools, articles, books, films, (?:games, )?and references\.', f'Explore {total} tools, articles, books, films, games, and references.', s)
 s = re.sub(r'All \d+ entries are listed here', f'All {total} entries are listed here', s)
-s = re.sub(r'resources\.(css|js)\?v=[^" ]+', r'resources.\1?v=index-nouns-1', s)
+s = re.sub(r'resources\.(css|js)\?v=[^" ]+', r'resources.\1?v=system-1', s)
 p.write_text(s)
+# The home page shows the first few covers of each shelf; very large files stay out.
+shelf = {}
+for kind in primary:
+    shelf[kind] = []
+    for r in items:
+        cover = artwork.get(r['url'], {}).get('path')
+        if r['format'] == kind and cover and (root / cover).stat().st_size < 300_000:
+            shelf[kind].append({'title': r['title'], 'by': r.get('author') or r.get('director') or r.get('creator'), 'url': r['url'], 'cover': cover})
+        if len(shelf[kind]) == 16:
+            break
+(root / 'shelf.json').write_text(json.dumps(shelf, ensure_ascii=False, indent=1))
 print(f'Rendered {total} resources; {counts["read"]} readings; {counts["watch"]} watch entries.')

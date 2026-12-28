@@ -1,6 +1,6 @@
 import { trackPoints, trackMeta } from './track.js';
 
-export function createCrossingMapRoute({ map, mapboxgl, pauseRotation }) {
+export function createCrossingMapRoute({ map }) {
   const segments = [];
   let current = [];
   for (let i = 0; i < trackPoints.length; i++) {
@@ -25,16 +25,6 @@ export function createCrossingMapRoute({ map, mapboxgl, pauseRotation }) {
   map.on('style.load',install);
   if(map.isStyleLoaded())install();else map.once('load',install);
   map.on('click','pacific-crossing-hit',()=>location.assign('/pacificcrossing/'));
-  map.on('mouseenter','pacific-crossing-hit',()=>{map.getCanvas().style.cursor='pointer';pauseRotation();});
+  map.on('mouseenter','pacific-crossing-hit',()=>{map.getCanvas().style.cursor='pointer';});
   map.on('mouseleave','pacific-crossing-hit',()=>{map.getCanvas().style.cursor='';});
-  const label=document.createElement('a');
-  label.className='crossing-map-label';label.href='/pacificcrossing/';
-  label.setAttribute('aria-label','Explore Pacific Crossing, Honolulu to Monterey');
-  label.innerHTML='<span>PACIFIC CROSSING ↗</span><small>HONOLULU → MONTEREY</small>';
-  label.addEventListener('pointerenter',pauseRotation);label.addEventListener('focus',pauseRotation);
-  label.addEventListener('click',event=>event.stopPropagation());
-  const middle=trackPoints[Math.floor(trackPoints.length*.58)];
-  new mapboxgl.Marker({element:label,anchor:'bottom',offset:[0,-12]}).setLngLat([middle[1],middle[0]]).addTo(map);
-  const updateVisibility=()=>{label.hidden=map.getZoom()>7;};
-  map.on('zoom',updateVisibility);updateVisibility();
 }

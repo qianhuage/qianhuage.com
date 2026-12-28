@@ -15,7 +15,7 @@ export function createCivilizationMap(entry) {
     "aria-label",
     "Spatial atlas of a civilization of one",
   );
-  section.innerHTML = `<div class="atlas-toolbar"><div class="atlas-filters" aria-label="Explore a layer"><button type="button" data-layer="all" aria-pressed="true">overview</button><button type="button" data-layer="origins" aria-pressed="false">origins</button><button type="button" data-layer="institutions" aria-pressed="false">institutions</button><button type="button" data-layer="culture" aria-pressed="false">culture</button><button type="button" data-layer="tensions" aria-pressed="false">fault lines</button></div><button type="button" class="atlas-expand" aria-label="Expand civilization atlas">↗</button></div><div class="atlas-space"><canvas tabindex="0" role="img" aria-label="Rotatable three-dimensional network of civilization concepts and photographs. Drag to orbit. Selecting a point takes you to its passage in the essay."></canvas><div class="atlas-space-heading"><span class="atlas-node-count">12 CLUSTERS / 96 IDEAS</span></div><div class="atlas-tooltip" hidden></div><div class="atlas-camera"><button type="button" data-action="out" aria-label="Zoom out">−</button><button type="button" data-action="in" aria-label="Zoom in">+</button><button type="button" data-action="reset" aria-label="Reset atlas view">↺</button><button type="button" data-action="motion" aria-label="Pause atlas rotation" aria-pressed="true">Ⅱ</button></div><div class="atlas-hint">DRAG TO ORBIT <span>SELECT A POINT TO READ</span></div></div><div class="atlas-explorer"><label class="atlas-chapter-select">CHAPTER<select aria-label="Select essay chapter"></select></label><div class="atlas-reading" tabindex="0" role="region" aria-label="Complete A Civilization of One essay"></div></div>`;
+  section.innerHTML = `<div class="atlas-toolbar"><div class="atlas-filters tabs" aria-label="Explore a layer"><button type="button" class="tab" data-layer="all" aria-pressed="true">overview</button><button type="button" class="tab" data-layer="origins" aria-pressed="false">origins</button><button type="button" class="tab" data-layer="institutions" aria-pressed="false">institutions</button><button type="button" class="tab" data-layer="culture" aria-pressed="false">culture</button><button type="button" class="tab" data-layer="tensions" aria-pressed="false">fault lines</button></div><button type="button" class="atlas-expand button square" aria-label="Expand civilization atlas">↗</button></div><div class="atlas-space"><canvas tabindex="0" role="img" aria-label="Rotatable three-dimensional network of civilization concepts and photographs. Drag to orbit. Selecting a point takes you to its passage in the essay."></canvas><div class="atlas-tooltip" hidden></div><div class="atlas-camera"><button type="button" class="button square" data-action="out" aria-label="Zoom out">−</button><button type="button" class="button square" data-action="in" aria-label="Zoom in">+</button><button type="button" class="button square" data-action="reset" aria-label="Reset atlas view">↺</button><button type="button" class="button square" data-action="motion" aria-label="Pause atlas rotation" aria-pressed="true">Ⅱ</button></div><div class="atlas-hint">drag to orbit, select a point to read</div></div><div class="atlas-explorer"><label class="atlas-chapter-select"><select aria-label="Select essay chapter"></select></label><div class="atlas-reading" tabindex="0" role="region" aria-label="Complete A Civilization of One essay"></div></div>`;
   const canvas = section.querySelector("canvas"),
     ctx = canvas.getContext("2d");
   const select = section.querySelector("select"),
@@ -30,7 +30,7 @@ export function createCivilizationMap(entry) {
   chapters.forEach((chapter, i) => {
     const option = document.createElement("option");
     option.value = chapter.id;
-    option.textContent = `${String(i + 1).padStart(2, "0")} / ${chapter.title}`;
+    option.textContent = chapter.title;
     select.append(option);
     const article = document.createElement("section");
     article.className = "atlas-chapter";
@@ -84,10 +84,10 @@ export function createCivilizationMap(entry) {
     tensions: ["conflict", "apex", "question"],
   };
   const colors = {
-    origins: [153, 189, 210],
-    institutions: [184, 205, 186],
-    culture: [224, 192, 154],
-    tensions: [195, 166, 183],
+    origins: [242, 242, 242],
+    institutions: [242, 242, 242],
+    culture: [242, 242, 242],
+    tensions: [242, 242, 242],
   };
   const groupFor = (id) =>
     Object.keys(groups).find((g) => groups[g].includes(id));
@@ -204,7 +204,7 @@ export function createCivilizationMap(entry) {
       (v, i) => v + (targetFocus[i] - v) * (reduced.matches ? 1 : 0.08),
     );
     ctx.clearRect(0, 0, width, height);
-    ctx.fillStyle = "#05080a";
+    ctx.fillStyle = "#060606";
     ctx.fillRect(0, 0, width, height);
     const glow = ctx.createRadialGradient(
       width * 0.5,
@@ -214,13 +214,13 @@ export function createCivilizationMap(entry) {
       height * 0.5,
       width * 0.6,
     );
-    glow.addColorStop(0, "#12202a55");
-    glow.addColorStop(1, "#05080a00");
+    glow.addColorStop(0, "#1a1a1a55");
+    glow.addColorStop(1, "#06060600");
     ctx.fillStyle = glow;
     ctx.fillRect(0, 0, width, height);
     for (const point of dust) {
       const p = project(point);
-      ctx.fillStyle = `rgba(158,182,190,${Math.max(0.035, 0.2 - p.z / 2300)})`;
+      ctx.fillStyle = `rgba(151,151,151,${Math.max(0.035, 0.2 - p.z / 2300)})`;
       ctx.fillRect(p.x, p.y, 1, 1);
     }
     const projected = new Map(nodes.map((n) => [n.id, project(n.position)]));
@@ -233,7 +233,7 @@ export function createCivilizationMap(entry) {
       const active = a.group === activeGroup && b.group === activeGroup;
       const alpha =
         Math.min(opacity(a, pa), opacity(b, pb)) * (active ? 0.52 : 0.26);
-      ctx.strokeStyle = `rgba(${active ? "207,218,210" : "139,157,169"},${alpha})`;
+      ctx.strokeStyle = `rgba(${active ? "242,242,242" : "151,151,151"},${alpha})`;
       ctx.lineWidth = active ? 0.75 : 0.55;
       ctx.beginPath();
       ctx.moveTo(pa.x, pa.y);
@@ -278,7 +278,7 @@ export function createCivilizationMap(entry) {
         ctx.fillStyle = `rgb(${color})`;
         ctx.fillRect(p.x - size * 0.5, p.y - size * 0.36, size, size * 0.72);
       }
-      ctx.strokeStyle = selectedNode ? "#e1e8dc" : `rgba(${color},.5)`;
+      ctx.strokeStyle = selectedNode ? "#f2f2f2" : `rgba(${color},.5)`;
       ctx.lineWidth = selectedNode ? 1 : 0.5;
       ctx.strokeRect(p.x - size * 0.5, p.y - size * 0.36, size, size * 0.72);
       if (a > 0.25)
@@ -288,10 +288,10 @@ export function createCivilizationMap(entry) {
         (layer === "all" || groups[layer].includes(node.group))
       ) {
         const text = node.sub.toLowerCase(),
-          font = Math.max(8, Math.min(11, 10 * p.scale + 0.7));
-        ctx.font = `${font}px "Space Mono",monospace`;
+          font = 13;
+        ctx.font = `${font}px Inter, sans-serif`;
         const tw = ctx.measureText(text).width;
-        ctx.fillStyle = "rgba(5,8,10,.85)";
+        ctx.fillStyle = "rgba(6,6,6,.85)";
         ctx.fillRect(
           p.x - tw / 2 - 5,
           p.y + size * 0.36 + 5,
@@ -304,10 +304,6 @@ export function createCivilizationMap(entry) {
       }
       ctx.globalAlpha = 1;
     }
-    ctx.font = '8px "Space Mono",monospace';
-    ctx.fillStyle = "#768b9766";
-    ctx.textAlign = "left";
-    ctx.fillText(`DEPTH / ${zoom.toFixed(2)}×`, 18, height - 42);
     const moving = focused.some((v, i) => Math.abs(v - targetFocus[i]) > 0.1);
     if (visible && !document.hidden && (rotating || moving)) requestFrame();
   }
@@ -514,8 +510,9 @@ export function createCivilizationMap(entry) {
   dialog.setAttribute("aria-label", "Expanded civilization atlas");
   const close = document.createElement("button");
   close.type = "button";
-  close.className = "atlas-close";
-  close.textContent = "Close ×";
+  close.className = "atlas-close button square";
+  close.textContent = "✕";
+  close.setAttribute("aria-label", "Close expanded atlas");
   dialog.append(close);
   document.body.append(dialog);
   let marker;

@@ -23,11 +23,11 @@ const scenes = {
   },
 };
 const signals = [
-  ["arrival", "01", "Passing crests", "Rhythm"],
-  ["length", "02", "Crest spacing", "Pitch"],
-  ["height", "03", "Surface relief", "Layers"],
-  ["colour", "04", "Sea colour", "Instrument"],
-  ["direction", "05", "Surface drift", "Stereo"],
+  ["arrival", "Passing crests", "Rhythm"],
+  ["length", "Crest spacing", "Pitch"],
+  ["height", "Surface relief", "Layers"],
+  ["colour", "Sea colour", "Instrument"],
+  ["direction", "Surface drift", "Stereo"],
 ];
 
 export function createSeaScore() {
@@ -36,18 +36,18 @@ export function createSeaScore() {
   section.id = "sea-score";
   section.setAttribute("aria-labelledby", "sea-score-title");
   section.innerHTML = `
-    <div class="sea-score-heading"><div><span class="sea-score-eyebrow">MOTION → MUSIC</span><h3 id="sea-score-title">a score for the water.</h3></div><button class="sea-listen" type="button" aria-pressed="false"><span aria-hidden="true">▶</span> Listen</button></div>
+    <div class="sea-score-heading"><h3 id="sea-score-title">a score for the water</h3><button class="sea-listen button" type="button" aria-pressed="false"><span aria-hidden="true">▶</span> Listen</button></div>
     <p class="sea-score-intro">choose a sea. listen to its movement.</p>
-    <div class="sea-scenes" role="group" aria-label="Choose a sea">${Object.entries(
+    <div class="sea-scenes tabs" role="group" aria-label="Choose a sea">${Object.entries(
       scenes,
     )
       .map(
-        ([key, scene], i) =>
-          `<button type="button" class="sea-scene" data-scene="${key}" aria-pressed="${key === "blue"}" aria-label="${scene.name}"><span><small>0${i + 1}</small>${scene.name}<i aria-hidden="true">↗</i></span></button>`,
+        ([key, scene]) =>
+          `<button type="button" class="sea-scene tab" data-scene="${key}" aria-pressed="${key === "blue"}" aria-label="${scene.name}">${scene.name}</button>`,
       )
       .join("")}</div>
-    <div class="sea-surface"><video muted playsinline loop preload="none" aria-label="Ocean footage used for the musical study"></video><canvas aria-hidden="true"></canvas><div class="sea-frame-label"><span>READING THE SURFACE</span><span class="sea-frame-state">STILL FRAME</span></div><div class="sea-frame-footer"><span class="sea-scene-caption"></span><span class="sea-note" aria-hidden="true">sound off</span></div></div>
-    <div class="sea-patch"><div class="sea-patch-heading"><span>PATCH 01 / SEA → SIGNAL</span><span class="sea-patch-clock">FRAME 0000</span></div><dl class="sea-signals" aria-label="How the picture becomes music">${signals.map(([key, n, label, mapping]) => `<div class="sea-signal" data-signal="${key}"><dt><span>${n}</span>${label}</dt><dd><span class="sea-result" data-value="${key}">—</span><span class="sea-bar" aria-hidden="true"><i></i></span><span class="sea-mapping">↳ ${mapping}</span></dd></div>`).join("")}</dl><canvas class="sea-patch-canvas" role="img" aria-label="Live signal patch: image differences, crest geometry and colour feed a smoothed state, then a note sequencer and stereo synthesizer. The output scope displays the generated sound."></canvas></div><p class="sea-score-status" role="status"></p>`;
+    <div class="sea-surface"><video muted playsinline loop preload="none" aria-label="Ocean footage used for the musical study"></video><canvas aria-hidden="true"></canvas><div class="sea-frame-footer"><span class="sea-note" aria-hidden="true">sound off</span></div></div>
+    <div class="sea-patch"><dl class="sea-signals" aria-label="How the picture becomes music">${signals.map(([key, label, mapping]) => `<div class="sea-signal" data-signal="${key}"><dt>${label}</dt><dd><span class="sea-result" data-value="${key}">—</span><span class="sea-bar" aria-hidden="true"><i></i></span><span class="sea-mapping">${mapping}</span></dd></div>`).join("")}</dl><canvas class="sea-patch-canvas" role="img" aria-label="Live signal patch: image differences, crest geometry and colour feed a smoothed state, then a note sequencer and stereo synthesizer. The output scope displays the generated sound."></canvas></div><p class="sea-score-status sr-only" role="status"></p>`;
   const film = section.querySelector("video");
   film.muted = true;
   const motionPreference = matchMedia("(prefers-reduced-motion: reduce)");
@@ -72,8 +72,7 @@ export function createSeaScore() {
   const pixels = probe.getContext("2d", { willReadFrequently: true });
   const button = section.querySelector(".sea-listen"),
     status = section.querySelector(".sea-score-status");
-  const note = section.querySelector(".sea-note"),
-    frameState = section.querySelector(".sea-frame-state");
+  const note = section.querySelector(".sea-note");
   let sceneKey = "blue",
     generation = 0;
   let state = {
@@ -322,9 +321,6 @@ export function createSeaScore() {
       .forEach((el) =>
         el.setAttribute("aria-pressed", String(el.dataset.scene === key)),
       );
-    section.querySelector(".sea-scene-caption").textContent =
-      scenes[key].caption;
-    frameState.textContent = playing ? "LIVE FRAME" : "STILL FRAME";
     const source = `./media/${scenes[key].file}`;
     film.poster = source + ".jpg";
     film.src = source + ".mp4";
@@ -756,7 +752,6 @@ export function createSeaScore() {
     button.innerHTML = '<span aria-hidden="true">▶</span> Listen';
     button.setAttribute("aria-pressed", "false");
     section.dataset.playing = "false";
-    frameState.textContent = "STILL FRAME";
     status.textContent = message;
     draw();
   }
@@ -784,7 +779,6 @@ export function createSeaScore() {
       section.dataset.playing = "true";
       button.innerHTML = '<span aria-hidden="true">Ⅱ</span> Pause';
       button.setAttribute("aria-pressed", "true");
-      frameState.textContent = "LIVE FRAME";
       status.textContent = `Listening to ${scenes[sceneKey].name}.`;
       crest();
       wake();
@@ -796,11 +790,7 @@ export function createSeaScore() {
     analyse(film, false);
   });
   film.addEventListener("play", () => {
-    frameState.textContent = "LIVE FRAME";
     wake();
-  });
-  film.addEventListener("pause", () => {
-    frameState.textContent = "STILL FRAME";
   });
   film.addEventListener("error", () => {
     if (playing || starting)
@@ -811,8 +801,8 @@ export function createSeaScore() {
     if (!context || width < 2) return;
     context.clearRect(0, 0, width, height);
     const colour = "#eeeeee",
-      font = Math.max(8, Math.min(10, width / 78));
-    context.font = `${font}px monospace`;
+      font = 13;
+    context.font = `${font}px Inter, sans-serif`;
     context.lineJoin = "round";
     function line(points, alpha = 0.7, dashed = false) {
       context.beginPath();
@@ -846,7 +836,7 @@ export function createSeaScore() {
       0.45,
       true,
     );
-    label("01 / PULSE", 0.5, 0.33);
+    label("pulse", 0.5, 0.33);
     if (traces.length >= 2) {
       const a = traces[0][25][1],
         b = traces[1][25][1];
@@ -859,7 +849,7 @@ export function createSeaScore() {
         ],
         0.8,
       );
-      label("02 / SPACING", 0.73, (a + b) / 2);
+      label("spacing", 0.73, (a + b) / 2);
     }
     const ry = traces[1]?.[8]?.[1] || 0.6;
     line(
@@ -871,12 +861,12 @@ export function createSeaScore() {
       ],
       0.8,
     );
-    label("03 / RELIEF", 0.13, Math.min(0.88, ry + 0.1));
+    label("relief", 0.13, Math.min(0.88, ry + 0.1));
     context.fillStyle = "#bcbcbc";
     context.fillRect(width * 0.77, height * 0.83, 12, 12);
     context.strokeStyle = colour;
     context.strokeRect(width * 0.77, height * 0.83, 12, 12);
-    label("04 / COLOUR", 0.8, 0.85);
+    label("colour", 0.8, 0.85);
     const drift = state.direction / 70,
       ax = 0.3,
       ay = 0.86,
@@ -903,7 +893,7 @@ export function createSeaScore() {
       by * height - size * Math.sin(angle + 0.55),
     );
     context.stroke();
-    label("05 / DRIFT", 0.27, 0.95);
+    label("drift", 0.27, 0.95);
     if (glow > 0.02) {
       context.beginPath();
       context.arc(
@@ -926,8 +916,8 @@ export function createSeaScore() {
     ink.fillStyle = "#262626";
     for (let x = 16; x < w; x += 20)
       for (let y = 10; y < h; y += 20) ink.fillRect(x, y, 1, 1);
-    const nodeWidth = Math.min(152, w * 0.26),
-      boxHeight = 42;
+    const nodeWidth = Math.min(168, w * 0.3),
+      boxHeight = 46;
     const top = 25,
       middle = 108,
       bottom = 198,
@@ -1045,11 +1035,11 @@ export function createSeaScore() {
       );
       ink.textAlign = "center";
       ink.fillStyle = "#eee";
-      ink.font = `${small ? 9 : 10}px monospace`;
-      ink.fillText(title, x, y + 16);
+      ink.font = "13px Inter, sans-serif";
+      ink.fillText(title, x, y + 18, nodeWidth - 12);
       ink.fillStyle = "#999";
-      ink.font = `${small ? 8 : 9}px monospace`;
-      ink.fillText(value, x, y + 31);
+      ink.font = "13px Inter, sans-serif";
+      ink.fillText(value, x, y + 36, nodeWidth - 12);
       ink.fillStyle = "#ddd";
       for (const portY of [y, y + boxHeight]) {
         ink.fillRect(x - 2, portY - 1, 4, 3);
@@ -1060,11 +1050,10 @@ export function createSeaScore() {
       scopeRight = w - 22;
     cable(nodes[5][0], bottom + boxHeight, nodes[5][0], scopeY - 8, 6);
     ink.textAlign = "left";
-    ink.font = "8px monospace";
+    ink.font = "13px Inter, sans-serif";
     ink.fillStyle = "#999";
-    ink.fillText("AUDIO OUT", scopeLeft, scopeY - 9);
+    ink.fillText("sound", scopeLeft, scopeY - 9);
     ink.textAlign = "right";
-    ink.fillText(playing ? "L / R · LIVE" : "L / R", scopeRight, scopeY - 9);
     ink.beginPath();
     ink.moveTo(scopeLeft, scopeY + 23);
     ink.lineTo(scopeRight, scopeY + 23);
@@ -1083,8 +1072,6 @@ export function createSeaScore() {
     ink.strokeStyle = "#eee";
     ink.lineWidth = 1;
     ink.stroke();
-    section.querySelector(".sea-patch-clock").textContent =
-      `FRAME ${String(Math.floor(film.currentTime * 24) || 0).padStart(4, "0")}`;
   }
 
   function animate(now) {

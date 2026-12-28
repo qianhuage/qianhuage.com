@@ -1,10 +1,10 @@
 import { dayMedia, shoreMedia } from "./media.js?v=33";
 import { createJournalEquation } from "./journal-equations.js?v=1";
-import { createCivilizationMap } from "./civilization.js?v=20";
+import { createCivilizationMap } from "./civilization.js?v=21";
 import { trackPoints, trackMeta } from "./track.js";
-import { createPassageReplay } from "./passage-replay.js?v=12";
+import { createPassageReplay } from "./passage-replay.js?v=13";
 import { setupWeatherLayers } from "./weather-layers.js?v=14";
-import { createSeaScore } from "./sea-score.js?v=40";
+import { createSeaScore } from "./sea-score.js?v=41";
 createPassageReplay(document.querySelector("#passage-replay"));
 setupWeatherLayers();
 const $ = (selector) => document.querySelector(selector);
@@ -152,8 +152,7 @@ function closeMobileChart() {
   if (innerWidth > 700) return;
   $(".chart-panel").classList.remove("map-open");
   $("#chart-toggle").setAttribute("aria-expanded", "false");
-  $("#chart-toggle").textContent = "View chart ↗";
-}
+  }
 async function buildJournal() {
   const response = await fetch("./entries.json?v=52");
   if (!response.ok) throw new Error("Could not load the journal");
@@ -224,15 +223,13 @@ async function buildJournal() {
     article.className = "entry";
     article.id = `day-${entry.day}`;
     article.setAttribute("aria-labelledby", `title-${entry.day}`);
-    const top = document.createElement("div");
-    top.className = "entry-top";
-    top.innerHTML = `<span>SEPTEMBER ${entry.day}, 2026</span><span>LOG ${String(index + 1).padStart(2, "0")}</span>`;
+    // The chart panel carries the visible date and place; keep them for readers.
+    const top = document.createElement("p");
+    top.className = "sr-only";
+    top.textContent = `September ${entry.day}, 2026. ${entry.location}`;
     const title = document.createElement("h2");
     title.id = `title-${entry.day}`;
     title.textContent = entry.title;
-    const place = document.createElement("div");
-    place.className = "entry-location";
-    place.textContent = entry.location;
     const copy = document.createElement("div");
     copy.className = "entry-copy";
     if (entry.language) {
@@ -258,7 +255,7 @@ async function buildJournal() {
         if (panel) copy.append(panel);
       }
     });
-    article.append(top, title, place, copy);
+    article.append(top, title, copy);
     if (entry.day === 17) article.append(createSeaScore());
     if (dayMedia[entry.day]?.length)
       article.append(createDailyGallery(dayMedia[entry.day], entry.day));
@@ -289,13 +286,14 @@ async function buildJournal() {
     dot.setAttribute("fill", "transparent");
     const visibleDot = dot.cloneNode();
     visibleDot.setAttribute("r", "2");
-    visibleDot.setAttribute("fill", "#a9b6b5");
+    visibleDot.setAttribute("fill", "#979797");
     svgLink.addEventListener("click", closeMobileChart);
     svgLink.append(dot, visibleDot);
     $("#day-points").append(svgLink);
     chartLinks.push(svgLink);
   });
-  let active = -1;
+  let active = -1,
+    ashore = false;
   function setActive(index) {
     if (index === active) return;
     active = index;
@@ -315,21 +313,14 @@ async function buildJournal() {
         nav.clientWidth / 2 +
         link.clientWidth / 2;
     }
-    $("#entry-count").textContent =
-      `${String(index + 1).padStart(2, "0")} / ${entries.length}`;
     $("#chart-day").textContent = `${entry.day} september`;
     $("#chart-place").textContent = entry.location.split("\n")[0];
     const fixIndex = dailyFixes[entry.day] ?? trackPoints.length - 1;
     const fix = trackPoints[fixIndex];
     const distance = cumulative[fixIndex];
     const point = projected[fixIndex];
-    const fixDate = new Date((fix[2] - 10 * 3600) * 1000);
-    const fixTime = `${String(fixDate.getUTCHours()).padStart(2, "0")}:${String(fixDate.getUTCMinutes()).padStart(2, "0")}`;
     $("#chart-fix").textContent =
-      `${fix[0].toFixed(3)}° N · ${Math.abs(fix[1]).toFixed(3)}° W\nLAST FIX · ${fixTime} HST (UTC−10)`;
-    if (entry.day === 29)
-      $("#chart-fix").textContent =
-        `${fix[0].toFixed(3)}° N · ${Math.abs(fix[1]).toFixed(3)}° W\nARRIVAL FIX · 29 SEP 07:27 UTC`;
+      `${fix[0].toFixed(3)}° N, ${Math.abs(fix[1]).toFixed(3)}° W`;
     traveled.style.strokeDashoffset = String(length - distance);
     $("#vessel").setAttribute("transform", `translate(${point.x} ${point.y})`);
     $("#previous-day").disabled = index === 0;
@@ -345,6 +336,12 @@ async function buildJournal() {
       if (articles[i].getBoundingClientRect().top <= threshold) index = i;
     }
     setActive(index);
+    const coda = $("#homeward").getBoundingClientRect().top <= threshold;
+    if (coda === ashore) return;
+    ashore = coda;
+    $("#chart-day").textContent = coda ? "2 october" : `${entries[index].day} september`;
+    $("#chart-place").textContent = coda ? "after landfall" : entries[index].location.split("\n")[0];
+    $("#chart-fix").hidden = coda;
   }
   let pending = false;
   window.addEventListener(
@@ -386,6 +383,13 @@ async function buildJournal() {
       ?.scrollIntoView({ behavior: "instant" });
   updateFromScroll();
 }
+// Chart labels stay at the shared small size however far the drawing is scaled.
+for (const chart of document.querySelectorAll("#passage-chart, .replay-chart"))
+  new ResizeObserver(() => {
+    const scale = chart.getScreenCTM()?.a;
+    if (scale) chart.style.setProperty("--unit", 1 / scale);
+  }).observe(chart);
+
 buildJournal().catch(() => {
   $("#entries").innerHTML =
     '<p class="loading-note">The logbook could not open. <a href="./journal.txt">Read the complete journal →</a></p>';
@@ -394,7 +398,6 @@ buildJournal().catch(() => {
 $("#chart-toggle").addEventListener("click", () => {
   const expanded = $(".chart-panel").classList.toggle("map-open");
   $("#chart-toggle").setAttribute("aria-expanded", String(expanded));
-  $("#chart-toggle").textContent = expanded ? "Hide chart ↙" : "View chart ↗";
 });
 
 const visibleInlineVideos = new Set();
@@ -446,7 +449,7 @@ function createDailyGallery(items, day) {
   gallery.className = "daily-gallery";
   gallery.setAttribute("aria-label", `September ${day} photographs and films`);
   gallery.innerHTML =
-    '<div class="gallery-stage" aria-live="polite"></div><div class="gallery-controls"><button type="button" aria-label="Previous photograph or film">←</button><button type="button" aria-label="Next photograph or film">→</button></div>';
+    '<div class="gallery-stage" aria-live="polite"></div><div class="gallery-controls"><button class="button square" type="button" aria-label="Previous photograph or film">←</button><button class="button square" type="button" aria-label="Next photograph or film">→</button></div>';
   const stage = gallery.querySelector(".gallery-stage");
   const [previous, next] = gallery.querySelectorAll(".gallery-controls button");
   let current = 0;
@@ -481,7 +484,7 @@ function createDailyGallery(items, day) {
       video.setAttribute("aria-label", item.alt);
       const expand = document.createElement("button");
       expand.type = "button";
-      expand.className = "film-expand";
+      expand.className = "film-expand button square";
       expand.textContent = "↗";
       expand.setAttribute("aria-label", `Expand film: ${item.caption}`);
       expand.addEventListener("click", () => {

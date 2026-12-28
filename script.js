@@ -1,15 +1,6 @@
-/* ═══════════════════════════════════════════════════════
-   QIANHUA GE — 3D MAP PORTFOLIO
-   Mapbox GL JS · Dark Cyberpunk · 3D Buildings
-   ═══════════════════════════════════════════════════════ */
+/* Home console: globe on the stage; projects, crossing and index in the dock. */
 
-// ╔═══════════════════════════════════════════════════════╗
-// ║  PASTE YOUR MAPBOX ACCESS TOKEN BELOW                ║
-// ║  Get one free at: https://account.mapbox.com         ║
-// ╚═══════════════════════════════════════════════════════╝
-mapboxgl.accessToken = 'pk.eyJ1IjoicWlhbmh1YSIsImEiOiJjbW5kdWIyNXQxaHA5MnBvdmZ3Y3NzbjhsIn0.nDjkQ8eb0S5MdldDa1dhKg';
-
-// ── PROJECT DATA ──────────────────────────────────────
+// ── Projects ──
 const PROJECTS = [
   { id:'collovlabs', title:'Collov Labs',    city:'Redwood City',   lat:37.4852, lng:-122.2364, img:'https://freight.cargo.site/w/600/q/75/i/N2755860063414473176452238820781/Screenshot-2026-01-20-at-6.44.12PM.png', link:'https://collovlabs.com/' },
   { id:'emochi',     title:'Emochi',         city:'San Francisco',  lat:37.7930, lng:-122.3970, img:'./emochi.png',             link:'https://play.google.com/store/apps/details?id=com.flow.mobile&hl=en' },
@@ -35,650 +26,344 @@ const PROJECTS = [
   { id:'taormina',   title:'Taormina',       city:'Rome',           lat:41.9028, lng:12.4964,   img:'https://freight.cargo.site/w/700/q/75/i/W2755737092308729720163620767149/Frame-7.png',         link:null },
 ];
 
-// ── CONSTANTS ─────────────────────────────────────────
-const OVERVIEW_ZOOM = 2;
-const CITY_ZOOM = 15.5;
-const CITY_PITCH = 60;
-const CITY_BEARING = -20;
-const FLY_DURATION = 3500;
+const MAPBOX_TOKEN = 'pk.eyJ1IjoicWlhbmh1YSIsImEiOiJjbW5kdWIyNXQxaHA5MnBvdmZ3Y3NzbjhsIn0.nDjkQ8eb0S5MdldDa1dhKg';
+const HOME = { lng: -150, lat: 30 };
+const CITY = { zoom: 15.5, pitch: 60, duration: 3500 };
+const SPIN = 0.012; // degrees per frame
 
-// ═══════════════════════════════════════════════════════
-// MAPBOX MAP SETUP
-// ═══════════════════════════════════════════════════════
-const map = new mapboxgl.Map({
-  container: 'globe-container',
-  style: 'mapbox://styles/mapbox/dark-v11',
-  center: [-100, 35],
-  zoom: OVERVIEW_ZOOM,
-  pitch: 0,
-  bearing: 0,
-  projection: 'globe',
-  antialias: true,
-  fadeDuration: 0,
-});
+const $ = id => document.getElementById(id);
+const stage = document.querySelector('.stage');
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+const narrow = matchMedia('(max-width: 900px)');
 
-// Remove default Mapbox controls
-map.dragRotate.enable();
-map.touchZoomRotate.enableRotation();
+let map = null;
+let active = -1;      // selected project
+let flying = false;
+let held = false;     // pointer is on the globe or a row
+let arrival = null;   // pending moveend handler
+const markers = [];
 
-// ═══════════════════════════════════════════════════════
-// GLOBE ROTATION ANIMATION
-// ═══════════════════════════════════════════════════════
-let globeSpinning = true;
-let isFlying = false;
-let activeProjectIndex = -1;
-const SPIN_SPEED = 0.012; // degrees per frame
-
-function spinGlobe() {
-  if (globeSpinning && !isFlying && activeProjectIndex === -1) {
-    const center = map.getCenter();
-    center.lng += SPIN_SPEED;
-    map.setCenter(center);
+// ── Panels ──
+const rows = PROJECTS.map((project, i) => {
+  const row = document.createElement('button');
+  row.type = 'button';
+  row.setAttribute('aria-pressed', 'false');
+  for (const text of [project.title, project.city]) {
+    const span = document.createElement('span');
+    span.textContent = text;
+    row.append(span);
   }
-  requestAnimationFrame(spinGlobe);
+  row.addEventListener('click', () => select(i));
+  $('projects').append(row);
+  return row;
+});
+$('projects-count').textContent = PROJECTS.length;
+
+fetch('resources/shelf.json?v=1').then(r => r.json()).then(shelf => {
+  for (const [kind, items] of Object.entries(shelf)) {
+    for (const item of items) {
+      const li = document.createElement('li');
+      const link = document.createElement('a');
+      link.href = item.url;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.title = [item.title, item.by].filter(Boolean).join(' · ');
+      const image = document.createElement('img');
+      image.src = 'resources/' + item.cover;
+      image.alt = link.title;
+      image.loading = 'lazy';
+      image.decoding = 'async';
+      image.addEventListener('error', () => li.remove());
+      link.append(image);
+      li.append(link);
+      $('shelf-' + kind).append(li);
+    }
+  }
+}).catch(error => console.error('Shelves could not load:', error));
+
+const track = import('./pacificcrossing/track.js');
+track.then(({ trackPoints, trackMeta }) => {
+  const rad = degrees => degrees * Math.PI / 180;
+  let path = '', miles = 0;
+  trackPoints.forEach(([lat, lng, time], i) => {
+    const before = trackPoints[i - 1];
+    const gap = !before || time - before[2] > trackMeta.gapThresholdSeconds;
+    path += `${gap ? 'M' : 'L'}${((lng + 170) * 12.5).toFixed(1)},${((50 - lat) * 13).toFixed(1)}`;
+    if (before) {
+      const h = Math.sin(rad(lat - before[0]) / 2) ** 2
+        + Math.cos(rad(lat)) * Math.cos(rad(before[0])) * Math.sin(rad(lng - before[1]) / 2) ** 2;
+      miles += 2 * 3440.065 * Math.asin(Math.sqrt(h));
+    }
+  });
+  const hours = (trackPoints.at(-1)[2] - trackPoints[0][2]) / 3600;
+  $('crossing-route').setAttribute('d', path);
+  $('stat-distance').textContent = Math.round(miles).toLocaleString('en-US');
+  $('stat-days').textContent = Math.round(hours / 24);
+  $('stat-speed').textContent = (miles / hours).toFixed(1);
+}).catch(error => console.error('Track could not load:', error));
+
+// ── Project card ──
+const card = $('project');
+const cardImage = $('project-image');
+const connector = document.querySelector('.connector');
+
+function fitCard() {
+  if (card.hidden || narrow.matches) return;
+  // The artwork keeps its own proportions; the card narrows to fit the stage.
+  const ratio = cardImage.naturalWidth / cardImage.naturalHeight || 1.5;
+  const height = stage.clientHeight - 2 * 64 - 80;
+  card.style.width = Math.round(Math.max(260, Math.min(480, height * ratio, stage.clientWidth * .4))) + 'px';
+  drawConnector();
 }
-spinGlobe();
+function drawConnector() {
+  const on = map && active >= 0 && !flying && !card.hidden;
+  connector.classList.toggle('on', Boolean(on));
+  if (!on) return;
+  const from = map.project([PROJECTS[active].lng, PROJECTS[active].lat]);
+  const line = connector.firstElementChild;
+  line.setAttribute('x1', from.x);
+  line.setAttribute('y1', from.y);
+  line.setAttribute('x2', card.offsetLeft);
+  line.setAttribute('y2', stage.clientHeight / 2);
+}
+function showCard(project) {
+  $('project-title').textContent = project.title;
+  $('project-city').textContent = project.city;
+  cardImage.src = project.img;
+  cardImage.alt = project.title;
+  $('project-link').hidden = !project.link;
+  if (project.link) $('project-link').href = project.link;
+  card.hidden = false;
+  fitCard();
+}
+cardImage.addEventListener('load', fitCard);
 
-// Pause spinning on user interaction
-map.on('mousedown', () => { globeSpinning = false; });
-map.on('touchstart', () => { globeSpinning = false; });
-map.on('mouseup', () => {
-  if (activeProjectIndex === -1) globeSpinning = true;
-});
-map.on('touchend', () => {
-  if (activeProjectIndex === -1) globeSpinning = true;
+function mark(index) {
+  active = index;
+  rows.forEach((row, i) => row.setAttribute('aria-pressed', String(i === index)));
+  markers.forEach((marker, i) => marker.classList.toggle('active', i === index));
+}
+function travel(options, onArrival) {
+  // Drop the previous arrival before stop(), which itself emits moveend.
+  if (arrival) map.off('moveend', arrival);
+  map.stop();
+  flying = true;
+  arrival = () => {
+    map.off('moveend', arrival);
+    arrival = null;
+    flying = false;
+    onArrival();
+  };
+  map.on('moveend', arrival);
+  if (reducedMotion.matches) map.jumpTo(options);
+  else map.flyTo({ ...options, essential: true });
+}
+function select(index) {
+  const project = PROJECTS[index];
+  mark(index);
+  card.hidden = true;
+  connector.classList.remove('on');
+  if (narrow.matches) stage.scrollIntoView({ behavior: 'smooth' });
+  if (!map) return showCard(project);
+  $('ring').classList.add('off');
+  travel({
+    center: [project.lng, project.lat],
+    zoom: CITY.zoom,
+    pitch: CITY.pitch,
+    bearing: (index * 15) % 60 - 50,
+    duration: CITY.duration,
+    padding: narrow.matches ? { top: 0, right: 0, bottom: stage.clientHeight * .4, left: 0 } : { top: 0, right: stage.clientWidth * .3, bottom: 0, left: 0 },
+  }, () => showCard(project));
+}
+function goHome() {
+  if (active < 0) return;
+  mark(-1);
+  card.hidden = true;
+  connector.classList.remove('on');
+  if (!map) return;
+  travel({ ...homeCamera(), duration: 2500 }, () => { fitGlobe(); drawRing(); });
+}
+$('project-close').addEventListener('click', goHome);
+
+// ── About ──
+const about = $('about');
+$('about-open').addEventListener('click', () => about.showModal());
+$('about-close').addEventListener('click', () => about.close());
+about.addEventListener('click', event => { if (event.target === about) about.close(); });
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && !about.open) goHome();
 });
 
-// ═══════════════════════════════════════════════════════
-// DARK ATMOSPHERE & FOG
-// ═══════════════════════════════════════════════════════
-map.on('style.load', () => {
-  // Dark space atmosphere for globe view — pure greyscale, no blue tint
+// ── Globe ──
+let homeZoom = 2;
+let homePadding = { top: 0, right: 0, bottom: 0, left: 0 };
+
+function homeCamera() {
+  // On wide screens the globe rises from behind the dock.
+  homePadding = { top: narrow.matches ? 24 : stage.clientHeight * .62, right: 0, bottom: 0, left: 0 };
+  return { center: [HOME.lng, HOME.lat], zoom: homeZoom, pitch: 0, bearing: 0, padding: homePadding };
+}
+// Radius of the globe's outline on screen, from how far a point 10° away appears.
+function globeRadius() {
+  const center = map.getCenter();
+  const a = map.project(center);
+  const b = map.project([center.lng, center.lat + 10]);
+  const camera = 1.5 * stage.clientHeight;
+  const offset = Math.hypot(b.x - a.x, b.y - a.y);
+  const angle = Math.PI / 18;
+  const radius = offset * camera / (Math.sin(angle) * camera - offset * (1 - Math.cos(angle)));
+  return { x: a.x, y: a.y, radius, outline: camera * radius / Math.sqrt(camera * camera + 2 * camera * radius) };
+}
+function fitGlobe() {
+  const w = stage.clientWidth, h = stage.clientHeight, camera = 1.5 * h;
+  // Leave room above the globe for the ring and the page header.
+  const outline = narrow.matches ? Math.min(w / 2 - 28, h / 2 - 48) : Math.min(h * .81 - 76, w * .42);
+  const wanted = (outline * outline + outline * Math.hypot(outline, camera)) / camera;
+  map.jumpTo(homeCamera());
+  for (let pass = 0; pass < 4; pass++) {
+    homeZoom += Math.log2(wanted / globeRadius().radius);
+    map.jumpTo({ zoom: homeZoom });
+  }
+}
+
+const ringTicks = Array.from({ length: 120 }, (_, i) => {
+  const line = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+  if (i % 10 === 0) line.classList.add('major');
+  $('ring-ticks').append(line);
+  return line;
+});
+let ringRadius = 0;
+function drawRing() {
+  const zoomed = Math.abs(map.getZoom() - homeZoom) > .35 || active >= 0;
+  $('ring').classList.toggle('off', zoomed);
+  if (zoomed) return;
+  const { x, y, outline } = globeRadius();
+  const radius = Math.round(outline + 20);
+  if (radius !== ringRadius) {
+    ringRadius = radius;
+    ringTicks.forEach((line, i) => {
+      line.setAttribute('y1', -radius);
+      line.setAttribute('y2', -radius - (i % 10 === 0 ? 12 : 6));
+      line.setAttribute('transform', `rotate(${i * 3})`);
+    });
+  }
+  // The ring is a longitude dial: it turns with the globe under a fixed pointer.
+  $('ring-ticks').setAttribute('transform', `translate(${x} ${y}) rotate(${-map.getCenter().lng})`);
+  $('ring-pointer').setAttribute('d', `M${x - 4},${y - radius + 10}h8l-4,-8z`);
+}
+
+function styleMap() {
   map.setFog({
-    'range': [0.5, 10],
-    'color': 'rgb(5, 5, 5)',
-    'high-color': ['interpolate', ['linear'], ['zoom'], 4, 'rgb(80, 80, 80)', 8, 'rgb(2, 2, 2)'],
-    'horizon-blend': ['interpolate', ['linear'], ['zoom'], 4, 0, 8, 0.03],
-    'space-color': 'rgb(0, 0, 0)',
-    'star-intensity': 0.15,
+    range: [.5, 10],
+    color: 'rgb(12,12,12)',
+    'high-color': ['interpolate', ['linear'], ['zoom'], 4, 'rgb(120,120,120)', 8, 'rgb(6,6,6)'],
+    'horizon-blend': ['interpolate', ['linear'], ['zoom'], 4, .015, 8, .03],
+    'space-color': 'rgb(6,6,6)',
+    'star-intensity': 0,
   });
-
-  // Customize the dark style to be even darker
-  customizeDarkStyle();
-});
-
-// ═══════════════════════════════════════════════════════
-// CUSTOM DARK STYLE MODIFICATIONS
-// ═══════════════════════════════════════════════════════
-function customizeDarkStyle() {
-  const layers = map.getStyle().layers;
-  if (!layers) return;
-
-  // Find the first symbol layer for inserting 3D buildings beneath labels
-  let labelLayerId;
-  for (const layer of layers) {
-    if (layer.type === 'symbol' && layer.layout && layer.layout['text-field']) {
-      labelLayerId = layer.id;
-      break;
+  const paint = (id, property, value) => { if (map.getLayer(id)) map.setPaintProperty(id, property, value); };
+  paint('land', 'background-color', '#1d1d1d');
+  paint('water', 'fill-color', '#0a0a0a');
+  paint('landuse', 'fill-color', '#1d1d1d');
+  paint('landcover', 'fill-color', '#1d1d1d');
+  paint('building', 'fill-color', '#1a1a1a');
+  let firstLabel;
+  for (const { id, type } of map.getStyle().layers) {
+    if (type === 'symbol') {
+      firstLabel ??= id;
+      map.setLayoutProperty(id, 'visibility', 'none');
+    } else if (type === 'line' && id.startsWith('admin')) {
+      map.setLayoutProperty(id, 'visibility', 'none');
+    } else if (type === 'line' && /road|bridge|tunnel/.test(id)) {
+      map.setPaintProperty(id, 'line-color', '#2e2e2e');
     }
   }
-
-  // Darken water — pure black
-  try { map.setPaintProperty('water', 'fill-color', '#020202'); } catch(e) {}
-
-  // Darken land/background — pure greyscale
-  try { map.setPaintProperty('land', 'background-color', '#050505'); } catch(e) {}
-  if (map.getLayer('landcover')) map.setPaintProperty('landcover', 'fill-color', '#080808');
-  try { map.setPaintProperty('landuse', 'fill-color', '#080808'); } catch(e) {}
-
-  // Make roads very subtle
-  const roadLayers = layers.filter(l =>
-    l.id.includes('road') || l.id.includes('bridge') || l.id.includes('tunnel')
-  );
-  roadLayers.forEach(l => {
-    try {
-      if (l.type === 'line') {
-        map.setPaintProperty(l.id, 'line-color', '#0f0f0f');
-        map.setPaintProperty(l.id, 'line-opacity', 0.5);
-      }
-    } catch(e) {}
-  });
-
-  // Hide most labels for cleaner look (keep country/state)
-  layers.forEach(l => {
-    if (l.type === 'symbol') {
-      const id = l.id;
-      if (id.includes('place-city') || id.includes('poi') || id.includes('road-label') ||
-          id.includes('transit') || id.includes('natural') || id.includes('water-point')) {
-        try { map.setLayoutProperty(id, 'visibility', 'none'); } catch(e) {}
-      }
-      // Make remaining labels subtle
-      try { map.setPaintProperty(id, 'text-color', 'rgba(255,255,255,0.15)'); } catch(e) {}
-    }
-  });
-
-  // Subtle building fill at lower zooms
-  try {
-    map.setPaintProperty('building', 'fill-color', '#0a0a0a');
-    map.setPaintProperty('building', 'fill-opacity', 0.8);
-  } catch(e) {}
-
-  // ── ADD 3D BUILDING EXTRUSIONS ──
   map.addLayer({
-    id: '3d-buildings',
-    source: 'composite',
-    'source-layer': 'building',
-    filter: ['==', 'extrude', 'true'],
-    type: 'fill-extrusion',
-    minzoom: 12,
+    id: '3d-buildings', source: 'composite', 'source-layer': 'building',
+    filter: ['==', 'extrude', 'true'], type: 'fill-extrusion', minzoom: 12,
     paint: {
-      'fill-extrusion-color': [
-        'interpolate', ['linear'], ['get', 'height'],
-        0, '#0c0c0c',
-        50, '#141414',
-        100, '#1a1a1a',
-        200, '#222222'
-      ],
-      'fill-extrusion-height': [
-        'interpolate', ['linear'], ['zoom'],
-        12, 0,
-        12.5, ['get', 'height']
-      ],
-      'fill-extrusion-base': [
-        'interpolate', ['linear'], ['zoom'],
-        12, 0,
-        12.5, ['get', 'min_height']
-      ],
-      'fill-extrusion-opacity': [
-        'interpolate', ['linear'], ['zoom'],
-        12, 0,
-        13, 0.5,
-        16, 0.85
-      ],
-      // Vertical gradient for depth/lighting
+      'fill-extrusion-color': ['interpolate', ['linear'], ['get', 'height'], 0, '#262626', 100, '#383838', 200, '#4a4a4a'],
+      'fill-extrusion-height': ['interpolate', ['linear'], ['zoom'], 12, 0, 12.5, ['get', 'height']],
+      'fill-extrusion-base': ['interpolate', ['linear'], ['zoom'], 12, 0, 12.5, ['get', 'min_height']],
+      'fill-extrusion-opacity': ['interpolate', ['linear'], ['zoom'], 12, 0, 13, .5, 16, .9],
       'fill-extrusion-vertical-gradient': true,
     },
-  }, labelLayerId);
+  }, firstLabel);
+}
 
-  // ── ADD TERRAIN ──
-  if (!map.getSource('mapbox-dem')) {
-    map.addSource('mapbox-dem', {
-      type: 'raster-dem',
-      url: 'mapbox://mapbox.terrain-rgb',
-      tileSize: 512,
-      maxzoom: 14,
-    });
-    map.setTerrain({ source: 'mapbox-dem', exaggeration: 1.5 });
+function spin() {
+  if (!flying && !held && active < 0 && !document.hidden && !about.open && Math.abs(map.getZoom() - homeZoom) < .35) {
+    const center = map.getCenter();
+    center.lng += SPIN;
+    map.setCenter(center);
   }
+  requestAnimationFrame(spin);
+}
 
-  // ── ADD BUILDING EDGE GLOW (subtle top highlight) ──
-  map.addLayer({
-    id: 'building-edges',
-    source: 'composite',
-    'source-layer': 'building',
-    filter: ['==', 'extrude', 'true'],
-    type: 'fill-extrusion',
-    minzoom: 14,
-    paint: {
-      'fill-extrusion-color': '#ffffff',
-      'fill-extrusion-height': ['get', 'height'],
-      'fill-extrusion-base': [
-        '-', ['get', 'height'], 0.5
-      ],
-      'fill-extrusion-opacity': 0.04,
-    },
+function startGlobe() {
+  if (!window.mapboxgl || !mapboxgl.supported()) return;
+  mapboxgl.accessToken = MAPBOX_TOKEN;
+  map = new mapboxgl.Map({
+    container: 'globe',
+    style: 'mapbox://styles/mapbox/dark-v11',
+    projection: 'globe',
+    antialias: true,
+    fadeDuration: 0,
+    cooperativeGestures: narrow.matches, // lets the stacked page scroll
+    ...homeCamera(),
   });
-}
-
-// ═══════════════════════════════════════════════════════
-// CUSTOM MAP LIGHTING
-// ═══════════════════════════════════════════════════════
-map.on('load', () => {
-  try {
-    map.setLight({
-      anchor: 'viewport',
-      color: '#e0e0e0',
-      intensity: 0.25,
-      position: [1.5, 210, 30],
-    });
-  } catch(e) {}
-});
-
-// ═══════════════════════════════════════════════════════
-// MARKERS
-// ═══════════════════════════════════════════════════════
-const mapMarkers = [];
-
-function createMarkers() {
-  PROJECTS.forEach((proj, i) => {
-    // Custom marker DOM element
-    const el = document.createElement('div');
-    el.className = 'map-marker';
-    el.dataset.index = i;
-
-    // Inner dot
-    const dot = document.createElement('div');
-    dot.className = 'map-marker-dot';
-    el.appendChild(dot);
-
-    // Pulse ring
-    const ring = document.createElement('div');
-    ring.className = 'map-marker-ring';
-    el.appendChild(ring);
-
-    const marker = new mapboxgl.Marker({
-      element: el,
-      anchor: 'center',
-    })
-    .setLngLat([proj.lng, proj.lat])
-    .addTo(map);
-
-    // Click handler
-    el.addEventListener('click', (e) => {
-      e.stopPropagation();
-      stopAutopilot();
-      flyToProject(i);
-    });
-
-    mapMarkers.push({ marker, el, proj });
-  });
-}
-
-// ═══════════════════════════════════════════════════════
-// FLIGHT PATHS (GeoJSON arc lines)
-// ═══════════════════════════════════════════════════════
-function createFlightPaths() {
-  const features = [];
-  for (let i = 0; i < PROJECTS.length - 1; i++) {
-    const from = PROJECTS[i];
-    const to = PROJECTS[i + 1];
-    features.push({
-      type: 'Feature',
-      geometry: {
-        type: 'LineString',
-        coordinates: [
-          [from.lng, from.lat],
-          [to.lng, to.lat],
-        ],
-      },
-    });
-  }
-
-  if (map.getSource('flight-paths')) {
-    map.getSource('flight-paths').setData({ type: 'FeatureCollection', features });
-  } else {
-    map.addSource('flight-paths', {
-      type: 'geojson',
-      data: { type: 'FeatureCollection', features },
-    });
-
-    map.addLayer({
-      id: 'flight-paths-line',
-      source: 'flight-paths',
-      type: 'line',
-      paint: {
-        'line-color': 'rgba(255, 255, 255, 0.06)',
-        'line-width': 1,
-        'line-dasharray': [3, 4],
-      },
-    });
-  }
-}
-
-// ═══════════════════════════════════════════════════════
-// AUTOPILOT
-// ═══════════════════════════════════════════════════════
-let autopilotActive = false;
-let autopilotTimer = null;
-
-function startAutopilot() {
-  autopilotActive = true;
-  updateAutopilotControl();
-  // Start from next project
-  const nextIdx = (activeProjectIndex + 1) % PROJECTS.length;
-  flyToProject(nextIdx);
-}
-
-function stopAutopilot() {
-  autopilotActive = false;
-  updateAutopilotControl();
-  if (autopilotTimer) {
-    clearTimeout(autopilotTimer);
-    autopilotTimer = null;
-  }
-}
-
-function updateAutopilotControl() {
-  const button = document.getElementById('btn-autopilot');
-  const label = autopilotActive ? 'Pause project tour' : 'Start project tour';
-  button.classList.toggle('active', autopilotActive);
-  button.setAttribute('aria-pressed', String(autopilotActive));
-  button.setAttribute('aria-label', label);
-  button.title = label;
-  document.getElementById('autopilot-icon').textContent = autopilotActive ? 'Ⅱ' : '▶';
-  document.getElementById('autopilot-label').textContent = autopilotActive ? 'Pause' : 'Tour';
-}
-
-function nextAutopilot() {
-  autopilotTimer = setTimeout(() => {
-    if (!autopilotActive) return;
-    const nextIdx = (activeProjectIndex + 1) % PROJECTS.length;
-    flyToProject(nextIdx);
-  }, 4000);
-}
-
-// ═══════════════════════════════════════════════════════
-// UI INTERACTION
-// ═══════════════════════════════════════════════════════
-const hudLocationEl = document.getElementById('hud-location');
-const projectPanel = document.getElementById('project-panel');
-const panelImage = document.getElementById('panel-image');
-const panelTitle = document.getElementById('panel-title');
-const panelCity = document.getElementById('panel-city');
-const panelLink = document.getElementById('panel-link');
-const flightStrip = document.getElementById('flight-strip');
-const stripFrom = document.getElementById('strip-from');
-const stripTo = document.getElementById('strip-to');
-const locationListEl = document.getElementById('location-items');
-const bioOverlay = document.getElementById('bio-overlay');
-const connectorSvg = document.getElementById('panel-connector');
-const connectorLine = document.getElementById('connector-line');
-
-let activePanelProject = null;
-let panelHideTimer = null;
-let flightEndHandler = null;
-
-function cancelFlight() {
-  // Remove the previous arrival callback before stop() emits moveend.
-  if (flightEndHandler) {
-    map.off('moveend', flightEndHandler);
-    flightEndHandler = null;
-  }
-  map.stop();
-}
-
-function flyToProject(index) {
-  cancelFlight();
-  const proj = PROJECTS[index];
-  const prevIndex = activeProjectIndex;
-  activeProjectIndex = index;
-  isFlying = true;
-  globeSpinning = false;
-
-  // Show flight strip
-  if (prevIndex >= 0) {
-    stripFrom.textContent = PROJECTS[prevIndex].city;
-  } else {
-    stripFrom.textContent = 'Overview';
-  }
-  stripTo.textContent = proj.city;
-  flightStrip.classList.remove('hidden');
-
-  // Update HUD
-  hudLocationEl.textContent = `Flying to ${proj.city}`;
-
-  // Update active location in sidebar
-  document.querySelectorAll('.location-item').forEach((el, i) => {
-    el.classList.toggle('active', i === index);
-    el.setAttribute('aria-pressed', String(i === index));
-  });
-
-  // Update active marker styling
-  mapMarkers.forEach((m, i) => {
-    m.el.classList.toggle('active', i === index);
-  });
-
-  // Close project panel during flight
-  closeProjectPanel();
-
-  // Register before flying so an immediate arrival is handled too.
-  flightEndHandler = () => {
-    map.off('moveend', flightEndHandler);
-    flightEndHandler = null;
-    isFlying = false;
-    hudLocationEl.textContent = proj.city;
-    flightStrip.classList.add('hidden');
-    openProjectPanel(proj);
-    if (autopilotActive) nextAutopilot();
-  };
-  map.on('moveend', flightEndHandler);
-
-  // Fly to the project location
-  map.flyTo({
-    center: [proj.lng, proj.lat],
-    zoom: CITY_ZOOM,
-    pitch: CITY_PITCH,
-    bearing: CITY_BEARING + (index * 15) % 60 - 30, // Vary bearing per project
-    duration: FLY_DURATION,
-    essential: true,
-    curve: 1.42,
-  });
-
-}
-
-function openProjectPanel(proj) {
-  clearTimeout(panelHideTimer);
-  activePanelProject = proj;
-  panelImage.src = proj.img;
-  panelImage.alt = proj.title;
-  panelTitle.textContent = proj.title;
-  panelCity.textContent = proj.city;
-  if (proj.link) {
-    panelLink.href = proj.link;
-    panelLink.style.display = '';
-  } else {
-    panelLink.style.display = 'none';
-  }
-  positionPanelNearMarker(proj);
-  projectPanel.classList.remove('hidden');
-  requestAnimationFrame(() => {
-    if (activePanelProject !== proj) return;
-    positionPanelNearMarker(proj);
-    projectPanel.classList.add('visible');
-    connectorSvg.classList.add('visible');
-  });
-}
-
-function closeProjectPanel() {
-  activePanelProject = null;
-  projectPanel.classList.remove('visible');
-  connectorSvg.classList.remove('visible');
-  clearTimeout(panelHideTimer);
-  panelHideTimer = setTimeout(() => projectPanel.classList.add('hidden'), 400);
-}
-
-// Position project panel near the marker's screen coordinates
-function positionPanelNearMarker(proj) {
-  if (!proj) return;
-  const point = map.project([proj.lng, proj.lat]);
-  const sx = point.x;
-  const sy = point.y;
-
-  // Let the image determine the card's proportions. Tall artwork reduces
-  // the whole card's width rather than being cropped or letterboxed.
-  const maxWidth = Math.min(window.innerWidth <= 850 ? 360 : 480, window.innerWidth - 32);
-  projectPanel.style.width = maxWidth + 'px';
-  const info = projectPanel.querySelector('.panel-info');
-  if (panelImage.naturalWidth && panelImage.naturalHeight) {
-    const ratio = panelImage.naturalWidth / panelImage.naturalHeight;
-    for (let pass = 0; pass < 3; pass++) {
-      const imageHeight = Math.max(80, window.innerHeight - 76 - info.offsetHeight);
-      projectPanel.style.width = Math.min(maxWidth, imageHeight * ratio + 2) + 'px';
-    }
-  }
-  const pw = projectPanel.offsetWidth || maxWidth;
-  const ph = projectPanel.offsetHeight || 300;
-
-  const offsetX = 30;
-  const offsetY = -ph / 3;
-
-  let panelX, panelY;
-
-  if (sx > window.innerWidth / 2) {
-    panelX = sx - pw - offsetX;
-  } else {
-    panelX = sx + offsetX;
-  }
-  panelY = sy + offsetY;
-
-  panelX = Math.max(8, Math.min(window.innerWidth - pw - 8, panelX));
-  panelY = Math.max(60, Math.min(window.innerHeight - ph - 8, panelY));
-
-  projectPanel.style.left = panelX + 'px';
-  projectPanel.style.top = panelY + 'px';
-
-  // Draw connector line
-  const panelCenterY = panelY + ph / 2;
-  let connX2 = sx > window.innerWidth / 2 ? panelX + pw : panelX;
-  connectorLine.setAttribute('x1', sx);
-  connectorLine.setAttribute('y1', sy);
-  connectorLine.setAttribute('x2', connX2);
-  connectorLine.setAttribute('y2', panelCenterY);
-}
-
-// Update panel position as map moves
-function updatePanelPosition() {
-  if (!activePanelProject || !projectPanel.classList.contains('visible')) return;
-  positionPanelNearMarker(activePanelProject);
-}
-
-// Listen for map movement to reposition panel
-map.on('move', updatePanelPosition);
-panelImage.addEventListener('load', updatePanelPosition);
-window.addEventListener('resize', updatePanelPosition);
-
-function goOverview() {
-  stopAutopilot();
-  cancelFlight();
-  isFlying = true;
-  globeSpinning = false;
-  closeProjectPanel();
-  closeBioOverlay();
-  activeProjectIndex = -1;
-  flightStrip.classList.add('hidden');
-  hudLocationEl.textContent = 'Founder · Investor · Designer · Engineer';
-  document.querySelectorAll('.location-item').forEach(el => {
-    el.classList.remove('active');
-    el.setAttribute('aria-pressed', 'false');
-  });
-  mapMarkers.forEach(m => m.el.classList.remove('active'));
-
-  flightEndHandler = () => {
-    map.off('moveend', flightEndHandler);
-    flightEndHandler = null;
-    isFlying = false;
-    globeSpinning = true;
-  };
-  map.on('moveend', flightEndHandler);
-
-  map.flyTo({
-    center: [-100, 35],
-    zoom: OVERVIEW_ZOOM,
-    pitch: 0,
-    bearing: 0,
-    duration: 2500,
-    essential: true,
-  });
-
-}
-
-// ── Bio overlay helpers ──────────────────────────────
-function openBioOverlay() {
-  bioOverlay.classList.add('visible');
-}
-function closeBioOverlay() {
-  bioOverlay.classList.remove('visible');
-}
-function toggleBioOverlay() {
-  bioOverlay.classList.toggle('visible');
-}
-
-// ── Build location sidebar ───────────────────────────
-function buildLocationList() {
-  PROJECTS.forEach((proj, i) => {
-    const item = document.createElement('button');
-    item.type = 'button';
-    item.setAttribute('aria-pressed', 'false');
-    item.className = 'location-item';
-    item.innerHTML = `
-      <span>
-        <span class="location-name">${proj.title}</span>
-        <span class="location-city">${proj.city}</span>
-      </span>
-      <span class="location-number" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span>
-    `;
-    item.addEventListener('click', () => {
-      stopAutopilot();
-      flyToProject(i);
-    });
-    locationListEl.appendChild(item);
-  });
-}
-
-// ═══════════════════════════════════════════════════════
-// INITIALIZATION
-// ═══════════════════════════════════════════════════════
-function init() {
-  buildLocationList();
-  hudLocationEl.textContent = 'Founder · Investor · Designer · Engineer';
-
-  // Wait for map style to load before adding layers
+  map.on('style.load', styleMap);
   map.on('load', () => {
-    createMarkers();
-    createFlightPaths();
+    fitGlobe();
+    PROJECTS.forEach((project, i) => {
+      const element = document.createElement('div');
+      element.className = 'marker';
+      element.title = project.title;
+      element.addEventListener('click', event => { event.stopPropagation(); select(i); });
+      markers.push(element);
+      new mapboxgl.Marker({ element }).setLngLat([project.lng, project.lat]).addTo(map);
+    });
+    map.on('move', () => { drawRing(); drawConnector(); });
+    drawRing();
+    if (!reducedMotion.matches) spin();
   });
+  map.on('click', () => { if (!flying) goHome(); });
+  stage.addEventListener('pointerenter', () => { held = true; });
+  stage.addEventListener('pointerleave', () => { held = false; });
 
-  // Preload images
-  PROJECTS.slice(0, 4).forEach(p => {
-    const img = new Image();
-    img.src = p.img;
+  // Pointing at the dock turns the globe to what is being pointed at.
+  let turning;
+  const turnTo = lng => {
+    clearTimeout(turning);
+    if (narrow.matches || active >= 0 || flying) return;
+    held = true;
+    turning = setTimeout(() => {
+      if (active < 0 && !flying) map.easeTo({ center: [lng, HOME.lat], zoom: homeZoom, bearing: 0, pitch: 0, duration: reducedMotion.matches ? 0 : 900 });
+    }, 120);
+  };
+  const release = () => { clearTimeout(turning); held = false; };
+  rows.forEach((row, i) => {
+    row.addEventListener('pointerenter', () => {
+      turnTo(PROJECTS[i].lng);
+      if (active < 0) markers.forEach((marker, j) => marker.classList.toggle('active', i === j));
+    });
   });
+  $('projects').addEventListener('pointerleave', () => { release(); mark(active); });
+  $('crossing-panel').addEventListener('pointerenter', () => turnTo(HOME.lng));
+  $('crossing-panel').addEventListener('pointerleave', release);
 
-  // Event listeners
-  document.getElementById('panel-close').addEventListener('click', goOverview);
+  let resizing;
+  new ResizeObserver(() => {
+    map.resize();
+    fitCard();
+    clearTimeout(resizing);
+    resizing = setTimeout(() => {
+      if (map.loaded() && active < 0 && !flying) { fitGlobe(); drawRing(); }
+    }, 150);
+  }).observe(stage);
 
-  document.getElementById('btn-autopilot').addEventListener('click', () => {
-    if (autopilotActive) {
-      stopAutopilot();
-    } else {
-      startAutopilot();
-    }
-  });
-
-  document.getElementById('hud-brand').addEventListener('click', toggleBioOverlay);
-
-  document.getElementById('bio-close').addEventListener('click', closeBioOverlay);
-
-  bioOverlay.addEventListener('click', (e) => {
-    if (e.target === bioOverlay) closeBioOverlay();
-  });
-
-  // Keyboard shortcuts
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') {
-      if (activeProjectIndex !== -1) goOverview();
-      else closeBioOverlay();
-    }
-    if (e.target.closest('button, a, input, select, textarea, [contenteditable]')) return;
-    if (e.key === ' ' || e.key === 'p') {
-      e.preventDefault();
-      if (autopilotActive) stopAutopilot();
-      else startAutopilot();
-    }
-    if (e.key === 'o') goOverview();
-  });
-
-  // Click globe to close panels
-  map.on('click', () => {
-    if (!isFlying && activePanelProject) {
-      goOverview();
-    }
-  });
+  import('./pacificcrossing/map-route.js?v=2')
+    .then(({ createCrossingMapRoute }) => createCrossingMapRoute({ map }))
+    .catch(error => console.error('Pacific Crossing route could not load:', error));
 }
-
-init();
-
-// Recorded passage, added without changing the original map or its overview.
-import('./pacificcrossing/map-route.js?v=1').then(({createCrossingMapRoute}) => {
-  createCrossingMapRoute({ map, mapboxgl, pauseRotation: () => { globeSpinning = false; } });
-}).catch(error => console.error('Pacific Crossing route could not load:', error));
+startGlobe();
