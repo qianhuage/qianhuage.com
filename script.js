@@ -19,7 +19,6 @@ const PROJECTS = [
   { id:'cozyai',     title:'CozyAI',         city:'Shenzhen',       lat:22.5431, lng:114.0579,  img:'./images/work/cozyai.webp',          link:'https://apps.apple.com/us/app/cozyai-ai-home-design/id6744885843' },
   { id:'opoplan',    title:'Opoplan',        city:'Dublin',         lat:53.3498, lng:-6.2603,   img:'./images/work/opoplan.webp',              link:null },
   { id:'mundus',     title:'Mundus',         city:'Berkeley',       lat:37.8780, lng:-122.2600, img:'./images/work/mundus.webp',        link:null },
-  { id:'collov',     title:'Collov',         city:'Redwood City',   lat:37.4870, lng:-122.2270, img:'./images/work/collov.webp',  link:'https://collov.ai/' },
   { id:'fabrique',   title:'Fabrique',       city:'New York City',  lat:40.7128, lng:-74.0060,   img:'./images/work/fabrique.webp', link:'https://fabrique.se/' },
 ];
 
