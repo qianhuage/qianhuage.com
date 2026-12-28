@@ -97,15 +97,17 @@ dialog::backdrop { background: rgb(0 0 0 / .85); }
   .chart-panel { padding-block: var(--s3); }
 }
 @media (max-width: 700px) {
-  html { scroll-padding-top: 147px; }
+  html { scroll-padding-top: 108px; }
   .passage { display: block; }
-  .chart-panel { display: block; z-index: 4; height: auto; padding: var(--s2) var(--gutter) 0; background: var(--bg); border-bottom: 1px solid var(--line); }
+  .chart-panel { display: block; z-index: 4; height: auto; padding: var(--s1) var(--gutter) 0; background: var(--bg); border-bottom: 1px solid var(--line); }
   .chart-wrap, #chart-fix { display: none; }
   .chart-panel.map-open .chart-wrap { display: block; height: 30svh; margin: 0 0 var(--s2); }
-  .chart-readout { padding: 0 0 var(--s2); border: 0; align-items: center; }
-  #chart-day { margin: 0; }
+  .chart-readout { padding: 0 0 var(--s1); border: 0; align-items: center; }
+  #chart-day { margin: 0; font: var(--type-m); letter-spacing: 0; }
+  .chart-readout > div:first-child { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 var(--s2); }
+  #previous-day, #next-day { display: none; }
   .mobile-chart-toggle { display: inline-flex; }
-  .date-nav { padding: 0; border-bottom: 0; }
+  .date-nav { padding: 0; border-bottom: 0; margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); }
   .date-nav a { flex: 0 0 40px; height: 44px; }
   .journal-writing { border-left: 0; }
   .sea-signals { grid-template-columns: repeat(2, minmax(0, 1fr)); }

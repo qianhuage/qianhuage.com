@@ -77,10 +77,56 @@ const load = i => {
   if (!pictures[index].src) pictures[index].src = PROJECTS[index].img;
 };
 
+// ── Phone: the same projects as a page that scrolls ──
+const feed = $('feed');
+const cards = PROJECTS.map((project, i) => {
+  const card = document.createElement('button');
+  card.type = 'button';
+  card.className = 'card';
+  card.setAttribute('aria-label', `Open ${project.title}, ${project.city}`);
+  const image = document.createElement('img');
+  image.alt = '';
+  image.loading = i < 2 ? 'eager' : 'lazy';
+  image.decoding = 'async';
+  const caption = document.createElement('span');
+  const city = document.createElement('span');
+  caption.textContent = project.title;
+  city.textContent = project.city;
+  card.append(image, caption, city);
+  card.addEventListener('click', () => {
+    if (flying) return;
+    card.scrollIntoView({ block: 'center', behavior: 'instant' });
+    position = target = i;
+    setCurrent(i);
+    openCity();
+  });
+  feed.append(card);
+  return card;
+});
+function followFeed() {
+  if (!narrow.matches || inCity || flying) return;
+  const middle = innerHeight / 2;
+  let nearest = 0, distance = Infinity;
+  cards.forEach((card, i) => {
+    const box = card.getBoundingClientRect();
+    const away = Math.abs(box.top + box.height / 2 - middle);
+    if (away < distance) { distance = away; nearest = i; }
+  });
+  position = target = nearest;
+  wake();
+}
+function useFeed() {
+  if (narrow.matches) cards.forEach((card, i) => { card.firstElementChild.src = PROJECTS[i].img; });
+  else [0, 1, -1].forEach(near => load(Math.max(current, 0) + near));
+}
+addEventListener('scroll', followFeed, { passive: true });
+narrow.addEventListener('change', () => { useFeed(); followFeed(); });
+
 function measure() {
   const w = stage.clientWidth, h = stage.clientHeight;
+  // On a phone the globe fills the screen behind the pictures.
   shape = narrow.matches
-    ? { x: w / 2, y: 72 + Math.min(w / 2 - 24, h * .24), globe: Math.min(w / 2 - 24, h * .24), w, h }
+    ? { x: w / 2, y: Math.min(innerHeight, h) / 2, globe: Math.min(w * .58, h * .38), w, h }
     : { x: w / 2, y: h / 2, globe: Math.min(h * .4, w * .25), w, h };
   shape.labels = shape.globe + 72;
   stage.style.setProperty('--x', shape.x + 'px');
@@ -88,33 +134,21 @@ function measure() {
   stage.style.setProperty('--globe', shape.globe + 'px');
 }
 function placeLabels() {
+  if (narrow.matches) return;
   const step = 40;
   // Labels fade out before the wheel runs into its own tail.
   const edge = Math.min(1.25, (COUNT / 2 - .5) * step / shape.labels);
   labels.forEach(([name, city], i) => {
     const away = wrap(i - position, COUNT);
-    let left, right, y, fade;
-    if (narrow.matches) {
-      // A plain list under the globe, current project first.
-      y = shape.y + shape.globe + 56 + away * step;
-      left = 0;
-      right = 0;
-      fade = away < 0 ? 1 + away * 1.6 : Math.min(1, (shape.h - 72 - y) / 60);
-    } else {
-      const angle = away * step / shape.labels;
-      const reach = Math.cos(angle) * shape.labels;
-      y = shape.y + Math.sin(angle) * shape.labels;
-      right = shape.x + reach;
-      left = shape.x - reach;
-      fade = Math.max(0, 1 - Math.abs(angle) / edge);
-    }
+    const angle = away * step / shape.labels;
+    const reach = Math.cos(angle) * shape.labels;
+    const y = shape.y + Math.sin(angle) * shape.labels;
+    const fade = Math.max(0, 1 - Math.abs(angle) / edge);
     const near = Math.max(0, 1 - Math.abs(away));
-    for (const [label, x] of [[name, right], [city, left]]) {
+    for (const [label, x] of [[name, shape.x + reach], [city, shape.x - reach]]) {
       label.style.visibility = fade > .02 ? 'visible' : 'hidden';
       label.style.opacity = near + (1 - near) * Math.max(0, fade) * .6;
-      label.style.transform = narrow.matches
-        ? `translateY(${y}px) translateY(-50%)`
-        : `translate(${x}px, ${y}px) translate(${label === city ? '-100%' : '0'}, -50%)`;
+      label.style.transform = `translate(${x}px, ${y}px) translate(${label === city ? '-100%' : '0'}, -50%)`;
     }
   });
 }
@@ -126,7 +160,8 @@ function setCurrent(index) {
     city.classList.toggle('on', i === index);
   });
   pictures.forEach((image, i) => image.classList.toggle('on', i === index));
-  for (const near of [0, 1, -1, 2]) load(index + near);
+  cards.forEach((card, i) => card.classList.toggle('on', i === index));
+  if (!narrow.matches) for (const near of [0, 1, -1, 2]) load(index + near);
   $('picture').setAttribute('aria-label', `Open ${PROJECTS[index].title}, ${PROJECTS[index].city}`);
 }
 function wake() {
@@ -297,7 +332,7 @@ about.addEventListener('click', event => { if (event.target === about) about.clo
 document.addEventListener('keydown', event => {
   if (about.open) return;
   if (event.key === 'Escape') return closeCity();
-  if (inCity || flying) return;
+  if (inCity || flying || narrow.matches) return;
   if (event.key === 'ArrowDown' || event.key === 'ArrowRight') { event.preventDefault(); advance(1); }
   if (event.key === 'ArrowUp' || event.key === 'ArrowLeft') { event.preventDefault(); advance(-1); }
 });
@@ -546,6 +581,7 @@ function startGlobe() {
 }
 
 measure();
+useFeed();
 setCurrent(0);
 placeLabels();
 wake();

@@ -122,6 +122,8 @@ button:disabled { opacity: .3; cursor: default; }
 .skip-link { position: fixed; top: -100px; left: var(--gutter); z-index: 100; padding: var(--s2); background: var(--text); color: var(--bg); font: var(--type-s); }
 .skip-link:focus { top: var(--s2); }
 
+a, button { -webkit-tap-highlight-color: transparent; }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto !important; }
   *, *::before, *::after { animation: none !important; transition: none !important; }

@@ -62,6 +62,6 @@ directory = '\n'.join(
     for c, label in sections.items())
 s = re.sub(r'(<div id="directory">).*?(</div><!-- /directory -->)', lambda m: m[1] + '\n' + directory + '\n' + m[2], s, flags=re.S)
 s = re.sub(r'Explore \d+ tools, articles, books, films, (?:games, )?and references\.', f'Explore {total} tools, articles, books, films, games, and references.', s)
-s = re.sub(r'resources\.(css|js)\?v=[^" ]+', r'resources.\1?v=system-2', s)
+s = re.sub(r'resources\.(css|js)\?v=[^" ]+', r'resources.\1?v=system-3', s)
 p.write_text(s)
 print(f'Rendered {total} resources; {counts["read"]} readings; {counts["watch"]} watch entries.')
