@@ -6,9 +6,7 @@
     "paragraphs": [
       "i have usually managed fear by leaving everything until the last possible moment. there is always a bag to pack, a message to answer, some small administrative emergency to stand between me and the thing i have agreed to do. then the preparations end. the pacific remains.",
       "seasick before we had even left the anchorage. on a map the crossing had seemed to concern distance. now it concerned my stomach, the angle of the deck, the fittings that would have to hold when there was no shop to return to. during the final inspection we found another one that needed attention. fixed it. this was how the great departure actually began: with something small enough to put a hand around.",
-      "i wanted to go. the fear was real, and so was the desire, each making the other harder to dismiss.",
-      "before xerxes crossed the hellespont, his uncle warned him that his two worst enemies would be the land and the sea. in all that water there was no harbor large enough to shelter him from a storm. xerxes replied that a man who reckoned with every danger would never do anything. they were both right, which is the difficulty. i had brought the two of them aboard: one going over the fittings again, the other already looking at the horizon.",
-      "if something scares you and excites you at the same time, go full speed ahead. i can say that more easily on land. aboard, it means doing the next necessary thing while still afraid.",
+      "i wanted to go. the fear was real, and so was the desire, each making the other harder to dismiss. if something scares you and excites you at the same time, go full speed ahead. i can say that more easily on land. aboard, it means doing the next necessary thing while still afraid.",
       "honolulu was still there. for a little longer, leaving remained something we could decide against."
     ]
   },
@@ -79,7 +77,7 @@
     "location": "around 30 degrees north",
     "paragraphs": [
       "one week into the pacific. somewhere around thirty degrees north, the trades fell away. the sails lost their shape, the boat stopped leaning, and the engine began its steady work beneath our feet. a boundary from a geography textbook had acquired a sound.",
-      "i had grown up with those arrows: belts of wind circling a diagram of the earth. to live inside one was to discover how much a diagram leaves out. salt drying and returning, the weight of a sheet, the hours needed to cross a space the eye passes over in a second. even the calm had consequences. the wanting to get somewhere was unlimited. the diesel was not.",
+      "i had grown up with those arrows: belts of wind circling a diagram of the earth. to live inside one was to discover how much a diagram leaves out. salt drying and returning, the weight of a sheet, the hours needed to cross a space the eye passes over in a second. even the calm had consequences. we still had to get somewhere, and diesel was finite.",
       "realized today that everyone aboard is blue eyed like the ocean, blond like the sun. their blue and gold summoned a landscape remembered but never mine: summer green and golden, lindens in bloom, nightingales among the leaves, myrtle and laurel beyond. a nostalgia i acquired the way one acquires a second language: late, by imitation, and eventually without an accent.",
       "le mal du pays. mais de quel pays ?",
       "years spent passing through other countries, other languages, other people’s mythologies, and now an ocean too. the only child of an agricultural civilization aboard, still wondering how far into the foreign one can go before the direction quietly turns homeward."
@@ -90,12 +88,12 @@
     "title": "while there is wind",
     "location": "open pacific",
     "paragraphs": [
-      "in 1890, [poincaré proved](https://henripoincarepapers.univ-nantes.fr/chp/hp-pdf/hp1890am.pdf) something that sounds like a consolation. leave certain closed systems alone for long enough, and almost every state they pass through will come back, as near as you like to how it was, infinitely often. even in that promise there is a distance between almost and exactly.",
-      "the thought keeps returning on watch. nothing in the mechanics forbids a wake from gathering itself up and handing back its energy. there are only overwhelmingly more ways for it to scatter. what feels like a law against return is closer to a matter of odds, and of how orderly the world was when it began.",
-      "the sails fill because the settling is unfinished. sunlight warms one part of the earth more than another, and the atmosphere works through the consequences. we raise a genoa into that unfinished business and call the result a passage to california.",
-      "i used to think of entropy as what happens afterward. rust on a fitting, mildew in a berth, the ruin that waits for a thing once its people stop attending to it. but it is already here, in the working boat, in the middle of the working day. a flame, a body, a civilization: each lasts by spending something. these few rooms crossing the sea, their continuance paid for beyond their walls.",
-      "the theorem gives no date for a return, and no assurance that anyone will be there to notice. it is easy to hear a promise in it, and to supply, without noticing, the person to whom it was made.",
-      "and the boat is not a closed system. to close it i would have to take in the sea, then the sky, then the sun. the room keeps growing around the thing i want returned.",
+      "in 1890, [poincaré proved](https://henripoincarepapers.univ-nantes.fr/chp/hp-pdf/hp1890am.pdf) that, when motion preserves phase-space volume within a region of finite volume, almost every initial state returns arbitrarily close to itself, infinitely often. positions and momenta approaching their old arrangement, to any specified precision. even in that promise, there is a distance between almost and exactly.",
+      "the thought keeps returning on watch. in reversible classical mechanics, reversing every momentum allows a history to run backward. a wake gathering itself up and handing back its energy belongs to that possibility, provided the surrounding motions conspire with impossible-looking precision. the usual statistical account traces our world's thermodynamic arrow to its low-entropy past. there are overwhelmingly more ways for the wake's energy to disperse than to gather. what feels like a law against return carries the weight of that inheritance.",
+      "the sails fill because the settling is unfinished. sunlight warms one part of the earth more than another and the atmosphere works through the consequences. we raise a genoa into that unfinished business and call the resulting motion a passage to california. at 2am the routing software proposes several ways of arriving sooner, and beneath its calculations lies an older arrangement: a hot sun, a cold sky, and between them enough available energy for weather, for hunger, for the improbable trouble of being alive.",
+      "i used to think of entropy as what happens afterward. rust on a fitting, mildew in a berth, the ruin that waits for a thing once its people stop attending to it. but it is already here, in the working boat, in the middle of the working day. every mile disperses energy into our wake; every watch consumes something that grew in soil we will never see. a flame, a body, a civilization: things sustained by a flow, producing entropy as they persist. these few rooms crossing the sea, their continuance paid for beyond their walls.",
+      "the theorem gives no date for a return. the waiting depends on the system, the starting state, how closely we ask it to come back. infinitely often contains no assurance that anyone will be there to notice. it is easy to hear a promise in those words, and to supply, without noticing, the person to whom it was made.",
+      "our boat exchanges heat and matter with the world; nothing establishes the theorem's conditions for her. enclosing her in the imagination would mean taking in the sea and atmosphere, then whatever sustains them. it would still leave the question of whether the universe itself qualifies. the room keeps growing around the thing i want returned.",
       "on the second night out the lights of the island went under the curve of the earth. the water behind us was already carrying our passage beyond anything we could retrieve. reversing the waypoints would only make another wake.",
       "above the cabin the genoa holds its shape: a thin, curved surface, kept full by air passing on. beneath it are our bunks, our unfinished food, our plans for land.",
       "for now the world is still uneven enough to take us there."
@@ -108,7 +106,6 @@
     "paragraphs": [
       "at dusk we poured rum over the side. the last light passed through it, a narrow vein of gold, then vanished between two waves.",
       "we had cursed this water with the same mouths we now raised to the bottle. salt at the lips, fire behind the teeth. for a little while the warmth went farther than the skin.",
-      "xerxes had the hellespont whipped for wrecking his bridge: three hundred lashes, and a pair of fetters thrown in for good measure. later, before he crossed, he poured an offering into it from a golden cup, then threw in the cup. herodotus could not say whether he was honoring the sun or apologizing to the sea. we had no gold. i think we were apologizing.",
       "let ivy take the rigging. let the mast put out leaves. let something older than our fear come barefoot across the deck.",
       "the bruises could come too. the wet clothes, the sleeplessness, all the small humiliations of having a body. there was room for them at this ridiculous feast, suspended over miles of dark water.",
       "the sea took its mouthful. ours burned all the way down."
@@ -138,11 +135,12 @@
       "now the thing meant to take water out of the boat was partly in the water. the captain went down after it, swearing into the open floor, his voice coming back from somewhere among the plumbing. the boat kept moving. the water kept moving. i was still on the floor. somewhere in this increasingly elaborate engineering problem was a jar of tomato sauce.",
       "i am beginning to know the boat through these interruptions. water along the hull, the rig under load, the engine through the soles of my feet: slowly, a normal against which something strange can announce itself. a few extra degrees of weather helm send attention back to the sails. a sound changes and the captain looks up. i am still learning which sounds deserve that look.",
       "later he showed me his notes: three pages of things to fix once we were back. each line an encounter i hadn't witnessed. a noise investigated, a part opened, a temporary solution that would need to become less temporary on land. he knew her well enough to fill them. earlier that day i had watched him disappear into her floor, swearing.",
-      "the open floor stayed with me: a room with its pipes showing. i thought of koolhaas's [delirious new york](https://www.phaidon.com/en-us/products/delirious-new-york-a-retroactive-manifesto-for-manhattan), the book i loved for its fever. manhattan as every desire stacked: a gymnasium on one floor, oysters on the next, a ballroom above the weather, each needing water, light, a way up, a way out. desire became a plumbing problem, the plumbing was solved, and the desire raised another floor.",
+      "the open floor stayed with me: a room with its pipes showing. i thought of koolhaas's [delirious new york](https://www.phaidon.com/en-us/products/delirious-new-york-a-retroactive-manifesto-for-manhattan), the book i loved for its fever. manhattan as a theory of what people would do if every desire could be stacked: a gymnasium on one floor, oysters on the next, a ballroom above the weather. each level sealed from the others, each needing water, light, a way up, a way out. a grid laid over an island, and on the grid, a delirium. desire became a plumbing problem, the plumbing was solved, and the desire raised another floor.",
       "a boat is the same wager, laid on its side and set loose. a skyscraper is a ship that dropped anchor in bedrock; a ship is a building that refused to stay put. both begin with the same unreasonable sentence: we will live here, where nothing wants us to.",
-      "so someone drew a hull. someone sealed it. someone else argued about the keel, and centuries of people who never met kept correcting the drawing. none of them would see this ocean from this deck. all of them were here anyway: in the bolt that held, in the pump the captain had sworn at, in the compartment beneath the floor where the tomato sauce had been waiting all along.",
+      "so someone drew a hull. someone sealed it. someone else argued about the keel, and centuries of people who never met kept correcting the drawing: where the water should go, where it must never go, how to take the wind, which wants nothing, and bend it into a destination. none of them would see this ocean from this deck. all of them were here anyway: in the bolt that held, in the pump the captain had sworn at, in the compartment beneath the floor where the tomato sauce had been waiting all along.",
       "from the inside, civilization looks less like a monument than a maintenance schedule: the long, unglamorous faith that the room will still be a room tomorrow.",
       "i have spent so much of my life wanting to enter unfamiliar worlds. i am only beginning to understand the appetite it takes to keep one working: to love it past the first astonishment, past the point where its failures become repetitive. to retrieve the lid. to clear the filter again. to keep three pages of notes because you intend to go back out.",
+      "and still, at night, with the lights low and the hull talking to the sea, the whole improbable thing seemed to me as bright as any skyline: a few lit rooms riding on black water, carried forward by everyone who ever believed a room could go somewhere.",
       "all this ocean, and we had brought a kitchen."
     ]
   },
@@ -166,7 +164,6 @@
       "long discussion on deck about helming style being attachment style at sea.",
       "we have the captain who talks sweetly to the boat, follows where she wants to go, trims gently, negotiates with wind and wave.",
       "then we have me wrestling this mf by the helm, boat heeled over, crew flying across the cockpit, three near mobs in pursuit of twelve knots, fully prepared to fuck everyone up.",
-      "xerxes whipped the sea and it took his ships anyway. the captain understands the lesson. i understand xerxes.",
       "if she won’t go where i want, we die together."
     ]
   },
@@ -197,17 +194,23 @@
     "title": "other watches",
     "location": "eastern north pacific",
     "paragraphs": [
-      "names, positions, destinations. after days of apparently empty water, the little triangles on the plotter made the world seem inhabited again.",
-      "each vessel reports its position, course, and speed. the plotter sets these against our own, as a relative position r and a relative velocity v, and asks one narrow question: if nobody changes anything, when will we be closest?",
-      "t* is the time until then, and d* the distance that will be left between us. a negative t* puts the moment behind us. a positive one is something still to prepare for.",
-      "most triangles pass without an alarm. the prediction keeps changing as new reports arrive, and is only as good as what was reported. we look up from the screen. there is still a sea to check it against.",
-      "behind each triangle another night was unfolding: the final weeks of a contract, perhaps, or the long interval between a message sent home and its reply. the plotter could estimate the distance between us, but nothing of what that distance meant to those aboard.",
+      "freighters have begun appearing on ais. names, positions, destinations. after days of apparently empty water, the little triangles made the world seem inhabited again.",
+      "among the reports each vessel broadcasts are its position, course, and speed. our plotter combines these with our own to find a relative position r and a relative velocity v. then it asks a narrow question: if both vessels hold their present course and speed, when will we come closest?",
+      "for a nonzero relative velocity, t* gives the time to closest approach and d* the separation then. a negative t* puts that moment behind us. a positive one gives us something still to prepare for.",
+      "most triangles pass without an alarm. a target becomes a warning when its predicted separation and time to closest approach fall within the limits we have set. a possible future asks for attention. the prediction keeps changing as new reports arrive; it is only as good as the positions and movements reported. we look up from the screen. there is still a sea to check it against.",
+      "behind each moving coordinate, another night was unfolding: the final weeks of a contract, perhaps, or the long interval between a message sent home and its reply. the plotter kept revising when the vessels might come closest. it could estimate their separation, but nothing of what that distance meant to those aboard.",
       "i thought of people i had met long after our lives first occupied the same city. the same platform, perhaps. a café on overlapping tuesdays. i wanted to believe we had passed near each other before, that something had happened before we knew to call it anything. even a perfect record of our positions could only tell me how close we had been. i would still have to invent what we had missed.",
-      "the difficulty changes once the other person can answer. in a paper where i once tried to model love this way, i wrote the other's best response as a function of mine. whatever i chose became one of the conditions under which you chose:",
-      "the algebra is tractable. the premise is extravagant: i have been given your objective. i could write down a loss for you, follow every consequence correctly, and still be describing someone else. sometimes i wonder how much of what i called understanding was a model i had become unusually good at defending.",
-      "at sea, the rules make a small part of a stranger’s future predictable. when two vessels under power are crossing and might collide, the one with the other to starboard gives way. the other holds its course and speed, and keeps watching.",
-      "steadiness is a gift to someone else’s computation. it lets them decide without having to guess every decision you might make in return. i had thought so much about the intelligence required to anticipate another person. less about what i could make easier for them to know.",
+      "the difficulty changes once the other person can answer. in a paper where i once tried to model love this way, i wrote the other's best response as a function of mine. my choice becomes one of the conditions under which you minimize a loss of your own:",
+      "suppose, generously, that this response is locally unique and differentiable. my loss then changes in two ways: through what i do directly, and through what you do in response. calling the resulting loss F makes the second dependence visible:",
+      "the second term was the part i kept thinking about. whatever i did would enter the conditions under which you decided what to do next. even waiting could change the answer. people anticipate this constantly. a message rewritten because of the reply imagined; a question withheld because of the silence expected. sometimes the difficulty is how much of the other person's future we have already supplied.",
+      "under the model's smoothness assumptions, with a nonsingular Hessian for the other's loss, that derivative can be recovered from the local curvature of the other's loss and the way our choices enter it. the algebra is tractable. the premise is extravagant: i have been given your objective.",
+      "i could write down a loss for you, differentiate it, follow every consequence correctly, and still be describing someone else. sometimes i wonder how much of what i called understanding was a model i had become unusually good at defending.",
+      "there is another difficulty. the best-response equation lets you finish adapting before i decide what comes next. actual people are still learning while the other moves. fatigue changes what feels bearable. time changes what matters. sometimes a relationship teaches us to want something we could not have put into its first equation. some of the difficulty belongs to the dynamics. we still answer for what we do inside them.",
+      "at sea, shared rules make a small part of another vessel's future more predictable. in the standard crossing case between two power-driven vessels in sight of one another, with a risk of collision, the vessel with the other to starboard gives way. the other initially holds course and speed. a sailing vessel and a freighter can come under different provisions; the responsibilities depend on the encounter.",
+      "the vessel holding steady still has to watch. it may act when the other is plainly failing to take appropriate action, and must act when the other can no longer prevent collision alone. its course is temporarily constrained so that someone else can plan. its responsibility continues.",
+      "steadiness is a gift to someone else's computation. it lets them make a decision without having to guess every decision you might make in return. i had thought so much about the intelligence required to anticipate another person. less about what i could make easier for them to know.",
       "to say what i mean. to make a promise whose shape survives the mood in which i made it. to tell someone when the course has changed, before asking why they are still following the old one.",
+      "a safe passing leaves the vessels free to continue toward separate destinations. a relationship has to discover which parts of the journey its people want to share. the geometry cannot choose that for them. neither can the rule about who should move first.",
       "the freighter passed. the distance opened. i never knew whether someone on its bridge had watched our little triangle as closely as i had watched theirs.",
       "i wanted to believe so. somewhere in that enormous dark shape, another person awake, making room for us."
     ],
@@ -219,6 +222,10 @@
       {
         "afterParagraph": 6,
         "id": "best-response"
+      },
+      {
+        "afterParagraph": 7,
+        "id": "total-response"
       }
     ]
   },
@@ -227,13 +234,12 @@
     "title": "a civilization of one",
     "location": "approaching monterey",
     "paragraphs": [
-      "suppose the self were not a person but an entire civilization. mine would not have begun in a fertile valley. it would be scattered ports and islands, with almost everything important on the far side of some water: knowledge in one city, capital in another, a person in a third. ships would matter more than houses. the world is not a homeland, its children would recite. it is a set of coordinates.",
-      "athens tried something like this. it built long walls down to its harbor, and when the war came it gave up the fields outside them, so that a city on the mainland could live as though it were an island. the walls held. the sea fed it. then it began to want an island it did not need, and sent its best ships to sicily. few out of many, thucydides says, returned home.",
-      "mine would be governed by whoever understood the storm first, and would forget to ask them to step down after it passed. it would grow rich by finding the chaos nobody had structured yet, then becoming the structure. its schools would set a single examination: no one is going to tell you what to do. what do you do? the graduates could become almost anything. they would be slower to say what was worth becoming.",
-      "its love poems would all have the same plot: i changed course to find you. beautiful poetry, terrible statistics. there would be fewer words for the years after that, when nobody is turning toward anyone and someone still has to clear the filter.",
-      "grand strategy, [gaddis writes](https://openlibrary.org/works/OL19742371W), is the alignment of potentially unlimited aspirations with necessarily limited capabilities. it is easy to hear the second half as the problem. but a person gets one hull and so many watches, and the limit is what turns a set of coordinates into a course.",
-      "no one would conquer this civilization. its ships would go on getting faster and its maps more exact, and there would be less and less that anyone was prepared to stay for. above the harbor, on the last wall standing:",
-      "they reached almost everywhere in the known world.\nthey never decided where to remain."
+      "last full day at sea.",
+      "on watch i kept wondering, if i were a civilization, what kind i would be.",
+      "mostly ports. a few islands. nobody farming. everyone extremely good at packing. beautiful maps, and no idea where to put the furniture.",
+      "the school exam would be one question: no one is going to tell you what to do. what do you do? everyone would pass. then someone would ask what they actually wanted, and the room would go quiet.",
+      "all the love songs would be about somebody changing course. none of them would be about the tuesday after.",
+      "it sounds like a good place. the ships are fast. there is always a light on in the harbor. but i have spent two weeks watching the captain climb down into the floor after the same pump, and i think he may be the only one of us who lives somewhere."
     ]
   },
   {

@@ -16,13 +16,9 @@ h1 { font: var(--type-xxl); letter-spacing: -.065em; }
 .passage { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); border-bottom: 1px solid var(--line); }
 .chart-panel { display: flex; flex-direction: column; position: sticky; top: 0; align-self: start; height: 100svh; padding: var(--s5) var(--gutter); overflow: hidden auto; scrollbar-width: none; }
 .journal-writing { min-width: 0; border-left: 1px solid var(--line); }
-.chart-wrap { flex: 1 0 auto; display: flex; flex-direction: column; gap: var(--s3); margin-bottom: var(--s3); }
-/* The wind map fills whatever height the panel has left. */
-.wind-map { position: relative; flex: 1 0 160px; overflow: hidden; background: var(--surface); }
-/* Drawn larger and scaled down, so its controls leave room for the map. */
-.wind-map { --scale: .6; }
-.wind-map iframe { position: absolute; top: 0; left: 0; width: calc(100% / var(--scale)); height: calc(100% / var(--scale)); transform: scale(var(--scale)); transform-origin: 0 0; border: 0; }
-#passage-chart { flex: none; display: block; width: 100%; overflow: hidden; }
+/* The map takes the height the dates leave free. */
+.chart-wrap { flex: 1; min-height: 160px; margin-bottom: var(--s3); }
+#passage-chart { display: block; width: 100%; height: 100%; overflow: hidden; }
 .port-dot { fill: var(--bg); stroke: var(--text); stroke-width: 1.5; }
 .port-labels { font-family: var(--font); font-size: calc(13px * var(--unit, 1.8)); }
 .port-labels { fill: var(--text); }
@@ -79,7 +75,6 @@ h1 { font: var(--type-xxl); letter-spacing: -.065em; }
 .sea-mapping { display: block; margin-top: var(--s1); }
 
 /* ── Close ── */
-.site-footer p { font: var(--type-xl); letter-spacing: -.03em; margin-bottom: var(--s5); }
 .site-footer div { display: flex; justify-content: space-between; gap: var(--s2); font: var(--type-s); }
 .site-footer a:hover { color: var(--muted); }
 
@@ -106,9 +101,7 @@ dialog::backdrop { background: rgb(0 0 0 / .85); }
   .passage { display: block; }
   .chart-panel { display: block; z-index: 4; height: auto; padding: var(--s2) var(--gutter) 0; background: var(--bg); border-bottom: 1px solid var(--line); }
   .chart-wrap, #chart-fix { display: none; }
-  .chart-panel.map-open .chart-wrap { display: flex; margin: 0 0 var(--s2); }
-  .chart-panel.map-open #passage-chart { max-height: 24svh; }
-  .wind-map { flex: none; height: 28svh; }
+  .chart-panel.map-open .chart-wrap { display: block; height: 30svh; margin: 0 0 var(--s2); }
   .chart-readout { padding: 0 0 var(--s2); border: 0; align-items: center; }
   #chart-day { margin: 0; }
   .mobile-chart-toggle { display: inline-flex; }
