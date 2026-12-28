@@ -81,27 +81,6 @@ fetch('resources/shelf.json?v=1').then(r => r.json()).then(shelf => {
   }
 }).catch(error => console.error('Shelves could not load:', error));
 
-const track = import('./pacificcrossing/track.js');
-track.then(({ trackPoints, trackMeta }) => {
-  const rad = degrees => degrees * Math.PI / 180;
-  let path = '', miles = 0;
-  trackPoints.forEach(([lat, lng, time], i) => {
-    const before = trackPoints[i - 1];
-    const gap = !before || time - before[2] > trackMeta.gapThresholdSeconds;
-    path += `${gap ? 'M' : 'L'}${((lng + 170) * 12.5).toFixed(1)},${((50 - lat) * 13).toFixed(1)}`;
-    if (before) {
-      const h = Math.sin(rad(lat - before[0]) / 2) ** 2
-        + Math.cos(rad(lat)) * Math.cos(rad(before[0])) * Math.sin(rad(lng - before[1]) / 2) ** 2;
-      miles += 2 * 3440.065 * Math.asin(Math.sqrt(h));
-    }
-  });
-  const hours = (trackPoints.at(-1)[2] - trackPoints[0][2]) / 3600;
-  $('crossing-route').setAttribute('d', path);
-  $('stat-distance').textContent = Math.round(miles).toLocaleString('en-US');
-  $('stat-days').textContent = Math.round(hours / 24);
-  $('stat-speed').textContent = (miles / hours).toFixed(1);
-}).catch(error => console.error('Track could not load:', error));
-
 // ── Project card ──
 const card = $('project');
 const cardImage = $('project-image');
@@ -253,42 +232,182 @@ function drawRing() {
 }
 
 function styleMap() {
+  // Dark space atmosphere for globe view — pure greyscale, no blue tint
   map.setFog({
-    range: [.5, 10],
-    color: 'rgb(12,12,12)',
-    'high-color': ['interpolate', ['linear'], ['zoom'], 4, 'rgb(120,120,120)', 8, 'rgb(6,6,6)'],
-    'horizon-blend': ['interpolate', ['linear'], ['zoom'], 4, .015, 8, .03],
-    'space-color': 'rgb(6,6,6)',
-    'star-intensity': 0,
+    'range': [0.5, 10],
+    'color': 'rgb(5, 5, 5)',
+    'high-color': ['interpolate', ['linear'], ['zoom'], 4, 'rgb(80, 80, 80)', 8, 'rgb(2, 2, 2)'],
+    'horizon-blend': ['interpolate', ['linear'], ['zoom'], 4, 0, 8, 0.03],
+    'space-color': 'rgb(0, 0, 0)',
+    'star-intensity': 0.15,
   });
-  const paint = (id, property, value) => { if (map.getLayer(id)) map.setPaintProperty(id, property, value); };
-  paint('land', 'background-color', '#1d1d1d');
-  paint('water', 'fill-color', '#0a0a0a');
-  paint('landuse', 'fill-color', '#1d1d1d');
-  paint('landcover', 'fill-color', '#1d1d1d');
-  paint('building', 'fill-color', '#1a1a1a');
-  let firstLabel;
-  for (const { id, type } of map.getStyle().layers) {
-    if (type === 'symbol') {
-      firstLabel ??= id;
-      map.setLayoutProperty(id, 'visibility', 'none');
-    } else if (type === 'line' && id.startsWith('admin')) {
-      map.setLayoutProperty(id, 'visibility', 'none');
-    } else if (type === 'line' && /road|bridge|tunnel/.test(id)) {
-      map.setPaintProperty(id, 'line-color', '#2e2e2e');
+
+  customizeDarkStyle();
+  try {
+    map.setLight({
+      anchor: 'viewport',
+      color: '#e0e0e0',
+      intensity: 0.25,
+      position: [1.5, 210, 30],
+    });
+  } catch(e) {}
+}
+function customizeDarkStyle() {
+  const layers = map.getStyle().layers;
+  if (!layers) return;
+
+  // Find the first symbol layer for inserting 3D buildings beneath labels
+  let labelLayerId;
+  for (const layer of layers) {
+    if (layer.type === 'symbol' && layer.layout && layer.layout['text-field']) {
+      labelLayerId = layer.id;
+      break;
     }
   }
+
+  // Darken water — pure black
+  try { map.setPaintProperty('water', 'fill-color', '#020202'); } catch(e) {}
+
+  // Darken land/background — pure greyscale
+  try { map.setPaintProperty('land', 'background-color', '#050505'); } catch(e) {}
+  if (map.getLayer('landcover')) map.setPaintProperty('landcover', 'fill-color', '#080808');
+  try { map.setPaintProperty('landuse', 'fill-color', '#080808'); } catch(e) {}
+
+  // Make roads very subtle
+  const roadLayers = layers.filter(l =>
+    l.id.includes('road') || l.id.includes('bridge') || l.id.includes('tunnel')
+  );
+  roadLayers.forEach(l => {
+    try {
+      if (l.type === 'line') {
+        map.setPaintProperty(l.id, 'line-color', '#0f0f0f');
+        map.setPaintProperty(l.id, 'line-opacity', 0.5);
+      }
+    } catch(e) {}
+  });
+
+  // Hide most labels for cleaner look (keep country/state)
+  layers.forEach(l => {
+    if (l.type === 'symbol') {
+      const id = l.id;
+      if (id.includes('place-city') || id.includes('poi') || id.includes('road-label') ||
+          id.includes('transit') || id.includes('natural') || id.includes('water-point')) {
+        try { map.setLayoutProperty(id, 'visibility', 'none'); } catch(e) {}
+      }
+      // Make remaining labels subtle
+      try { map.setPaintProperty(id, 'text-color', 'rgba(255,255,255,0.15)'); } catch(e) {}
+    }
+  });
+
+  // Subtle building fill at lower zooms
+  try {
+    map.setPaintProperty('building', 'fill-color', '#0a0a0a');
+    map.setPaintProperty('building', 'fill-opacity', 0.8);
+  } catch(e) {}
+
+  // ── ADD 3D BUILDING EXTRUSIONS ──
   map.addLayer({
-    id: '3d-buildings', source: 'composite', 'source-layer': 'building',
-    filter: ['==', 'extrude', 'true'], type: 'fill-extrusion', minzoom: 12,
+    id: '3d-buildings',
+    source: 'composite',
+    'source-layer': 'building',
+    filter: ['==', 'extrude', 'true'],
+    type: 'fill-extrusion',
+    minzoom: 12,
     paint: {
-      'fill-extrusion-color': ['interpolate', ['linear'], ['get', 'height'], 0, '#262626', 100, '#383838', 200, '#4a4a4a'],
-      'fill-extrusion-height': ['interpolate', ['linear'], ['zoom'], 12, 0, 12.5, ['get', 'height']],
-      'fill-extrusion-base': ['interpolate', ['linear'], ['zoom'], 12, 0, 12.5, ['get', 'min_height']],
-      'fill-extrusion-opacity': ['interpolate', ['linear'], ['zoom'], 12, 0, 13, .5, 16, .9],
+      'fill-extrusion-color': [
+        'interpolate', ['linear'], ['get', 'height'],
+        0, '#0c0c0c',
+        50, '#141414',
+        100, '#1a1a1a',
+        200, '#222222'
+      ],
+      'fill-extrusion-height': [
+        'interpolate', ['linear'], ['zoom'],
+        12, 0,
+        12.5, ['get', 'height']
+      ],
+      'fill-extrusion-base': [
+        'interpolate', ['linear'], ['zoom'],
+        12, 0,
+        12.5, ['get', 'min_height']
+      ],
+      'fill-extrusion-opacity': [
+        'interpolate', ['linear'], ['zoom'],
+        12, 0,
+        13, 0.5,
+        16, 0.85
+      ],
+      // Vertical gradient for depth/lighting
       'fill-extrusion-vertical-gradient': true,
     },
-  }, firstLabel);
+  }, labelLayerId);
+
+  // ── ADD TERRAIN ──
+  if (!map.getSource('mapbox-dem')) {
+    map.addSource('mapbox-dem', {
+      type: 'raster-dem',
+      url: 'mapbox://mapbox.terrain-rgb',
+      tileSize: 512,
+      maxzoom: 14,
+    });
+    map.setTerrain({ source: 'mapbox-dem', exaggeration: 1.5 });
+  }
+
+  // ── ADD BUILDING EDGE GLOW (subtle top highlight) ──
+  map.addLayer({
+    id: 'building-edges',
+    source: 'composite',
+    'source-layer': 'building',
+    filter: ['==', 'extrude', 'true'],
+    type: 'fill-extrusion',
+    minzoom: 14,
+    paint: {
+      'fill-extrusion-color': '#ffffff',
+      'fill-extrusion-height': ['get', 'height'],
+      'fill-extrusion-base': [
+        '-', ['get', 'height'], 0.5
+      ],
+      'fill-extrusion-opacity': 0.04,
+    },
+  });
+}
+
+function createFlightPaths() {
+  const features = [];
+  for (let i = 0; i < PROJECTS.length - 1; i++) {
+    const from = PROJECTS[i];
+    const to = PROJECTS[i + 1];
+    features.push({
+      type: 'Feature',
+      geometry: {
+        type: 'LineString',
+        coordinates: [
+          [from.lng, from.lat],
+          [to.lng, to.lat],
+        ],
+      },
+    });
+  }
+
+  if (map.getSource('flight-paths')) {
+    map.getSource('flight-paths').setData({ type: 'FeatureCollection', features });
+  } else {
+    map.addSource('flight-paths', {
+      type: 'geojson',
+      data: { type: 'FeatureCollection', features },
+    });
+
+    map.addLayer({
+      id: 'flight-paths-line',
+      source: 'flight-paths',
+      type: 'line',
+      paint: {
+        'line-color': 'rgba(255, 255, 255, 0.06)',
+        'line-width': 1,
+        'line-dasharray': [3, 4],
+      },
+    });
+  }
 }
 
 function spin() {
@@ -323,6 +442,7 @@ function startGlobe() {
       markers.push(element);
       new mapboxgl.Marker({ element }).setLngLat([project.lng, project.lat]).addTo(map);
     });
+    createFlightPaths();
     map.on('move', () => { drawRing(); drawConnector(); });
     drawRing();
     if (!reducedMotion.matches) spin();

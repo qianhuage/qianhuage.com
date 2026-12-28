@@ -48,12 +48,10 @@ body.console { overflow: hidden; }
 .projects button:focus-visible { outline-offset: -1px; }
 
 .crossing { display: flex; flex-direction: column; gap: var(--s2); }
-.crossing svg { flex: 1; min-height: 0; width: 100%; }
-.crossing path { fill: none; stroke: var(--text); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
-.crossing circle { fill: var(--bg); stroke: var(--text); stroke-width: 1.5; }
-.stats { display: grid; grid-template-columns: 1.7fr 1.3fr .7fr 1.2fr; gap: var(--s2); font: var(--type-s); }
-.stats div { display: flex; flex-direction: column-reverse; white-space: nowrap; }
-.stats dt { color: var(--muted); }
+.crossing img { display: block; flex: 1; min-height: 0; width: 100%; object-fit: cover; opacity: .8; transition: opacity .2s; }
+.crossing:hover img, .crossing:focus-visible img { opacity: 1; }
+.crossing-line { display: flex; justify-content: space-between; gap: var(--s2); font: var(--type-s); }
+.crossing-line span:last-child { color: var(--muted); }
 
 .shelves { display: grid; grid-template-rows: repeat(2, minmax(0, 1fr)); gap: var(--s2); }
 .shelf { display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: var(--s2); min-height: 0; }
@@ -82,8 +80,6 @@ body.console { overflow: hidden; }
 
 @media (max-width: 1180px) and (min-width: 901px) {
   :root { --gutter: 24px; }
-  .stats { grid-template-columns: repeat(3, auto); }
-  .stats div:first-child { display: none; }
 }
 /* Below three comfortable columns the panels stack in the same order. */
 @media (max-width: 900px) {
@@ -97,8 +93,4 @@ body.console { overflow: hidden; }
   .project { left: var(--gutter); right: var(--gutter); top: auto; bottom: var(--gutter); transform: none; width: auto !important; }
   .project img { max-height: 30svh; object-fit: cover; }
   .connector { display: none; }
-}
-@media (max-width: 480px) {
-  .stats { grid-template-columns: repeat(3, auto); }
-  .stats div:first-child { display: none; }
 }
