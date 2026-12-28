@@ -27,6 +27,8 @@ const PROJECTS = [
 ];
 
 const MAPBOX_TOKEN = 'pk.eyJ1IjoicWlhbmh1YSIsImEiOiJjbW5kdWIyNXQxaHA5MnBvdmZ3Y3NzbjhsIn0.nDjkQ8eb0S5MdldDa1dhKg';
+// Your Calendly event link, e.g. 'https://calendly.com/name/30min'. Empty hides the scheduler.
+const CALENDLY = '';
 const HOME = { lng: -150, lat: 30 };
 const CITY = { zoom: 15.5, pitch: 60, duration: 3500 };
 const SPIN = 0.012; // degrees per frame
@@ -166,7 +168,19 @@ $('project-close').addEventListener('click', goHome);
 
 // ── About ──
 const about = $('about');
-$('about-open').addEventListener('click', () => about.showModal());
+$('about-open').addEventListener('click', () => {
+  const scheduler = $('scheduler');
+  if (CALENDLY && !scheduler.src) {
+    const url = new URL(CALENDLY);
+    url.search = new URLSearchParams({
+      embed_domain: location.hostname, embed_type: 'Inline', hide_event_type_details: 1, hide_gdpr_banner: 1,
+      background_color: '060606', text_color: 'f2f2f2', primary_color: 'f2f2f2',
+    });
+    scheduler.src = url;
+    scheduler.hidden = false;
+  }
+  about.showModal();
+});
 $('about-close').addEventListener('click', () => about.close());
 about.addEventListener('click', event => { if (event.target === about) about.close(); });
 document.addEventListener('keydown', event => {

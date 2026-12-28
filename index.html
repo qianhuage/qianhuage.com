@@ -12,7 +12,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400&display=swap" rel="stylesheet">
   <link href="https://api.mapbox.com/mapbox-gl-js/v3.20.0/mapbox-gl.css" rel="stylesheet">
   <link rel="stylesheet" href="system.css?v=1">
-  <link rel="stylesheet" href="styles.css?v=console-3">
+  <link rel="stylesheet" href="styles.css?v=console-4">
 </head>
 <body class="console">
   <header class="topbar">
@@ -63,25 +63,17 @@
   </main>
 
   <dialog id="about" class="about" aria-labelledby="about-title">
-    <button id="about-close" class="button square" type="button" aria-label="Close">✕</button>
-    <h2 id="about-title">Qianhua Ge</h2>
-    <p>Founder, investor, designer, engineer.</p>
-    <p>Behind products used by millions.</p>
-    <dl class="awards">
-      <div><dt>French Design Award</dt><dd>Gold, 2026</dd></div>
-      <div><dt>IDA</dt><dd>Gold and Bronze, 2026</dd></div>
-    </dl>
-    <p>Also recognized by TechCrunch, Red Dot, iF, <a href="https://competition.adesignaward.com/design.php?ID=164183" target="_blank" rel="noopener noreferrer">A’Design</a>, EPDA, MUSE, AIGA, and NY Product Design Awards.</p>
-    <p>Clients across Asia, North America, and Europe.</p>
-    <p>LEED-accredited architect and ASA-certified sailor beyond tech.</p>
-    <div class="about-links">
-      <a class="button" href="https://www.linkedin.com/in/qianhuage/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-      <a class="button" href="https://www.instagram.com/geqianhua/" target="_blank" rel="noopener noreferrer">Instagram</a>
+    <div class="bio">
+      <button id="about-close" class="button square" type="button" aria-label="Close">✕</button>
+      <h2 id="about-title">Qianhua Ge</h2>
+      <p>Founder, investor, designer, engineer. Behind products used by millions, with clients across Asia, North America, and Europe.</p>
+      <p>Recognized by French Design Award, IDA, Red Dot, iF, A’Design, EPDA, MUSE, AIGA, NY Product Design Awards, and TechCrunch.</p>
+      <p>LEED-accredited architect and ASA-certified sailor beyond tech.</p>
     </div>
-    <p class="small muted">Map © <a href="https://www.mapbox.com/about/maps/" target="_blank" rel="noopener noreferrer">Mapbox</a> © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a></p>
+    <iframe id="scheduler" class="scheduler" title="Schedule a call with Qianhua Ge" hidden></iframe>
   </dialog>
 
   <script defer src="https://api.mapbox.com/mapbox-gl-js/v3.20.0/mapbox-gl.js"></script>
-  <script defer src="script.js?v=console-3"></script>
+  <script defer src="script.js?v=console-4"></script>
 </body>
 </html>
