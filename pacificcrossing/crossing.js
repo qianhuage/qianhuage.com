@@ -149,7 +149,7 @@ function closeMobileChart() {
   $("#chart-toggle").setAttribute("aria-expanded", "false");
   }
 async function buildJournal() {
-  const response = await fetch("./entries.json?v=57");
+  const response = await fetch("./entries.json?v=58");
   if (!response.ok) throw new Error("Could not load the journal");
   const manuscript = await response.json();
   const entries = manuscript;
