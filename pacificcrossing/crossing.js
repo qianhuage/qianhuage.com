@@ -1,6 +1,5 @@
 import { dayMedia, shoreMedia } from "./media.js?v=33";
-import { createJournalEquation } from "./journal-equations.js?v=1";
-import { createCivilizationMap } from "./civilization.js?v=21";
+import { createJournalEquation } from "./journal-equations.js?v=2";
 import { trackPoints, trackMeta } from "./track.js";
 import { createSeaScore } from "./sea-score.js?v=42";
 const $ = (selector) => document.querySelector(selector);
@@ -150,13 +149,10 @@ function closeMobileChart() {
   $("#chart-toggle").setAttribute("aria-expanded", "false");
   }
 async function buildJournal() {
-  const response = await fetch("./entries.json?v=53");
+  const response = await fetch("./entries.json?v=54");
   if (!response.ok) throw new Error("Could not load the journal");
   const manuscript = await response.json();
-  const essayResponse = await fetch("./civilization-essay.json?v=22");
-  if (!essayResponse.ok) throw new Error("Could not load the essay");
-  const civilization = await essayResponse.json();
-  const entries = manuscript.filter((entry) => entry.day !== 28);
+  const entries = manuscript;
   const shoreResponse = await fetch("./after-landfall.json?v=27");
   if (shoreResponse.ok) {
     const shore = await shoreResponse.json();
@@ -172,9 +168,6 @@ async function buildJournal() {
   const shoreGallery = createDailyGallery(shoreMedia, "shore");
   shoreGallery.setAttribute("aria-label", "After landfall film");
   $("#homeward").append(shoreGallery);
-  if (civilization) {
-    $("#civilization-map").replaceChildren(createCivilizationMap(civilization));
-  }
   const container = $("#entries");
   container.replaceChildren();
   const course = $("#course");
@@ -361,15 +354,11 @@ async function buildJournal() {
       location.hash = `day-${entries[active + 1].day}`;
   });
   setActive(0);
-  window.addEventListener("hashchange", () => {
-    if (location.hash !== "#day-28") return;
-    history.replaceState(null, "", "#civilization");
-    $("#civilization").scrollIntoView({ behavior: "instant" });
-  });
-  if (location.hash === "#day-28")
-    history.replaceState(null, "", "#civilization");
+  // The civilization essay used to be its own section.
+  if (/^#civilization/.test(location.hash))
+    history.replaceState(null, "", "#day-28");
   if (
-    /^#(?:day-\d+|sea-score|homeward|civilization(?:-atlas)?)$/.test(
+    /^#(?:day-\d+|sea-score|homeward)$/.test(
       location.hash,
     )
   )
