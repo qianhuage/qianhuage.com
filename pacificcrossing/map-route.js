@@ -24,7 +24,7 @@ export function createCrossingMapRoute({ map }) {
   }
   map.on('style.load',install);
   if(map.isStyleLoaded())install();else map.once('load',install);
-  map.on('click','pacific-crossing-hit',()=>location.assign('/pacificcrossing/'));
+  map.on('click','pacific-crossing-hit',()=>location.assign(new URL('./index.html',import.meta.url)));
   map.on('mouseenter','pacific-crossing-hit',()=>{map.getCanvas().style.cursor='pointer';});
   map.on('mouseleave','pacific-crossing-hit',()=>{map.getCanvas().style.cursor='';});
 }

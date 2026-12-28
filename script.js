@@ -482,7 +482,7 @@ function startGlobe() {
     }, 150);
   }).observe(stage);
 
-  import('./pacificcrossing/map-route.js?v=2')
+  import('./pacificcrossing/map-route.js?v=3')
     .then(({ createCrossingMapRoute }) => createCrossingMapRoute({ map }))
     .catch(error => console.error('Pacific Crossing route could not load:', error));
 }
