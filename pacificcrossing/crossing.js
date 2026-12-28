@@ -2,11 +2,7 @@ import { dayMedia, shoreMedia } from "./media.js?v=33";
 import { createJournalEquation } from "./journal-equations.js?v=1";
 import { createCivilizationMap } from "./civilization.js?v=21";
 import { trackPoints, trackMeta } from "./track.js";
-import { createPassageReplay } from "./passage-replay.js?v=13";
-import { setupWeatherLayers } from "./weather-layers.js?v=14";
 import { createSeaScore } from "./sea-score.js?v=42";
-createPassageReplay(document.querySelector("#passage-replay"));
-setupWeatherLayers();
 const $ = (selector) => document.querySelector(selector);
 const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 const dialog = $("#media-dialog");
@@ -373,7 +369,7 @@ async function buildJournal() {
   if (location.hash === "#day-28")
     history.replaceState(null, "", "#civilization");
   if (
-    /^#(?:day-\d+|sea-score|homeward|tracking|civilization(?:-atlas)?)$/.test(
+    /^#(?:day-\d+|sea-score|homeward|civilization(?:-atlas)?)$/.test(
       location.hash,
     )
   )
@@ -383,11 +379,11 @@ async function buildJournal() {
   updateFromScroll();
 }
 // Chart labels stay at the shared small size however far the drawing is scaled.
-for (const chart of document.querySelectorAll("#passage-chart, .replay-chart"))
-  new ResizeObserver(() => {
-    const scale = chart.getScreenCTM()?.a;
-    if (scale) chart.style.setProperty("--unit", 1 / scale);
-  }).observe(chart);
+const chart = $("#passage-chart");
+new ResizeObserver(() => {
+  const scale = chart.getScreenCTM()?.a;
+  if (scale) chart.style.setProperty("--unit", 1 / scale);
+}).observe(chart);
 
 buildJournal().catch(() => {
   $("#entries").innerHTML =

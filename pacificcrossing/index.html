@@ -26,8 +26,8 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="../system.css?v=1" />
-    <link rel="stylesheet" href="./crossing.css?v=system-2" />
-    <script src="./crossing.js?v=system-2" type="module"></script>
+    <link rel="stylesheet" href="./crossing.css?v=system-5" />
+    <script src="./crossing.js?v=system-5" type="module"></script>
   </head>
   <body>
     <a class="skip-link" href="#journal">Skip to journal</a>
@@ -74,7 +74,7 @@
           <div class="chart-wrap">
             <svg
               id="passage-chart"
-              viewBox="0 0 760 500"
+              viewBox="100 105 640 335"
               role="img"
               aria-labelledby="chart-title chart-description"
             >
@@ -158,7 +158,14 @@
                 <circle r="3.5" fill="#f2f2f2" />
               </g>
             </svg>
-            
+            <div class="wind-map">
+              <iframe
+                title="PredictWind map of today’s wind for Atalanta"
+                src="https://www.predictwind.com/tracking/Atalanta1?layer=Wind&amp;symbol=WindStreamlines&amp;routing=false"
+                loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin"
+              ></iframe>
+            </div>
           </div>
           <div class="chart-readout">
             <div>
@@ -203,85 +210,6 @@
             <div id="homeward-copy" class="entry-copy"></div>
           </article>
         </div>
-      </section>
-      <section
-        id="tracking"
-        class="tracking-section"
-        aria-labelledby="tracking-title"
-      >
-        <header class="tracking-heading">
-          <h2 id="tracking-title">the passage, charted</h2>
-          <a
-            href="https://www.predictwind.com/tracking/Atalanta1"
-            target="_blank"
-            rel="noopener"
-            class="button"
-            >PredictWind ↗</a
-          >
-        </header>
-        <div
-          class="weather-tabs tabs"
-          role="tablist"
-          aria-label="Passage map layers"
-        >
-          <button
-            id="wind-tab"
-            class="tab"
-            type="button"
-            role="tab"
-            aria-selected="true"
-            aria-controls="weather-map"
-            data-weather="Wind"
-          >
-            Wind
-          </button>
-          <button
-            id="current-tab"
-            class="tab"
-            type="button"
-            role="tab"
-            aria-selected="false"
-            aria-controls="weather-map"
-            tabindex="-1"
-            data-weather="Current"
-          >
-            Current
-          </button>
-          <button
-            id="route-tab"
-            class="tab"
-            type="button"
-            role="tab"
-            aria-selected="false"
-            aria-controls="passage-replay"
-            tabindex="-1"
-            data-weather="route"
-          >
-            Route replay
-          </button>
-        </div>
-        <div id="weather-map" role="tabpanel" aria-labelledby="wind-tab">
-          <iframe
-            title="PredictWind wind map for Atalanta"
-            src="https://www.predictwind.com/tracking/Atalanta1?layer=Wind&amp;symbol=WindStreamlines&amp;routing=false"
-            loading="lazy"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen
-          ></iframe>
-        </div>
-        <div
-          id="passage-replay"
-          class="passage-replay"
-          role="tabpanel"
-          aria-labelledby="route-tab"
-          hidden
-        ></div>
-        <p id="weather-note" class="small muted">
-          Wind and current show today’s conditions.
-        </p>
-        <p id="route-note" class="small muted" hidden>
-          GPS by PredictWind. Dashed lines mark gaps in the recording.
-        </p>
       </section>
       <section
         id="civilization"

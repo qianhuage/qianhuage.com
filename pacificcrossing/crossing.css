@@ -14,20 +14,24 @@ h1 { font: var(--type-xxl); letter-spacing: -.065em; }
 
 /* ── Journal: chart on the left, writing on the right ── */
 .passage { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); border-bottom: 1px solid var(--line); }
-.chart-panel { position: sticky; top: 0; align-self: start; height: 100svh; padding: var(--s5) var(--gutter); overflow: hidden auto; scrollbar-width: none; }
+.chart-panel { display: flex; flex-direction: column; position: sticky; top: 0; align-self: start; height: 100svh; padding: var(--s5) var(--gutter); overflow: hidden auto; scrollbar-width: none; }
 .journal-writing { min-width: 0; border-left: 1px solid var(--line); }
-.chart-wrap { margin-bottom: var(--s3); }
-#passage-chart { display: block; width: 100%; overflow: hidden; }
+.chart-wrap { flex: 1 0 auto; display: flex; flex-direction: column; gap: var(--s3); margin-bottom: var(--s3); }
+/* The wind map fills whatever height the panel has left. */
+.wind-map { position: relative; flex: 1 0 160px; overflow: hidden; background: var(--surface); }
+/* Drawn larger and scaled down, so its controls leave room for the map. */
+.wind-map { --scale: .6; }
+.wind-map iframe { position: absolute; top: 0; left: 0; width: calc(100% / var(--scale)); height: calc(100% / var(--scale)); transform: scale(var(--scale)); transform-origin: 0 0; border: 0; }
+#passage-chart { flex: none; display: block; width: 100%; overflow: hidden; }
 .port-dot { fill: var(--bg); stroke: var(--text); stroke-width: 1.5; }
-.port-labels, .replay-map-label, .replay-ports text { font-family: var(--font); font-size: calc(13px * var(--unit, 1.8)); }
-.port-labels, .replay-ports text { fill: var(--text); }
-.replay-map-label { fill: var(--muted); }
+.port-labels { font-family: var(--font); font-size: calc(13px * var(--unit, 1.8)); }
+.port-labels { fill: var(--text); }
 .chart-readout { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--s2); padding: var(--s3) 0; border-top: 1px solid var(--line); }
 #chart-day { font: var(--type-l); letter-spacing: -.02em; margin-bottom: var(--s1); }
 #chart-place, #chart-fix { font: var(--type-s); color: var(--muted); }
 .chart-controls { display: flex; gap: var(--s1); }
 .mobile-chart-toggle { display: none; }
-.date-nav { display: flex; padding: var(--s2) 0; border-block: 1px solid var(--line); overflow-x: auto; scrollbar-width: none; }
+.date-nav { flex: none; display: flex; padding: var(--s2) 0; border-block: 1px solid var(--line); overflow-x: auto; scrollbar-width: none; }
 .date-nav a { flex: 1 0 20px; display: grid; place-items: center; height: 32px; font: var(--type-s); color: var(--muted); }
 .date-nav a:hover { color: var(--text); }
 .date-nav a[aria-current="true"] { background: var(--text); color: var(--bg); }
@@ -57,28 +61,8 @@ h1 { font: var(--type-xxl); letter-spacing: -.065em; }
 .gallery-controls button { position: relative; top: -28px; }
 
 /* ── Full-width sections ── */
-.tracking-section, .civilization-section, .site-footer { padding: var(--s6) var(--gutter); }
-.tracking-section, .civilization-section { border-bottom: 1px solid var(--line); }
-.tracking-heading { display: flex; align-items: center; justify-content: space-between; gap: var(--s3); margin-bottom: var(--s3); }
-.weather-tabs { margin-bottom: var(--s3); border-bottom: 1px solid var(--line); }
-.weather-tabs .tab { margin-bottom: -1px; }
-#weather-map iframe { display: block; width: 100%; height: clamp(480px, 76svh, 800px); border: 0; background: var(--surface); }
-.tracking-section > p { margin-top: var(--s2); }
-
-.passage-replay { border: 1px solid var(--line); padding: var(--s3); }
-.replay-chart { display: block; width: 100%; height: clamp(320px, 60svh, 640px); }
-.replay-route, .replay-traveled, .replay-gaps { fill: none; stroke: var(--muted); stroke-linejoin: round; }
-.replay-route { opacity: .4; }
-.replay-traveled { stroke: var(--text); }
-.replay-gaps { stroke-dasharray: 2 4; }
-.replay-ports circle { fill: var(--bg); stroke: var(--text); }
-.replay-readout { display: flex; align-items: baseline; justify-content: space-between; gap: var(--s2); flex-wrap: wrap; padding: var(--s3) 0 var(--s2); }
-.replay-date { font: var(--type-l); letter-spacing: -.02em; }
-.replay-coordinates, .replay-range { font: var(--type-s); color: var(--muted); }
-.replay-controls { display: flex; gap: var(--s2); }
-.replay-timeline { flex: 1; min-width: 0; }
-.replay-timeline input { display: block; width: 100%; height: var(--control); margin: 0; accent-color: var(--text); cursor: pointer; }
-.replay-range { display: flex; justify-content: space-between; }
+.civilization-section, .site-footer { padding: var(--s6) var(--gutter); }
+.civilization-section { border-bottom: 1px solid var(--line); }
 
 /* ── A civilization of one ── */
 .civilization-intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--s3); margin-bottom: var(--s4); }
@@ -144,13 +128,17 @@ dialog::backdrop { background: rgb(0 0 0 / .85); }
   :root { --gutter: 24px; }
   .chart-readout { flex-direction: column; }
 }
+@media (max-height: 760px) and (min-width: 701px) {
+  .chart-panel { padding-block: var(--s3); }
+}
 @media (max-width: 700px) {
   html { scroll-padding-top: 147px; }
   .passage { display: block; }
-  .chart-panel { z-index: 4; height: auto; padding: var(--s2) var(--gutter) 0; background: var(--bg); border-bottom: 1px solid var(--line); }
+  .chart-panel { display: block; z-index: 4; height: auto; padding: var(--s2) var(--gutter) 0; background: var(--bg); border-bottom: 1px solid var(--line); }
   .chart-wrap, #chart-fix { display: none; }
-  .chart-panel.map-open .chart-wrap { display: block; margin: 0 0 var(--s2); }
-  .chart-panel.map-open #passage-chart { max-height: 30svh; }
+  .chart-panel.map-open .chart-wrap { display: flex; margin: 0 0 var(--s2); }
+  .chart-panel.map-open #passage-chart { max-height: 24svh; }
+  .wind-map { flex: none; height: 28svh; }
   .chart-readout { padding: 0 0 var(--s2); border: 0; align-items: center; }
   #chart-day { margin: 0; }
   .mobile-chart-toggle { display: inline-flex; }
@@ -164,7 +152,7 @@ dialog::backdrop { background: rgb(0 0 0 / .85); }
   .atlas-explorer { height: 75svh; border-left: 0; border-top: 1px solid var(--line); }
   .atlas-dialog { overflow: auto; }
   .atlas-dialog .civilization-atlas { height: auto; }
-  .atlas-toolbar, .atlas-chapter-select, .atlas-reading, .passage-replay { padding-inline: var(--s2); }
+  .atlas-toolbar, .atlas-chapter-select, .atlas-reading { padding-inline: var(--s2); }
   .sea-signals { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .sea-frame-footer { inset: 0 0 auto; padding: var(--s2); background: none; }
 }
