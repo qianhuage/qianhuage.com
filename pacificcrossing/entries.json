@@ -1,0 +1,373 @@
+[
+  {
+    "day": 12,
+    "title": "departure",
+    "location": "honolulu, hawaiʻi",
+    "paragraphs": [
+      "i have usually managed fear by leaving everything until the last possible moment. there is always a bag to pack, a message to answer, some small administrative emergency to stand between me and the thing i have agreed to do. then the preparations end. the pacific remains.",
+      "seasick before we had even left the anchorage. on a map the crossing had seemed to concern distance. now it concerned my stomach, the angle of the deck, the fittings that would have to hold when there was no shop to return to. during the final inspection we found another one that needed attention. fixed it. this was how the great departure actually began: with something small enough to put a hand around.",
+      "i wanted to go. the fear was real, and so was the desire, each making the other harder to dismiss. if something scares you and excites you at the same time, go full speed ahead. i can say that more easily on land. aboard, it means doing the next necessary thing while still afraid.",
+      "honolulu was still there. for a little longer, leaving remained something we could decide against."
+    ]
+  },
+  {
+    "day": 13,
+    "title": "leaving land",
+    "location": "hawaiian waters, northeastbound",
+    "paragraphs": [
+      "the mountains flattened against the horizon. later the lights dwindled, until the place we had left could be held in a glance and then could no longer be found at all. it seemed an inadequate disappearance for an island: all that ground, all those lives, removed by the curvature of the earth.",
+      "the last green we will see for weeks, except whatever is growing on my back.",
+      "four-hour watches around the clock. wind, weather, sail changes, engine hours, meals eaten at an angle. the next alarm mattered more than the name of the day. while one person slept, someone else kept the boat moving through a darkness the sleeper would never see.",
+      "i had imagined departure as a clean division. yet the people on shore continued inside the smallest things i thought to tell them. the island was gone; the impulse to turn and point something out remained. there were already sentences accumulating for people who were not here."
+    ]
+  },
+  {
+    "day": 14,
+    "title": "stardust",
+    "location": "open pacific, north of hawaiʻi",
+    "paragraphs": [
+      "the consolation of the 8pm–12am and 4am–8am watches: bioluminescence trembling along the wave crests all night. overhead, more than four thousand stars. the masthead moved through the milky way, as though shaking stardust loose into the sea.",
+      "the last time i remember stars like this was at a camp in nepal, with mom. middle school then. whatever we said beneath them has disappeared, though the sky remains. there must have been so much ordinary conversation in those days, whole afternoons of it, spent with the extravagance of people who expected an endless supply.",
+      "these past few nights, sleep in the pitching bunk has kept returning me to childhood. dad catching a butterfly and handing it to me. beijing, the 2008 olympics. things untouched for years, suddenly happening again. nothing in the dreams acknowledges the interval. everyone goes on being the age they were; the afternoon has yet to end.",
+      "旧梦依稀，往事迷离。",
+      "as a child, i used to roll toward the edge of the bed, frighten myself with how close i was to falling, then roll back. now the boat heels and, for a moment on waking, the bed could be either bed. the years have not quite arranged themselves. somewhere beyond the dark there ought to be the rest of the house, and beyond the house a morning in which none of this has happened yet.",
+      "then water strikes the hull. a line moves against the mast. slowly the room becomes a cabin again.",
+      "back on watch, a meteor crossed the dark. for a moment, there you all were again, the ones time had carried elsewhere. how casually we had lived through those days, leaving things unsaid because it was late, because we were tired, because there would be time tomorrow.",
+      "some absences, apparently, still answer to falling stars.",
+      "painfully cliché in writing, strangely literal in reality."
+    ]
+  },
+  {
+    "day": 15,
+    "title": "off watch",
+    "location": "open pacific",
+    "paragraphs": [
+      "off watch at dawn.",
+      "later that night the moon kept sinking behind enormous black swells, disappearing completely and returning a few seconds later as the boat climbed again.",
+      "somewhere beside the hull, invisible dolphins were giggling in the dark.",
+      "deeply unserious creatures for such an ominous sea."
+    ]
+  },
+  {
+    "day": 16,
+    "title": "storm",
+    "location": "open pacific",
+    "paragraphs": [
+      "storm. nearly thrown overboard.",
+      "the bow started taking on water, so every wave that slammed into it sent a thirty degree waterfall across the cabin and straight onto my already damp bed.",
+      "rain coming down from the sky, the sea raining back upward.",
+      "everything wet. sheets wet. clothes wet. skin wet. sleep wet.",
+      "lying in it, i realized i have never really been dry.",
+      "一生好像总是随水飘零。从母亲的羊水中来，长在长江沧浪之畔，后来到太平洋边的小镇上学、生活。在波罗的海边过了两三个漫长的夏天，也曾熬过挪威海的极夜，再又是短暂地漂过安达曼与亚得里亚海，都是匆匆的。也说不清是水跟着我，还是我跟着水。桃花流水窅然去，别有天地非人间。",
+      "then period cramps hit, bleeding and wailing on deck, and the entire male crew looks over and goes please don't kill us.",
+      "the modern crucible."
+    ]
+  },
+  {
+    "day": 17,
+    "title": "watch",
+    "location": "open pacific",
+    "paragraphs": [
+      "on watch, the conversation turned to music. beyond the rail, a phrase kept forming and dispersing: several short crests, a long interval, then a darker fold travelling across the others. the sea offered no silence between events. deciding where a note began would already be an act of composition.",
+      "parameterization begins with that decision. choose a sampling interval, a threshold for an event, a scale against which change becomes perceptible. crest spacing, surface relief, colour, direction: a continuous field reduced to a changing vector. map its components into onset density, pitch intervals, harmonic weight, timbre, stereo position. a cloud crosses the water and several dimensions move together. the score bends before another note has sounded.",
+      "the earlier motion-capture patch in max gave an ambient symphony the dimensions of a hand. distance between joints, the velocity of an opening palm, a gesture held long enough to become a sustained tone. with the sea, the difficulty becomes ontological: what counts as a body here? a wave keeps its apparent identity while water passes through it. two crests merge; the tracker must decide whether something has continued, disappeared, or begun. every threshold quietly makes a claim about what exists.",
+      "give the patch memory. let each incoming frame revise a state that still contains the previous ones; let that state alter the conditions under which the next event becomes audible. a long swell could gradually widen the harmonic range. repeated turbulence could accumulate voices, then leave them decaying through a calm. the mapping itself could evolve on a slower clock than the waves. a brief disturbance would pass through a system already changed by the afternoon.",
+      "composition moves into the choice of constraints: how much history to retain, how readily to change, what must remain invariant for a phrase to be recognizable. the footage can loop; a system carrying its own history need never return to the same place. somewhere between the threshold and its revision, the sea acquires a temporary grammar. another crest arrives and puts it under pressure."
+    ]
+  },
+  {
+    "day": 18,
+    "title": "the foreign, the homeward",
+    "location": "around 30 degrees north",
+    "paragraphs": [
+      "one week into the pacific. somewhere around thirty degrees north, the trades fell away. the sails lost their shape, the boat stopped leaning, and the engine began its steady work beneath our feet. a boundary from a geography textbook had acquired a sound.",
+      "i had grown up with those arrows: belts of wind circling a diagram of the earth. to live inside one was to discover how much a diagram leaves out. salt drying and returning, the weight of a sheet, the hours needed to cross a space the eye passes over in a second. even the calm had consequences. we still had to get somewhere, and diesel was finite.",
+      "realized today that everyone aboard is blue eyed like the ocean, blond like the sun. their blue and gold summoned a landscape remembered but never mine: summer green and golden, lindens in bloom, nightingales among the leaves, myrtle and laurel beyond. a nostalgia i acquired the way one acquires a second language: late, by imitation, and eventually without an accent.",
+      "le mal du pays. mais de quel pays ?",
+      "years spent passing through other countries, other languages, other people’s mythologies, and now an ocean too. the only child of an agricultural civilization aboard, still wondering how far into the foreign one can go before the direction quietly turns homeward."
+    ]
+  },
+  {
+    "day": 19,
+    "title": "while there is wind",
+    "location": "open pacific",
+    "paragraphs": [
+      "in 1890, [poincaré proved](https://henripoincarepapers.univ-nantes.fr/chp/hp-pdf/hp1890am.pdf) that, when motion preserves phase-space volume within a region of finite volume, almost every initial state returns arbitrarily close to itself, infinitely often. positions and momenta approaching their old arrangement, to any specified precision. even in that promise, there is a distance between almost and exactly.",
+      "the thought keeps returning on watch. in reversible classical mechanics, reversing every momentum allows a history to run backward. a wake gathering itself up and handing back its energy belongs to that possibility, provided the surrounding motions conspire with impossible-looking precision. the usual statistical account traces our world's thermodynamic arrow to its low-entropy past. there are overwhelmingly more ways for the wake's energy to disperse than to gather. what feels like a law against return carries the weight of that inheritance.",
+      "the sails fill because the settling is unfinished. sunlight warms one part of the earth more than another and the atmosphere works through the consequences. we raise a genoa into that unfinished business and call the resulting motion a passage to california. at 2am the routing software proposes several ways of arriving sooner, and beneath its calculations lies an older arrangement: a hot sun, a cold sky, and between them enough available energy for weather, for hunger, for the improbable trouble of being alive.",
+      "i used to think of entropy as what happens afterward. rust on a fitting, mildew in a berth, the ruin that waits for a thing once its people stop attending to it. but it is already here, in the working boat, in the middle of the working day. every mile disperses energy into our wake; every watch consumes something that grew in soil we will never see. a flame, a body, a civilization: things sustained by a flow, producing entropy as they persist. these few rooms crossing the sea, their continuance paid for beyond their walls.",
+      "the theorem gives no date for a return. the waiting depends on the system, the starting state, how closely we ask it to come back. infinitely often contains no assurance that anyone will be there to notice. it is easy to hear a promise in those words, and to supply, without noticing, the person to whom it was made.",
+      "our boat exchanges heat and matter with the world; nothing establishes the theorem's conditions for her. enclosing her in the imagination would mean taking in the sea and atmosphere, then whatever sustains them. it would still leave the question of whether the universe itself qualifies. the room keeps growing around the thing i want returned.",
+      "on the second night out the lights of the island went under the curve of the earth. the water behind us was already carrying our passage beyond anything we could retrieve. reversing the waypoints would only make another wake.",
+      "above the cabin the genoa holds its shape: a thin, curved surface, kept full by air passing on. beneath it are our bunks, our unfinished food, our plans for land.",
+      "for now the world is still uneven enough to take us there."
+    ]
+  },
+  {
+    "day": 20,
+    "title": "a little rum for the ocean",
+    "location": "open pacific",
+    "paragraphs": [
+      "at dusk we poured rum over the side. the last light passed through it, a narrow vein of gold, then vanished between two waves.",
+      "we had cursed this water with the same mouths we now raised to the bottle. salt at the lips, fire behind the teeth. for a little while the warmth went farther than the skin.",
+      "let ivy take the rigging. let the mast put out leaves. let something older than our fear come barefoot across the deck.",
+      "the bruises could come too. the wet clothes, the sleeplessness, all the small humiliations of having a body. there was room for them at this ridiculous feast, suspended over miles of dark water.",
+      "the sea took its mouthful. ours burned all the way down."
+    ]
+  },
+  {
+    "day": 21,
+    "title": "彼岸",
+    "location": "open pacific",
+    "paragraphs": [
+      "又一位亲人离开了，收到消息的我正在太平洋中央一路向东。",
+      "水流往后，一直到地平线消失不见，去向哪里呢？最终会抵达彼岸的家吗？",
+      "我无法框住流逝，但如果流向更广阔的他方，像鸟，像浪，也是一种祝福。万物荣枯如常，生命在目所不及的地方依旧流淌。"
+    ],
+    "language": "zh-Hans"
+  },
+  {
+    "day": 22,
+    "title": "learning the boat",
+    "location": "open pacific",
+    "paragraphs": [
+      "days at sea have begun to reorganize what i know. hydrodynamics is the rudder loading through the wheel, the stern lifting beneath a swell, the difference between fighting a wave and letting the hull move with it. hydraulics, meanwhile, stopped working for a while. we had to flush the system with oil. an education in the distinction.",
+      "later i was lying on my stomach with the floor open, rummaging through the compartment underneath for tomato sauce. we were going to have pasta for dinner. instead, i found water where i was fairly sure we had agreed there should not be water.",
+      "the captain arrived carrying a pump with the air of someone coming to settle a personal dispute.",
+      "then everything required another thing. the pump required attention. the attention required taking the pump apart. the filter was clogged again. the boat rolled. the filter lid fell into the bilge.",
+      "a small, definitive plop.",
+      "now the thing meant to take water out of the boat was partly in the water. the captain went down after it, swearing into the open floor, his voice coming back from somewhere among the plumbing. the boat kept moving. the water kept moving. i was still on the floor. somewhere in this increasingly elaborate engineering problem was a jar of tomato sauce.",
+      "i am beginning to know the boat through these interruptions. water along the hull, the rig under load, the engine through the soles of my feet: slowly, a normal against which something strange can announce itself. a few extra degrees of weather helm send attention back to the sails. a sound changes and the captain looks up. i am still learning which sounds deserve that look.",
+      "later he showed me his notes: three pages of things to fix once we were back. each line an encounter i hadn't witnessed. a noise investigated, a part opened, a temporary solution that would need to become less temporary on land. he knew her well enough to fill them. earlier that day i had watched him disappear into her floor, swearing.",
+      "the open floor stayed with me: a room with its pipes showing. i thought of koolhaas's [delirious new york](https://www.phaidon.com/en-us/products/delirious-new-york-a-retroactive-manifesto-for-manhattan), the book i loved for its fever. manhattan as a theory of what people would do if every desire could be stacked: a gymnasium on one floor, oysters on the next, a ballroom above the weather. each level sealed from the others, each needing water, light, a way up, a way out. a grid laid over an island, and on the grid, a delirium. desire became a plumbing problem, the plumbing was solved, and the desire raised another floor.",
+      "a boat is the same wager, laid on its side and set loose. a skyscraper is a ship that dropped anchor in bedrock; a ship is a building that refused to stay put. both begin with the same unreasonable sentence: we will live here, where nothing wants us to.",
+      "so someone drew a hull. someone sealed it. someone else argued about the keel, and centuries of people who never met kept correcting the drawing: where the water should go, where it must never go, how to take the wind, which wants nothing, and bend it into a destination. none of them would see this ocean from this deck. all of them were here anyway: in the bolt that held, in the pump the captain had sworn at, in the compartment beneath the floor where the tomato sauce had been waiting all along.",
+      "from the inside, civilization looks less like a monument than a maintenance schedule: the long, unglamorous faith that the room will still be a room tomorrow.",
+      "i have spent so much of my life wanting to enter unfamiliar worlds. i am only beginning to understand the appetite it takes to keep one working: to love it past the first astonishment, past the point where its failures become repetitive. to retrieve the lid. to clear the filter again. to keep three pages of notes because you intend to go back out.",
+      "and still, at night, with the lights low and the hull talking to the sea, the whole improbable thing seemed to me as bright as any skyline: a few lit rooms riding on black water, carried forward by everyone who ever believed a room could go somewhere.",
+      "all this ocean, and we had brought a kitchen."
+    ]
+  },
+  {
+    "day": 23,
+    "title": "thirty knots",
+    "location": "northbound into stronger weather",
+    "paragraphs": [
+      "thirty knots. the first reef was in and there was still too much power in the sail. the helm made the argument felt in my arms.",
+      "we let her run. the stern lifted with the following swell, the bow found the slope, and for a few seconds the motion lengthened into something almost effortless. then the wave passed beneath us and the work returned. i kept wanting the next one to last.",
+      "every wind seems to want to pass through me, every current to take me with it, none to stay.",
+      "people, too. an unreasonable thing to ask of a following sea, and perhaps of a person. still, there it was: the wish continuing after i had found fault with its logic.",
+      "佳芝，你不要回头看。"
+    ]
+  },
+  {
+    "day": 24,
+    "title": "attachment theory at sea",
+    "location": "strong weather",
+    "paragraphs": [
+      "long discussion on deck about helming style being attachment style at sea.",
+      "we have the captain who talks sweetly to the boat, follows where she wants to go, trims gently, negotiates with wind and wave.",
+      "then we have me wrestling this mf by the helm, boat heeled over, crew flying across the cockpit, three near mobs in pursuit of twelve knots, fully prepared to fuck everyone up.",
+      "if she won’t go where i want, we die together."
+    ]
+  },
+  {
+    "day": 25,
+    "title": "the wake",
+    "location": "northeastbound toward california",
+    "paragraphs": [
+      "got anxious thinking about everything waiting on land. papers, books, products: the inventory of unfinished things. i said it aloud and heard how readily the future had found its old tone of accusation.",
+      "behind the stern, the wake was coming apart. close to the boat it still held the shape of our passage; farther back, the swells took it into their own motion. i could watch a stretch of water lose every visible sign that we had crossed it.",
+      "thousands of miles had disappeared this way. i had been there for them, or asleep while someone else was there. the boat had needed the distance and had no further use for its evidence.",
+      "i thought of how faithfully i keep an account of myself: what i have done, what it should lead to, how little time remains in which to make it mean something. looking astern, i had a brief difficulty remembering whom that account was for.",
+      "for years i had treated motion as the proof of a life. i could go anywhere, which had a way of making everywhere feel like nowhere.",
+      "all those miles behind us, and not one of them asking to be carried."
+    ]
+  },
+  {
+    "day": 26,
+    "title": "the light on the other side",
+    "location": "36 degrees 21 minutes north\n129 degrees 50 minutes west\napproximately 360 nautical miles from the golden gate",
+    "paragraphs": [
+      "跨太平洋的第二周。离开副热带信风，向北切进中纬度西风带，经历低压和锋面，再转向东北. three hundred sixty miles from the golden gate. freighters have begun appearing on ais, faint evidence that somewhere beyond the horizon the ocean is becoming land again.",
+      "a week of being soaked through, thrown around, bruised against the boat, sleeping damp and waking colder. and tonight, after all that weather, the harvest moon rose from the sea. enormous and amber, hanging so low over the horizon that for a while it seemed less a thing in the sky than some faraway light left burning on the other side of the pacific. 从前觉得千里共婵娟太矫情，直到相隔千万里，我居然也抬头看向天空"
+    ]
+  },
+  {
+    "day": 27,
+    "title": "other watches",
+    "location": "eastern north pacific",
+    "paragraphs": [
+      "freighters have begun appearing on ais. names, positions, destinations. after days of apparently empty water, the little triangles made the world seem inhabited again.",
+      "among the reports each vessel broadcasts are its position, course, and speed. our plotter combines these with our own to find a relative position r and a relative velocity v. then it asks a narrow question: if both vessels hold their present course and speed, when will we come closest?",
+      "for a nonzero relative velocity, t* gives the time to closest approach and d* the separation then. a negative t* puts that moment behind us. a positive one gives us something still to prepare for.",
+      "most triangles pass without an alarm. a target becomes a warning when its predicted separation and time to closest approach fall within the limits we have set. a possible future asks for attention. the prediction keeps changing as new reports arrive; it is only as good as the positions and movements reported. we look up from the screen. there is still a sea to check it against.",
+      "behind each moving coordinate, another night was unfolding: the final weeks of a contract, perhaps, or the long interval between a message sent home and its reply. the plotter kept revising when the vessels might come closest. it could estimate their separation, but nothing of what that distance meant to those aboard.",
+      "i thought of people i had met long after our lives first occupied the same city. the same platform, perhaps. a café on overlapping tuesdays. i wanted to believe we had passed near each other before, that something had happened before we knew to call it anything. even a perfect record of our positions could only tell me how close we had been. i would still have to invent what we had missed.",
+      "the difficulty changes once the other person can answer. in a paper where i once tried to model love this way, i wrote the other's best response as a function of mine. my choice becomes one of the conditions under which you minimize a loss of your own:",
+      "suppose, generously, that this response is locally unique and differentiable. my loss then changes in two ways: through what i do directly, and through what you do in response. calling the resulting loss F makes the second dependence visible:",
+      "the second term was the part i kept thinking about. whatever i did would enter the conditions under which you decided what to do next. even waiting could change the answer. people anticipate this constantly. a message rewritten because of the reply imagined; a question withheld because of the silence expected. sometimes the difficulty is how much of the other person's future we have already supplied.",
+      "under the model's smoothness assumptions, with a nonsingular Hessian for the other's loss, that derivative can be recovered from the local curvature of the other's loss and the way our choices enter it. the algebra is tractable. the premise is extravagant: i have been given your objective.",
+      "i could write down a loss for you, differentiate it, follow every consequence correctly, and still be describing someone else. sometimes i wonder how much of what i called understanding was a model i had become unusually good at defending.",
+      "there is another difficulty. the best-response equation lets you finish adapting before i decide what comes next. actual people are still learning while the other moves. fatigue changes what feels bearable. time changes what matters. sometimes a relationship teaches us to want something we could not have put into its first equation. some of the difficulty belongs to the dynamics. we still answer for what we do inside them.",
+      "at sea, shared rules make a small part of another vessel's future more predictable. in the standard crossing case between two power-driven vessels in sight of one another, with a risk of collision, the vessel with the other to starboard gives way. the other initially holds course and speed. a sailing vessel and a freighter can come under different provisions; the responsibilities depend on the encounter.",
+      "the vessel holding steady still has to watch. it may act when the other is plainly failing to take appropriate action, and must act when the other can no longer prevent collision alone. its course is temporarily constrained so that someone else can plan. its responsibility continues.",
+      "steadiness is a gift to someone else's computation. it lets them make a decision without having to guess every decision you might make in return. i had thought so much about the intelligence required to anticipate another person. less about what i could make easier for them to know.",
+      "to say what i mean. to make a promise whose shape survives the mood in which i made it. to tell someone when the course has changed, before asking why they are still following the old one.",
+      "a safe passing leaves the vessels free to continue toward separate destinations. a relationship has to discover which parts of the journey its people want to share. the geometry cannot choose that for them. neither can the rule about who should move first.",
+      "the freighter passed. the distance opened. i never knew whether someone on its bridge had watched our little triangle as closely as i had watched theirs.",
+      "i wanted to believe so. somewhere in that enormous dark shape, another person awake, making room for us."
+    ],
+    "equations": [
+      {
+        "afterParagraph": 1,
+        "id": "closest-approach"
+      },
+      {
+        "afterParagraph": 6,
+        "id": "best-response"
+      },
+      {
+        "afterParagraph": 7,
+        "id": "total-response"
+      }
+    ]
+  },
+  {
+    "day": 28,
+    "title": "a civilization of one",
+    "location": "eastern north pacific",
+    "paragraphs": [
+      "new thought on the structure and ontology of myself.",
+      "suppose the self were not a person but an entire civilization.",
+      "it would not arise in a fertile enclosed valley.",
+      "its geography would be scattered ports, islands and highlands across an enormous ocean, with almost everything important appearing to exist somewhere else.",
+      "knowledge in another city.",
+      "capital on another continent.",
+      "opportunity moving with currents and seasons.",
+      "its foundational belief would be simple.",
+      "the world is not a homeland.",
+      "it is a set of coordinates.",
+      "ports would matter more than capitals, ships more than houses, maps more than territory.",
+      "distance would lose some of its psychological meaning.",
+      "moving continents, changing industries, entering unfamiliar worlds, all interpreted less as rupture than recalculating course.",
+      "its greatest geographical advantage would become its deepest psychological problem.",
+      "extraordinarily good at leaving.",
+      "less certain how to arrive.",
+      "politically it would resemble a technocratic maritime republic.",
+      "authority would come neither from ancestry nor popularity but demonstrated competence under uncertainty.",
+      "speed of judgment.",
+      "density of information.",
+      "ability to execute.",
+      "real power would gather around fleets, laboratories, research institutes, expeditions, trading houses and eventually technology companies.",
+      "titles are temporary.",
+      "context is power.",
+      "for a long time this civilization would flourish.",
+      "eventually it would make a dangerous mistake.",
+      "it would begin confusing competence with moral legitimacy.",
+      "those best at solving problems would slowly assume the right to decide which problems deserve to be solved.",
+      "its deepest romantic institution would not be possession or permanence.",
+      "it would be altered course.",
+      "love would mean two autonomous trajectories, each complete enough to continue alone, voluntarily deviating for one another.",
+      "not i belong to you forever.",
+      "i changed course to find you.",
+      "beautiful poetry.",
+      "terrible statistics.",
+      "everyone wanting someone sufficiently independent not to need them, while secretly hoping to become the singular exception for whom that person chooses to turn.",
+      "its literature would fill with missed encounters, not because love was rare, but because the intersection of two fast moving trajectories was.",
+      "its aesthetics would be restrained.",
+      "what fascinates it would not be ornament but the small human signal inside an enormous system.",
+      "a single light on a night passage.",
+      "a moon rising from black water.",
+      "the first freighter appearing on ais after weeks offshore.",
+      "bioluminescence breaking along a hull.",
+      "a mast dividing the milky way.",
+      "the human figure should be small enough for the universe to remain visible.",
+      "its greatest poems would be short.",
+      "its architecture would contain enormous amounts of negative space.",
+      "its most famous painting would depict almost nothing except black water and one distant point of warm light.",
+      "excessive explanation would be considered vulgar.",
+      "if the image is true, let it remain larger than its interpretation.",
+      "its religion would have no human shaped god.",
+      "wind, currents, stars, markets, technological revolutions, encounters, departures and ambition would be understood as systems operating at different scales.",
+      "the individual cannot command them.",
+      "the highest human skill would therefore not be control but perception.",
+      "its closest equivalent to prayer would be learning to see more accurately.",
+      "read the wind.",
+      "read the person.",
+      "read the market.",
+      "read the technology curve.",
+      "read the century.",
+      "its greatest sin would not be failure.",
+      "it would be continuing to navigate with an obsolete map after the world has changed.",
+      "much later a heresy would emerge.",
+      "if every course can be calculated, why leave at all?",
+      "the civilization would become wealthy by compressing complexity.",
+      "where another society sees one hundred variables, its engineers and strategists search for the five that determine the outcome.",
+      "software, finance, ai, design, consulting, international trade, technical services.",
+      "find the chaos nobody has structured yet.",
+      "then become the structure.",
+      "education would be severe.",
+      "languages. mathematics. history. navigation. engineering. rhetoric.",
+      "then repeated exposure to systems not yet understood.",
+      "a laboratory.",
+      "a foreign city.",
+      "a company.",
+      "an expedition.",
+      "a ship.",
+      "an unfamiliar technology.",
+      "its most famous examination would contain a single question.",
+      "no one is going to tell you what to do.",
+      "what do you do?",
+      "the system would produce extraordinary adaptability.",
+      "and a peculiar existential pathology.",
+      "very good at becoming almost anything.",
+      "considerably worse at answering what is worth becoming.",
+      "its strongest industry would not actually be shipping, software, finance or artificial intelligence.",
+      "it would be rapid modeling under uncertainty.",
+      "whenever an old order stopped working, this civilization would become disproportionately powerful.",
+      "war.",
+      "migration.",
+      "technological disruption.",
+      "institutional collapse.",
+      "new markets.",
+      "new worlds.",
+      "stable centuries would bore it.",
+      "chaos would feel like home.",
+      "eventually a class conflict would emerge between high context and low context society.",
+      "the elite would accumulate so much information that their reasoning became compressed and increasingly illegible.",
+      "a sentence between them might contain twenty unstated assumptions.",
+      "institutions would continue requiring procedure, documentation, repetition, explanation and consensus.",
+      "one side would experience the other as unbearably slow.",
+      "the other would experience the first as arrogant and impossible to govern.",
+      "eventually the civilization would develop its most dangerous prejudice.",
+      "mistaking speed of understanding for depth of understanding.",
+      "people who rapidly model new systems would become glamorous.",
+      "people who patiently maintain existing ones would become invisible.",
+      "only much later would it discover that civilizations are not sustained primarily by the brilliant people who redesign them.",
+      "they are sustained by the enormous number willing to maintain things after they cease being interesting.",
+      "at its apex, the civilization would finally institutionalize the behavior of its navigators, engineers, merchants, founders and adventurers.",
+      "ports across the world.",
+      "research institutes generating technologies.",
+      "schools manufacturing generations capable of entering unfamiliar systems without instructions.",
+      "for several decades it would appear unstoppable.",
+      "and precisely then it would acquire the belief that eventually destroys it.",
+      "there is no problem sufficient intelligence cannot solve.",
+      "there would be no invasion.",
+      "no catastrophic economic collapse.",
+      "no single incompetent ruler.",
+      "the civilization would decline because it gradually"
+    ]
+  },
+  {
+    "day": 29,
+    "title": "land, at last",
+    "location": "monterey, california",
+    "paragraphs": [
+      "land returned first as lights. they held their places while the boat moved beneath us. after so many nights of trying to distinguish a distant brightness from a star, i could look away and find them again.",
+      "for days i had been loading the shore with promises. i was old enough to recognize them as promises, and still wanted them kept. close to it, i wanted things of almost ridiculous simplicity: to stand still, to take off the salt, to sleep without anticipating the next movement of the hull.",
+      "finally a shower. water falling straight down, at an obedient temperature. no salt. no bracing a foot against the wall. i stood there much longer than necessary.",
+      "there would be time for the familiar difficulties. for now, warm water kept arriving, and i did not have to earn another minute of it."
+    ]
+  }
+]

@@ -1,0 +1,3066 @@
+{
+  "https://www.navalmanack.com/home": {
+    "title": "The Almanack of Naval Ravikant",
+    "path": "covers/3632fc4fa0f7.webp",
+    "width": 324,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL22255847W",
+    "image_url": "https://covers.openlibrary.org/b/id/10449931-L.jpg?default=false"
+  },
+  "https://probml.github.io/pml-book/book1.html": {
+    "title": "Probabilistic Machine Learning: An Introduction",
+    "path": "covers/33c5b7a08c8a.webp",
+    "width": 480,
+    "height": 541,
+    "source": "https://probml.github.io/pml-book/book1.html",
+    "image_url": "https://probml.github.io/pml-book/cover1.jpg"
+  },
+  "https://fitzcarraldoeditions.com/books/septology/": {
+    "title": "Septologien",
+    "path": "covers/401e6d975ef7-flat.webp",
+    "width": 373,
+    "height": 640,
+    "source": "https://www.akademibokhandeln.se/bok/septology/9781804270066",
+    "image_url": "https://bilder.akademibokhandeln.se/images_akb/9781804270066_766",
+    "treatment": "Flat front cover, sourced"
+  },
+  "https://fitzcarraldoeditions.com/books/aliss-at-the-fire/": {
+    "title": "Det er Ales",
+    "path": "covers/ddf0659b5b64-flat.webp",
+    "width": 480,
+    "height": 599,
+    "source": "https://buybookbook.com/products/aliss-at-the-fire-jon-fosse",
+    "image_url": "https://buybookbook.com/cdn/shop/files/AlissattheFire.webp?v=1734753613",
+    "generated": true,
+    "treatment": "Front cover reconstructed with imagegen from the referenced product image; perspective and external background removed.",
+    "reference_image": "output/cover-audit/1-2.jpg",
+    "generation_prompt": "Edit this book cover reference into a clean flat front-cover graphic for a website bookshelf. Output ONLY the front cover, full bleed to all four image edges, portrait rectangle with the proportions of the front face in the reference. Remove ALL surrounding background, padding, shadows, visible spine, page edges, bevels, perspective and photographic distortion. It must be an orthographic 2D print artwork, with perfectly rectangular square corners. Preserve the original cover composition, illustration, colours, typography and wording faithfully; do not redesign or add anything. ALISS AT THE FIRE; JON FOSSE; Winner of the Nobel Prize in Literature; Fitzcarraldo Editions. Rich cobalt blue, white letterspacing."
+  },
+  "https://cs.nyu.edu/~mohri/mlbook/": {
+    "title": "Foundations of Machine Learning, 2nd Edition",
+    "path": "covers/8552e88c6aec.webp",
+    "width": 465,
+    "height": 640,
+    "source": "https://cs.nyu.edu/~mohri/mlbook/",
+    "image_url": "https://cs.nyu.edu/~mohri/mlbook/10290_pptd.jpg"
+  },
+  "https://books.google.com/books?id=2378lgEACAAJ": {
+    "title": "看见",
+    "path": "covers/ddb642aaaaf5.webp",
+    "width": 128,
+    "height": 198,
+    "source": "https://books.google.com/books?id=2378lgEACAAJ",
+    "image_url": "https://books.google.com/books/content?id=2378lgEACAAJ&printsec=frontcover&img=1&zoom=1&imgtk=AFLRE72e5_XZJ5NONdwJNQw92BgW4qY7dLiCXjmnvxcg8KMLI4Tzh8fZQDGE9qcxVsw4tFdb6FcKdwZKSKKPDkOTJRZeFqspyxfUE0UQG6j4lSIqBs2MbBjyrSMHFU__fkEbZUGBQL--"
+  },
+  "https://marl-book.com/": {
+    "title": "Multi-Agent Reinforcement Learning: Foundations and Modern Approaches",
+    "path": "covers/16af597feb77.webp",
+    "width": 334,
+    "height": 500,
+    "source": "https://marl-book.com/",
+    "image_url": "https://marl-book.com/assets/img/marl-book-cover.jpg"
+  },
+  "https://us.macmillan.com/books/9781250081544/outline/": {
+    "title": "Outline",
+    "path": "covers/6d0e9e2de279.webp",
+    "width": 325,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL17873642W",
+    "image_url": "https://covers.openlibrary.org/b/id/9079084-L.jpg?default=false"
+  },
+  "https://www.suhrkamp.de/buch/andreas-reckwitz-die-gesellschaft-der-singularitaeten-t-9783518587423": {
+    "title": "Die Gesellschaft der Singularitäten: Zum Strukturwandel der Moderne",
+    "path": "covers/dc6bfe4ffcaa.webp",
+    "width": 386,
+    "height": 640,
+    "source": "https://www.suhrkamp.de/buch/andreas-reckwitz-die-gesellschaft-der-singularitaeten-t-9783518587423",
+    "image_url": "https://res.cloudinary.com/suhrkamp/images/c_limit,q_auto,f_auto,w_600/v1742192158/76859/die-gesellschaft-der-singularitaeten_9783518587423_og.webp"
+  },
+  "https://www.youtube.com/watch?v=AF3XJT9YKpM": {
+    "title": "Cognitive Tools for Making the Invisible Visible",
+    "path": "covers/0dd3e46f06d2.webp",
+    "width": 480,
+    "height": 270,
+    "source": "https://www.youtube.com/watch?v=AF3XJT9YKpM",
+    "image_url": "https://i.ytimg.com/vi/AF3XJT9YKpM/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGFkgZShgMA8=&rs=AOn4CLANcvVT5d7apdTc1y8625c3zM8olg",
+    "kind": "video-thumbnail"
+  },
+  "https://www.oup.com.au/books/general-interest/art-technology/9780195019193": {
+    "title": "A Pattern Language: Towns, Buildings, Construction",
+    "path": "covers/922dd9871cd8.webp",
+    "width": 327,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL3923600W",
+    "image_url": "https://covers.openlibrary.org/b/id/120825-L.jpg?default=false"
+  },
+  "https://www.sebastianraschka.com/llms-from-scratch/": {
+    "title": "Build a Large Language Model (From Scratch)",
+    "path": "covers/7bcb5f1ca415.webp",
+    "width": 239,
+    "height": 300,
+    "source": "https://openlibrary.org/works/OL38398010W",
+    "image_url": "https://covers.openlibrary.org/b/id/15225524-L.jpg?default=false"
+  },
+  "https://read.douban.com/ebook/22585425/": {
+    "title": "望春风",
+    "path": "covers/99d0152fa2f7.webp",
+    "width": 330,
+    "height": 495,
+    "source": "https://read.douban.com/ebook/22585425/",
+    "image_url": "https://pic.arkread.com/cover/ebook/f/22585425.1653693523.jpg!cover_default.jpg"
+  },
+  "https://www.oreilly.com/library/view/ai-engineering/9781098166298/": {
+    "title": "AI Engineering: Building Applications with Foundation Models",
+    "path": "covers/8d1b2a52528f.webp",
+    "width": 381,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL39671094W",
+    "image_url": "https://covers.openlibrary.org/b/id/15091156-L.jpg?default=false"
+  },
+  "https://www.bloomsbury.com/us/line-of-beauty-9781582346106/": {
+    "title": "The Line of Beauty",
+    "path": "covers/ab23303e70ef.webp",
+    "width": 331,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL1993508W",
+    "image_url": "https://covers.openlibrary.org/b/id/8310475-L.jpg?default=false"
+  },
+  "https://www.graywolfpress.org/books/citizen": {
+    "title": "Citizen: An American Lyric",
+    "path": "covers/0d8f10fcd8a4.webp",
+    "width": 333,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL17062866W",
+    "image_url": "https://covers.openlibrary.org/b/id/7306622-L.jpg?default=false"
+  },
+  "https://search.worldcat.org/title/1431141288": {
+    "title": "中国建筑史",
+    "path": "covers/4176d0c27313.webp",
+    "width": 347,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL44460298W",
+    "image_url": "https://covers.openlibrary.org/b/id/15148126-L.jpg?default=false"
+  },
+  "https://www.sevenstories.com/books/4032-the-years/": {
+    "title": "Les Années",
+    "path": "covers/8dbd65343855.webp",
+    "width": 423,
+    "height": 640,
+    "source": "https://www.sevenstories.com/books/4032-the-years/",
+    "image_url": "https://sevenstories-prod.s3.amazonaws.com/images/000002/149/TheYears_coverREV-noflaps-1-b6febf245610d61e2788cc81ef730823.png"
+  },
+  "https://www.oreilly.com/library/view/hands-on-machine-learning/9781098125967/": {
+    "title": "Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow, 3rd Edition",
+    "path": "covers/08b4aa217599-flat.webp",
+    "width": 480,
+    "height": 630,
+    "source": "https://www.ebooks.com/en-us/book/210681725/hands-on-machine-learning-with-scikit-learn-keras-and-tensorflow/aur-lien-g-ron/",
+    "image_url": "https://image.ebooks.com/cover/210681725.jpg",
+    "treatment": "Flat front cover, sourced"
+  },
+  "https://www.goldenhorse.org.tw/film/about/archive/detail/1960": {
+    "title": "大象席地而坐",
+    "path": "covers/b97b691617f4-still.webp",
+    "width": 960,
+    "height": 540,
+    "source": "https://www.flixist.com/review-an-elephant-sitting-still/",
+    "image_url": "https://i0.wp.com/www.flixist.com/wp-content/uploads/2020/02/Hu-Bo-An-Elephant-Sitting-Still-1.jpg?resize=1200%2C675&ssl=1",
+    "kind": "film-still",
+    "treatment": "Reviewed landscape still, displayed in a 16:9 frame"
+  },
+  "https://www.paramountmovies.com/movies/interstellar": {
+    "title": "Interstellar",
+    "path": "covers/dd969ad0659a-still-selected-6786019220.webp",
+    "width": 1200,
+    "height": 675,
+    "source": "User-provided film still",
+    "supplied": true,
+    "attachment": "codex-clipboard-4c279f07-bf37-4dc9-87af-a9ea71b03af1.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://primafacieplay.com/nt-live/": {
+    "title": "Prima Facie",
+    "path": "covers/57f9cea3e546-still-selected-afc585e176.webp",
+    "width": 620,
+    "height": 324,
+    "source": "User-provided film still",
+    "supplied": true,
+    "attachment": "codex-clipboard-9c2821f2-77f4-47c9-989b-83eafeb4b900.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://www.neonrated.com/film/anatomy-of-a-fall": {
+    "title": "Anatomie d’une chute",
+    "path": "covers/3e1544d5b286-still.webp",
+    "width": 960,
+    "height": 540,
+    "source": "https://www.city-kinos.de/en/films/anatomy-of-a-fall",
+    "image_url": "https://images.ctfassets.net/4mws6uyas4ta/attqHkBzpKUHQAuQ6/e7780353ec1f17a5465d0029941203f1/Anatomy_of_a_Fall_-_4.jpg",
+    "kind": "film-still",
+    "treatment": "Reviewed landscape still, displayed in a 16:9 frame"
+  },
+  "https://www.universalpicturesathome.com/movies/a-beautiful-mind": {
+    "title": "A Beautiful Mind",
+    "path": "covers/62b602d0f2ce-still-selected-dc11e6823f.webp",
+    "width": 1010,
+    "height": 561,
+    "source": "User-provided film still",
+    "supplied": true,
+    "attachment": "codex-clipboard-e12b1995-2edd-46c1-bcb5-4092e9dad211.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://www.sonypictures.com/movies/crouchingtigerhiddendragon": {
+    "title": "臥虎藏龍",
+    "path": "covers/fdb40f931d83-still.webp",
+    "width": 800,
+    "height": 450,
+    "source": "https://queensfilmtheatre.com/Whats-On/Crouching-Tiger-Hidden-Dragon",
+    "image_url": "https://queensfilmtheatre.com/download/images/crouchingtigermain.jpg",
+    "kind": "film-still",
+    "treatment": "Reviewed landscape still, displayed in a 16:9 frame"
+  },
+  "https://www.embargofilms.com/still-life": {
+    "title": "Still Life",
+    "path": "covers/dd01110539f3-still-selected-fa50d2d0cf.webp",
+    "width": 1200,
+    "height": 675,
+    "source": "User-provided film still",
+    "supplied": true,
+    "attachment": "codex-clipboard-0df2bc73-bd35-409b-b70f-496cd84d8fc4.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://a24films.com/films/past-lives": {
+    "title": "Past Lives",
+    "path": "covers/b71f87c9bc5b-still-selected-c0144580f1.webp",
+    "width": 1200,
+    "height": 675,
+    "source": "User-provided film still",
+    "supplied": true,
+    "attachment": "codex-clipboard-f81f6e19-e5ba-4c2b-97ea-7bda98efc6ce.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://www.sonypictures.com/movies/billylynnslonghalftimewalk": {
+    "title": "Billy Lynn's Long Halftime Walk",
+    "path": "covers/13afd049714d-still-selected-6b91fa9e9c.webp",
+    "width": 751,
+    "height": 408,
+    "source": "User-provided film still",
+    "supplied": true,
+    "attachment": "codex-clipboard-0212a03b-0be0-490d-a589-a9e9aea818a0.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://www.searchlightpictures.com/nomadland": {
+    "title": "Nomadland",
+    "path": "covers/b449d1644342-still.webp",
+    "width": 960,
+    "height": 540,
+    "source": "https://artlecture.com/article/2243",
+    "image_url": "https://artlecture.com/data/page/202104/editor_upload_20210425120102_4263.png",
+    "kind": "film-still",
+    "treatment": "Reviewed landscape still, displayed in a 16:9 frame"
+  },
+  "https://www.focusfeatures.com/tar": {
+    "title": "TÁR",
+    "path": "covers/232cf56f24f7-still.webp",
+    "width": 960,
+    "height": 402,
+    "source": "https://filmint.nu/tyranny-and-the-canon-problems-in-todd-fields-tar-christopher-sharrett/",
+    "image_url": "https://www.gannett-cdn.com/presto/2022/10/05/USAT/3afeae97-698f-4729-9ebf-21612cc28de0-tar-011_40A-4.SUB.01.0985_JB02_C1_R_rgb.jpg",
+    "kind": "film-still",
+    "treatment": "Reviewed landscape still, displayed in a 16:9 frame"
+  },
+  "https://www.netflix.com/title/80223779": {
+    "title": "Marriage Story",
+    "path": "covers/0de08285683d-still-selected-d1b04e314f.webp",
+    "width": 825,
+    "height": 434,
+    "source": "User-provided film still",
+    "supplied": true,
+    "attachment": "codex-clipboard-e9effdfe-be85-456e-8a7d-440453f52254.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://milosforman.com/en/movies/amadeus": {
+    "title": "Amadeus",
+    "path": "covers/e27676731753-still-selected-27a656dd8c.webp",
+    "width": 962,
+    "height": 468,
+    "source": "User-provided film still",
+    "supplied": true,
+    "attachment": "codex-clipboard-c896c0d2-851b-4723-89f7-33bcf68ed047.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://www.ifccenter.com/films/boyhood/": {
+    "title": "Boyhood",
+    "path": "covers/8c0b560f83e8-still.webp",
+    "width": 960,
+    "height": 540,
+    "source": "https://www.eyefilm.nl/en/whats-on/boyhood/263587",
+    "image_url": "https://assets.eyefilm.nl/images/production/_2900x1631_crop_center-center_none/273495/boyhood1_0.webp",
+    "kind": "film-still",
+    "treatment": "Reviewed landscape still, displayed in a 16:9 frame"
+  },
+  "https://www.paramountpictures.com/movies/arrival": {
+    "title": "Arrival",
+    "path": "covers/d1bb07865283-still-selected-7341fe909a.webp",
+    "width": 1200,
+    "height": 625,
+    "source": "User-provided film still",
+    "supplied": true,
+    "attachment": "codex-clipboard-061c029e-ed44-494e-8166-ffa143fda9e7.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://www.goldenhorse.org.tw/film/about/archive/detail/1711": {
+    "title": "大佛普拉斯",
+    "path": "covers/d8fe4efcf35c-still-selected-b8c14d3e88.webp",
+    "width": 1200,
+    "height": 900,
+    "source": "User-provided film still",
+    "supplied": true,
+    "attachment": "codex-clipboard-e0145fd7-638e-469f-aaab-d063da44cb3b.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://iwaifilm30th.com/": {
+    "title": "Love Letter",
+    "path": "covers/e13becfaaa6e-still-selected-3afa95053c.webp",
+    "width": 677,
+    "height": 453,
+    "source": "User-provided film still",
+    "supplied": true,
+    "attachment": "codex-clipboard-cb9d69a4-0e40-4c07-aec6-4f557181dba2.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://jfdb.jp/en/title/9537": {
+    "title": "偶然と想像",
+    "path": "covers/e264be2bb3d5-still.webp",
+    "width": 960,
+    "height": 540,
+    "source": "https://www.imdb.com/title/tt14034966/mediaindex/",
+    "image_url": "https://m.media-amazon.com/images/M/MV5BYzU1MzEzMGYtNjRmZC00OTE1LWE0NmQtZWIwODVkYWM4NDA1XkEyXkFqcGc%40._V1_.jpg",
+    "kind": "film-still",
+    "treatment": "Reviewed landscape still, displayed in a 16:9 frame"
+  },
+  "https://www.criterion.com/films/29079": {
+    "title": "37°2 le matin",
+    "path": "covers/002c7f6c5aa9-still.webp",
+    "width": 957,
+    "height": 640,
+    "source": "https://www.tvinsider.com/people/jean-hugues-anglade/",
+    "image_url": "https://media.baselineresearch.com/images/252231/252231_full.jpg",
+    "kind": "film-still",
+    "treatment": "Reviewed landscape still, displayed in a 16:9 frame"
+  },
+  "https://www.nfi.no/en/films-and-series/sentimental-value": {
+    "title": "Affeksjonsverdi",
+    "path": "covers/8555594138b1-still.webp",
+    "width": 960,
+    "height": 519,
+    "source": "https://www.merfilm.no/filmer/affeksjonsverdi",
+    "image_url": "https://www.merfilm.no/media/pages/filmer/affeksjonsverdi/c1bec37e1b-1758579804/sentimentalvalue_01_renate-reinsve_inga-ibsdotter-lilleaas_photo_kasper-tuxen-andersen-resized-2400x.jpg",
+    "kind": "film-still",
+    "treatment": "Reviewed landscape still, displayed in a 16:9 frame"
+  },
+  "https://www.unifrance.org/film/763/les-parapluies-de-cherbourg": {
+    "title": "Les Parapluies de Cherbourg",
+    "path": "covers/21e3e9ce7147-still-selected-2f2ce348e3.webp",
+    "width": 1200,
+    "height": 675,
+    "source": "User-provided film still",
+    "supplied": true,
+    "attachment": "codex-clipboard-be682885-2cee-4ae5-b115-eb6a39637a4f.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://www.criterion.com/films/786-the-bakery-girl-of-monceau": {
+    "title": "La Boulangère de Monceau",
+    "path": "covers/2766a771f8e1-still.webp",
+    "width": 960,
+    "height": 540,
+    "source": "https://mubi.com/en/mx/films/the-bakery-girl-of-monceau",
+    "image_url": "https://images.mubicdn.net/images/film/786/cache-29703-1745490266/image-w1280.jpg",
+    "kind": "film-still",
+    "treatment": "Reviewed landscape still, displayed in a 16:9 frame"
+  },
+  "https://www.festival-cannes.com/f/zimna-wojna/": {
+    "title": "Zimna wojna",
+    "path": "covers/edf907bf04ea-still.webp",
+    "width": 960,
+    "height": 503,
+    "source": "https://medium.com/%40olgawefler/cold-war-2018-two-hearts-no-shelter-6ab6076b359e",
+    "image_url": "https://miro.medium.com/v2/resize%3Afit%3A1050/1%2A0uVx3B5kAijo5pxY8Van_A.jpeg",
+    "kind": "film-still",
+    "treatment": "Reviewed landscape still, displayed in a 16:9 frame"
+  },
+  "https://jfdb.jp/title/9489": {
+    "title": "ドライブ・マイ・カー",
+    "path": "covers/76d3658d1089-still-selected-f417351cac.webp",
+    "width": 1020,
+    "height": 680,
+    "source": "User-provided film still",
+    "supplied": true,
+    "attachment": "codex-clipboard-72e36acd-03ea-4b5f-9430-b02db1c537e4.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://www.1905.com/mdb/film/2214179/": {
+    "title": "推拿",
+    "path": "covers/66effded6dbd-still.webp",
+    "width": 960,
+    "height": 639,
+    "source": "https://www.mirrormedia.mg/story/20200701ent013",
+    "image_url": "https://v3-statics.mirrormedia.mg/images/20200701165133-8ad842f07972338055734a49546a83ca.jpg",
+    "kind": "film-still",
+    "treatment": "Reviewed landscape still, displayed in a 16:9 frame"
+  },
+  "https://www.wim-wenders.com/event/paris-texas-premiere-4k-restoration-for-40th-anniversary/": {
+    "title": "Paris, Texas",
+    "path": "covers/d5b1d1ccabfa-still-selected-7798e95c19.webp",
+    "width": 780,
+    "height": 439,
+    "source": "User-provided film still",
+    "supplied": true,
+    "attachment": "codex-clipboard-ef4c12b0-7d2c-488e-af85-8d90938f59ab.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://iffr.com/en/iffr/2000/films/suzhou-river": {
+    "title": "苏州河",
+    "path": "covers/29d30b14370d-still-selected-5f4271ea72.webp",
+    "width": 1080,
+    "height": 650,
+    "source": "User-provided film still",
+    "supplied": true,
+    "attachment": "codex-clipboard-0562367d-26f2-41f9-b9c4-fbe5ba9dd606.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://d23.com/a-to-z/dead-poets-society-film/": {
+    "title": "Dead Poets Society",
+    "path": "covers/12cb048b5d00-still.webp",
+    "width": 960,
+    "height": 520,
+    "source": "https://txnigo.medium.com/dead-poets-society-was-not-about-dead-poets-film-review-on-peter-weirs-classic-bba9e015414c",
+    "image_url": "https://miro.medium.com/v2/resize%3Afit%3A1400/1%2Aq2tJpF2wLsVez8NAqfxY4w.png",
+    "kind": "film-still",
+    "treatment": "Reviewed landscape still, displayed in a 16:9 frame"
+  },
+  "https://www.qagoma.qld.gov.au/cinema/screening/still-life-2006-2023-01-22": {
+    "title": "三峡好人",
+    "path": "covers/1ae0c9a72225-still-selected-f3239ae5d5.webp",
+    "width": 1200,
+    "height": 675,
+    "source": "User-provided film still",
+    "supplied": true,
+    "attachment": "codex-clipboard-53e11acb-a9b9-409d-83ad-d5df0ee961d8.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://www.goldenhorse.org.tw/film/about/archive/detail/1201": {
+    "title": "醉‧生夢死",
+    "path": "covers/dfdd5082738b-still.webp",
+    "width": 781,
+    "height": 521,
+    "source": "https://medium.com/east-asia-on-screen/thanatos-drunk-2015-love-death-and-filth-in-taipei-6ec4877b183b",
+    "image_url": "https://miro.medium.com/v2/resize%3Afit%3A1400/0%2AwefuOAEicp6R5ocs.png",
+    "kind": "film-still",
+    "treatment": "Reviewed landscape still, displayed in a 16:9 frame"
+  },
+  "https://jfdb.jp/title/176": {
+    "title": "誰も知らない",
+    "path": "covers/95d7f7270c29-still-selected-330c3aba68.webp",
+    "width": 1126,
+    "height": 676,
+    "source": "User-provided film still",
+    "supplied": true,
+    "attachment": "codex-clipboard-cfa162cd-bc6c-4374-8a88-ebd503bd7a04.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://roadsideattractions.com/filmography/manchester-by-the-sea/": {
+    "title": "Manchester by the Sea",
+    "path": "covers/dfd3d92d9f4e-still.webp",
+    "width": 960,
+    "height": 519,
+    "source": "https://pl.canalplus.com/blog/artykuly/wszystkie/ale-kino-filmy-i-nowosci-lipiec-2024",
+    "image_url": "https://pl.canalplus.com/blog/_next/image?q=75&url=http%3A%2F%2Fwordpress%3A80%2Fblog%2Fwp%2Fwp-content%2Fuploads%2FMANCHESTERBYTHESEA_3884181-scaled.jpg&w=3840",
+    "kind": "film-still",
+    "treatment": "Reviewed landscape still, displayed in a 16:9 frame"
+  },
+  "https://www.warnerbros.com/movies/dune": {
+    "title": "Dune",
+    "path": "covers/dune-stairs-selected-633e9d7afb.png",
+    "width": 750,
+    "height": 508,
+    "source": "User-provided image",
+    "supplied": true,
+    "attachment": "codex-clipboard-484315f2-64e2-4280-9143-7ff0a8f27413.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://www.criterion.com/films/226": {
+    "title": "重慶森林",
+    "path": "covers/0a2625f95c40-still-selected-b7872bc4ea.webp",
+    "width": 1024,
+    "height": 576,
+    "source": "User-provided film still",
+    "supplied": true,
+    "attachment": "codex-clipboard-48a54a07-7519-4c09-96d1-4b69da9c75f7.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://tribecafilm.com/festival/archive/detachment": {
+    "title": "Detachment",
+    "path": "covers/f619b076c73b-still-selected-6bcc13fa7b.webp",
+    "width": 1200,
+    "height": 663,
+    "source": "User-provided film still",
+    "supplied": true,
+    "attachment": "codex-clipboard-2230a04b-c915-4305-a458-89d2203049e3.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://sacrebleuprod.fr/?page_id=1729": {
+    "title": "Sirocco et le Royaume des courants d’air",
+    "path": "covers/0f140a8fb526-still.webp",
+    "width": 960,
+    "height": 540,
+    "source": "https://tv-programme.com/sirocco-et-le-royaume-des-courants-d-air-film",
+    "image_url": "https://cdn.tv-programme.com/photos/bande-annonce-96-965227-1200.webp",
+    "kind": "film-still",
+    "treatment": "Reviewed landscape still, displayed in a 16:9 frame"
+  },
+  "https://www.bfi.org.uk/film/e466fe6a-f070-54ae-80c4-9e977a57fb03/rain-man": {
+    "title": "Rain Man",
+    "path": "covers/499054fee2c5-still-selected-5fe2343d15.webp",
+    "width": 1000,
+    "height": 563,
+    "source": "User-provided film still",
+    "supplied": true,
+    "attachment": "codex-clipboard-7f4be230-0cf6-4c4d-acac-73971d54a498.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://www.criterion.com/films/28150-stalker": {
+    "title": "Сталкер",
+    "path": "covers/27f59dee44b4-still-selected-c4784a02ff.webp",
+    "width": 460,
+    "height": 276,
+    "source": "User-provided film still",
+    "supplied": true,
+    "attachment": "codex-clipboard-c78682d2-a394-46c9-8cb9-b1e76322ce12.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://www.bonafilm.cn/product/177.html": {
+    "title": "太阳照常升起",
+    "path": "covers/a01ce406077f-still-selected-a33a76a614.webp",
+    "width": 1080,
+    "height": 455,
+    "source": "User-provided film still",
+    "supplied": true,
+    "attachment": "codex-clipboard-d7bd6c50-8911-468b-9450-37306997a04f.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://www.criterion.com/films/743-harakiri": {
+    "title": "切腹",
+    "path": "covers/4ff47b2ed618-still.webp",
+    "width": 960,
+    "height": 408,
+    "source": "https://thecinemacafe.com/the-cinema-treasure-hunter/2016/9/11/opening-up-a-treasure-harakiri",
+    "image_url": "https://images.squarespace-cdn.com/content/v1/51c542f1e4b08e4e524f79ef/1473568986954-A6KSYOZ9OZH5090CI6ST/Harakiri-1962-00-04.jpg",
+    "kind": "film-still",
+    "treatment": "Reviewed landscape still, displayed in a 16:9 frame"
+  },
+  "https://www.visitfilms.com/columbus": {
+    "title": "Columbus",
+    "path": "covers/f2ce35f33a91-still.webp",
+    "width": 780,
+    "height": 521,
+    "source": "https://www.buffalovibe.com/articles/movies/review-columbus-2017",
+    "image_url": "https://buffalovibe.com/media/article/22522/article_7432.jpg",
+    "kind": "film-still",
+    "treatment": "Reviewed landscape still, displayed in a 16:9 frame"
+  },
+  "https://grasshopperfilm.com/film/kaili-blues/": {
+    "title": "路边野餐",
+    "path": "covers/020da0e46915-still.webp",
+    "width": 960,
+    "height": 540,
+    "source": "https://x.com/saverinstamp/status/2038456093048033490",
+    "image_url": "https://pbs.twimg.com/media/HEoNAHWa8AAYzZ2.jpg",
+    "kind": "film-still",
+    "treatment": "Reviewed landscape still, displayed in a 16:9 frame"
+  },
+  "https://www.festival-cannes.com/en/f/oslo-31-august/": {
+    "title": "Oslo, 31. august",
+    "path": "covers/9272f47198cf-still.webp",
+    "width": 960,
+    "height": 518,
+    "source": "https://twitter.com/nchdaq/status/1565140320438075393",
+    "image_url": "https://pbs.twimg.com/media/FbgmoGvX0AASqCT.jpg",
+    "kind": "film-still",
+    "treatment": "Reviewed landscape still, displayed in a 16:9 frame"
+  },
+  "https://gkids.com/films/spirited-away/": {
+    "title": "千と千尋の神隠し",
+    "path": "covers/6677bcf2e442-still.webp",
+    "width": 960,
+    "height": 540,
+    "source": "https://www.indiatoday.in/visualstories/entertainment/8-must-watch-ghibli-films-78039-24-11-2023",
+    "image_url": "https://cf-img-a-in.tosshub.com/sites/visualstory/wp/2023/11/INDIA-TODAY-2023-11-24T181329.048-1.png",
+    "kind": "film-still",
+    "treatment": "Reviewed landscape still, displayed in a 16:9 frame"
+  },
+  "https://www.cinemaguild.com/theatrical/here.html": {
+    "title": "Here",
+    "path": "covers/668775a56e3e-still-selected-6d0e634a0f.webp",
+    "width": 1200,
+    "height": 801,
+    "source": "User-provided film still",
+    "supplied": true,
+    "attachment": "codex-clipboard-4f3ab50a-0937-4889-89a2-bb30bac1d882.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://a24films.com/films/lady-bird": {
+    "title": "Lady Bird",
+    "path": "covers/4f77b027acd7-still-selected-0944e7e0e1.webp",
+    "width": 710,
+    "height": 473,
+    "source": "User-provided film still",
+    "supplied": true,
+    "attachment": "codex-clipboard-541120e7-1c5d-4640-afab-c06a3810600c.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://press.searchlightpictures.com/banshees-inisherin": {
+    "title": "The Banshees of Inisherin",
+    "path": "covers/1fb9b49c8316-still-selected-3967736248.webp",
+    "width": 1200,
+    "height": 676,
+    "source": "User-provided film still",
+    "supplied": true,
+    "attachment": "codex-clipboard-aac273c4-a2ad-43e4-8538-ee8a1ffea0ab.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://www.searchlightpictures.com/thegrandbudapesthotel": {
+    "title": "The Grand Budapest Hotel",
+    "path": "covers/203d1a5b76c2-still-selected-4a1f637985.webp",
+    "width": 1200,
+    "height": 675,
+    "source": "User-provided film still",
+    "supplied": true,
+    "attachment": "codex-clipboard-882cb992-c806-4c73-8b04-eb120efdb87c.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://www.bfi.org.uk/film/e6855ee9-c56d-5914-9f9b-69307cef5b18/la-jetee": {
+    "title": "La Jetée",
+    "path": "covers/214a9eb9b087-still.webp",
+    "width": 960,
+    "height": 540,
+    "source": "https://festivalff.ro/fr/editions/2026/locuri/cinemateca-patria",
+    "image_url": "https://festivalff.ro/media/pages/editii/2026/filme/la-jetee/6078d8df65-1772479087/image-w1280-2000x-q90.jpg",
+    "kind": "film-still",
+    "treatment": "Reviewed landscape still, displayed in a 16:9 frame"
+  },
+  "https://www.youtube.com/watch?v=bufV3EgyPGU": {
+    "title": "Full Opening Ceremony from Beijing 2008",
+    "path": "covers/478b2d565937-selected-90cb92fa6d.webp",
+    "width": 640,
+    "height": 428,
+    "source": "User-provided film still",
+    "supplied": true,
+    "attachment": "codex-clipboard-054ffffb-2665-4e6d-a26a-333b54e3b8ef.png",
+    "kind": "video-thumbnail",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://www.sonyclassics.com/film//whiplash": {
+    "title": "Whiplash",
+    "path": "covers/7395a274153a-still.webp",
+    "width": 960,
+    "height": 640,
+    "source": "https://www.oscarfavorite.com/2015/01/whiplash-2014.html",
+    "image_url": "https://1.bp.blogspot.com/--L12Okmcgko/VLbcReBVwsI/AAAAAAAAfDM/eKd3OPMiank/s1600/whiplash-miles%2Bteller-jk%2Bsimmons.jpg",
+    "kind": "film-still",
+    "treatment": "Reviewed landscape still, displayed in a 16:9 frame"
+  },
+  "https://www.criterion.com/films/781-yi-yi": {
+    "title": "一一",
+    "path": "covers/bb09ce9eb67b-still-selected-0a165c19fc.webp",
+    "width": 766,
+    "height": 411,
+    "source": "User-provided film still",
+    "supplied": true,
+    "attachment": "codex-clipboard-b6d1deec-373b-4ad5-ab58-609cb70c9b0c.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?movieCd=20145502": {
+    "title": "남과 여",
+    "path": "covers/fb4383c4c6d7-still.webp",
+    "width": 960,
+    "height": 540,
+    "source": "https://watch.plex.tv/en-GB/movie/a-man-and-a-woman-2016",
+    "image_url": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fmetadata-static.plex.tv%2F1%2Fgracenote%2F1abc5dfc586fae207d5ddfb891cc3215.jpg",
+    "kind": "film-still",
+    "treatment": "Reviewed landscape still, displayed in a 16:9 frame"
+  },
+  "https://a24films.com/films/the-florida-project": {
+    "title": "The Florida Project",
+    "path": "covers/d7e10469f483-still-selected-93c35637b9.webp",
+    "width": 1200,
+    "height": 675,
+    "source": "User-provided film still",
+    "supplied": true,
+    "attachment": "codex-clipboard-da346302-9a50-4fb4-a507-c3dc3f9badc2.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://www.adultswim.com/videos/smiling-friends": {
+    "title": "Smiling Friends",
+    "path": "covers/216c2e86994c-still-selected-7ae7bf9b71.webp",
+    "width": 1200,
+    "height": 675,
+    "source": "User-provided film still",
+    "supplied": true,
+    "attachment": "codex-clipboard-e0b9f3ec-e015-46fe-8565-0dc8ce503a6c.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://www.netflix.com/title/80209096": {
+    "title": "My Next Guest Needs No Introduction with David Letterman",
+    "path": "covers/e3d3b305544f-still.webp",
+    "width": 960,
+    "height": 640,
+    "source": "https://www.imdb.com/title/tt7829884/",
+    "image_url": "https://m.media-amazon.com/images/M/MV5BMjE3NTc2NTA4MF5BMl5BanBnXkFtZTgwNTU0NTY2NDM%40._V1_.jpg",
+    "kind": "video-thumbnail",
+    "treatment": "Reviewed landscape still, displayed in a 16:9 frame"
+  },
+  "https://www.youtube.com/@lexfridman": {
+    "title": "Lex Fridman",
+    "path": "covers/e321a6407514-still.webp",
+    "width": 960,
+    "height": 502,
+    "source": "https://www.zsonline.ch/2023/10/03/informelle-gespraeche-mit-grossen-persoenlichkeiten",
+    "image_url": "https://www.zsonline.ch/assets/images/transforms/_1200x628_crop_center-center_none_ns/What-is-Lex-Fridman-Net-Worth.jpeg",
+    "kind": "video-thumbnail",
+    "treatment": "Reviewed landscape still, displayed in a 16:9 frame"
+  },
+  "https://wetv.vip/zh-tw/play/p7imm4frhrm3ujj-%E7%B9%81%E8%8A%B1": {
+    "title": "繁花",
+    "path": "covers/db3a63fe6084-still.webp",
+    "width": 942,
+    "height": 640,
+    "source": "https://elpais.com/television/2025-06-15/wong-kar-wai-la-nostalgia-puede-ser-enganosa.html",
+    "image_url": "https://imagenes.elpais.com/resizer/v2/LB4LIMD6ORFANBX4X2B6NKEDPY.webp?auth=e1e3330ebb674f60284339df2ffa731c62c26a16f198715a8ac2cbfd5fee8826&width=1960",
+    "kind": "film-still",
+    "treatment": "Reviewed landscape still, displayed in a 16:9 frame"
+  },
+  "https://www.floguo.com/books/a-promised-land": {
+    "title": "A Promised Land",
+    "path": "covers/16edc712f717.webp",
+    "width": 329,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL22235242W",
+    "image_url": "https://covers.openlibrary.org/b/id/10449357-L.jpg?default=false"
+  },
+  "https://www.floguo.com/books/a-replacement-for-religion": {
+    "title": "A Replacement for Religion",
+    "path": "covers/2cdcadbb6305.webp",
+    "width": 309,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL20796038W",
+    "image_url": "https://covers.openlibrary.org/b/id/10091086-L.jpg?default=false"
+  },
+  "https://www.floguo.com/books/arranging-things": {
+    "title": "Arranging Things: A Rhetoric of Object Placement",
+    "path": "covers/4704d37a981b.webp",
+    "width": 429,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL2482685W",
+    "image_url": "https://covers.openlibrary.org/b/id/926950-L.jpg?default=false"
+  },
+  "https://www.fischerverlage.de/buch/stefan-zweig-magellan-9783104002484": {
+    "title": "Magellan. Der Mann und seine Tat",
+    "path": "covers/2b8134a39163.webp",
+    "width": 422,
+    "height": 640,
+    "source": "https://www.fischerverlage.de/buch/stefan-zweig-magellan-9783104002484",
+    "image_url": "https://cdn.holtzbrinck-buchverlage.de/fischer/public/YcG3XsE7wygYNuXQqdJzxUBp4CvLKDUl1IbIaZMEKLb/U1_978-3-10-400248-4.png?width=1200&fit=crop&quality=85&format=jpg"
+  },
+  "https://book.douban.com/subject/24380577/": {
+    "title": "平凡的世界",
+    "path": "covers/eda27c0b2d5e.webp",
+    "width": 480,
+    "height": 640,
+    "source": "https://sfpl.overdrive.com/library/chinese/media/3460452",
+    "image_url": "https://img3.od-cdn.com/ImageType-100/5719-1/%7B397A332C-9950-490E-B74B-2915B52E2DEE%7DImg100.jpg"
+  },
+  "https://www.shinchosha.co.jp/book/353416/": {
+    "title": "象の消滅―短篇選集1980–1991―",
+    "path": "covers/e631960571e7.webp",
+    "width": 185,
+    "height": 280,
+    "source": "https://www.shinchosha.co.jp/book/353416/",
+    "image_url": "https://www.shinchosha.co.jp/images_v2/book/cover/353416/353416_xl.jpg"
+  },
+  "https://www.gutenberg.org/ebooks/2701": {
+    "title": "Moby-Dick",
+    "path": "covers/bd29a98ea499.webp",
+    "width": 190,
+    "height": 300,
+    "source": "https://www.gutenberg.org/ebooks/2701",
+    "image_url": "https://www.gutenberg.org/cache/epub/2701/pg2701.cover.medium.jpg"
+  },
+  "https://www.tup.tsinghua.edu.cn/booksCenter/book_09106402.html": {
+    "title": "编木拱桥：技术与社会史",
+    "path": "covers/1bb86deee223.webp",
+    "width": 460,
+    "height": 640,
+    "source": "https://www.tup.tsinghua.edu.cn/booksCenter/book_09106402.html",
+    "image_url": "https://www.tup.tsinghua.edu.cn/upload/bigbookimg/091064-02.jpg"
+  },
+  "https://www.gutenberg.org/ebooks/64317": {
+    "title": "The Great Gatsby",
+    "path": "covers/1821fec420d5.webp",
+    "width": 200,
+    "height": 285,
+    "source": "https://www.gutenberg.org/ebooks/64317",
+    "image_url": "https://www.gutenberg.org/cache/epub/64317/pg64317.cover.medium.jpg"
+  },
+  "https://www.penguinrandomhouse.com/books/86058/the-death-and-life-of-great-american-cities-by-jane-jacobs/9780679644330/": {
+    "title": "The Death and Life of Great American Cities",
+    "path": "covers/173d5614f00a.webp",
+    "width": 289,
+    "height": 450,
+    "source": "https://www.penguinrandomhouse.com/books/86058/the-death-and-life-of-great-american-cities-by-jane-jacobs/9780679644330/",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780679644330"
+  },
+  "https://www.gutenberg.org/ebooks/7205": {
+    "title": "Also sprach Zarathustra: Ein Buch für Alle und Keinen",
+    "path": "covers/fc2f56cffe24.webp",
+    "width": 200,
+    "height": 299,
+    "source": "https://www.gutenberg.org/ebooks/7205",
+    "image_url": "https://www.gutenberg.org/cache/epub/7205/pg7205.cover.medium.jpg"
+  },
+  "https://www.cite.com.tw/book?id=RL9903": {
+    "title": "活着",
+    "path": "covers/ae0d9a3773d4.webp",
+    "width": 270,
+    "height": 399,
+    "source": "https://openlibrary.org/works/OL25129388W",
+    "image_url": "https://covers.openlibrary.org/b/id/11973290-L.jpg?default=false"
+  },
+  "https://www.filmovyprehled.cz/cs/film/402132/milan-kundera-od-zertu-k-bezvyznamnosti": {
+    "title": "Milan Kundera: Od Žertu k Bezvýznamnosti",
+    "path": "covers/ef42606292b3-still-selected-ac26c26a9f.webp",
+    "width": 1200,
+    "height": 674,
+    "source": "User-provided film still",
+    "supplied": true,
+    "attachment": "codex-clipboard-d9fe5388-d0a3-412d-8155-792f75fca894.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://www.floguo.com/books/man-and-his-symbols": {
+    "title": "Man and His Symbols",
+    "path": "covers/4058df30ad6a.webp",
+    "width": 369,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL95157W",
+    "image_url": "https://covers.openlibrary.org/b/id/6534585-L.jpg?default=false"
+  },
+  "https://www.floguo.com/books/martyr": {
+    "title": "Martyr!",
+    "path": "covers/31b51f16c5ed.webp",
+    "width": 336,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL37505411W",
+    "image_url": "https://covers.openlibrary.org/b/id/14562207-L.jpg?default=false"
+  },
+  "https://www.floguo.com/books/posuta": {
+    "title": "Posutā Poster: Contemporary Poster Design from Japan",
+    "path": "covers/4f1aa7ea3c4b.webp",
+    "width": 364,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL35722647W",
+    "image_url": "https://covers.openlibrary.org/b/id/15242941-L.jpg?default=false"
+  },
+  "https://www.floguo.com/books/range": {
+    "title": "Range",
+    "path": "covers/6592b813a330.webp",
+    "width": 335,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL20131297W",
+    "image_url": "https://covers.openlibrary.org/b/id/8782615-L.jpg?default=false"
+  },
+  "https://www.floguo.com/books/severance": {
+    "title": "Severance",
+    "path": "covers/4374678726d7.webp",
+    "width": 326,
+    "height": 499,
+    "source": "https://openlibrary.org/works/OL19748973W",
+    "image_url": "https://covers.openlibrary.org/b/id/10622831-L.jpg?default=false"
+  },
+  "https://www.floguo.com/books/the-art-of-doing-science-and-engineering": {
+    "title": "The Art of Doing Science and Engineering: Learning to Learn",
+    "path": "covers/c89ba92ce0e6-flat.webp",
+    "width": 416,
+    "height": 624,
+    "source": "https://mindleap.app/book/the-art-of-doing-science-and-engineering",
+    "image_url": "https://assets-prod-cdn.mindleap.app/book-covers/a35958aa-df7f-403b-90d8-25616b42c919/6a608c2b-d745-4579-bd71-1bafe7e156ba_medium.webp",
+    "treatment": "Flat front cover, sourced"
+  },
+  "https://www.floguo.com/books/the-great-divorce": {
+    "title": "The Great Divorce",
+    "path": "covers/cfacfc01549a.webp",
+    "width": 283,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL71014W",
+    "image_url": "https://covers.openlibrary.org/b/id/6984074-L.jpg?default=false"
+  },
+  "https://www.floguo.com/books/the-nature-of-order": {
+    "title": "The Nature of Order",
+    "path": "covers/5aed41123081.webp",
+    "width": 326,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL3923607W",
+    "image_url": "https://covers.openlibrary.org/b/id/8705797-L.jpg?default=false"
+  },
+  "https://cvc.cervantes.es/literatura/clasicos/quijote/default.htm": {
+    "title": "Don Quijote de la Mancha",
+    "path": "covers/6b25df82b90e.webp",
+    "width": 325,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL34754182W",
+    "image_url": "https://covers.openlibrary.org/b/id/13478610-L.jpg?default=false"
+  },
+  "https://www.floguo.com/books/tomorrow-tomorrow-tomorrow": {
+    "title": "Tomorrow, and Tomorrow, and Tomorrow",
+    "path": "covers/b807b6ea7c68.webp",
+    "width": 331,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL26004554W",
+    "image_url": "https://covers.openlibrary.org/b/id/12859975-L.jpg?default=false"
+  },
+  "https://www.floguo.com/books/top-this-and-other-parables-of-design": {
+    "title": "Top This and Other Parables of Design: Selected Writings",
+    "path": "covers/ecafb85c9e46.webp",
+    "width": 296,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL20046732W",
+    "image_url": "https://covers.openlibrary.org/b/id/13352980-L.jpg?default=false"
+  },
+  "https://www.oreilly.com/library/view/designing-machine-learning-systems/9781098107956/": {
+    "title": "Designing Machine Learning Systems",
+    "path": "covers/9175204c1086.webp",
+    "width": 381,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL26768541W",
+    "image_url": "https://covers.openlibrary.org/b/id/13314480-L.jpg?default=false"
+  },
+  "https://search.worldcat.org/title/The-mathematical-experience/oclc/320617911": {
+    "title": "The Mathematical Experience",
+    "path": "covers/39f7f9293366.webp",
+    "width": 128,
+    "height": 191,
+    "source": "https://openlibrary.org/works/OL2907624W",
+    "image_url": "https://covers.openlibrary.org/b/id/3809602-L.jpg?default=false"
+  },
+  "https://www.marxists.org/deutsch/archiv/marx-engels/1852/brumaire/index.htm": {
+    "title": "Der achtzehnte Brumaire des Louis Bonaparte",
+    "path": "covers/aa4dd59ba0a8.webp",
+    "width": 416,
+    "height": 640,
+    "source": "https://www.thalia.de/shop/home/artikeldetails/A1029329827",
+    "image_url": "https://images.thalia.media/-/BF750-750/8e4a5e3c01674bbdb83d1fbfba937201/der-achtzehnte-brumaire-des-louis-napoleon-taschenbuch-karl-marx.jpeg"
+  },
+  "https://ctext.org/wiki.pl?if=gb&res=196805": {
+    "title": "徐霞客游记",
+    "path": "covers/7e04cd26182d-flat.webp",
+    "width": 451,
+    "height": 640,
+    "source": "https://www.jarhu.com/book-1734774.html",
+    "image_url": "https://img3.jarhu.com/goodimg/201807/122/gi1531384608496.jpg",
+    "treatment": "Flat front cover, sourced"
+  },
+  "https://www.distributional-rl.org/": {
+    "title": "Distributional Reinforcement Learning",
+    "path": "covers/509c15dd964a.webp",
+    "width": 400,
+    "height": 598,
+    "source": "https://www.penguin.co.nz/books/distributional-reinforcement-learning-9780262048019",
+    "image_url": "https://cdn2.penguin.com.au/covers/400/9780262048019.jpg"
+  },
+  "https://zh.wikisource.org/zh-hans/%E5%BD%B7%E5%BE%A8": {
+    "title": "彷徨",
+    "path": "covers/c78f0ba5d3dc-flat.webp",
+    "width": 453,
+    "height": 640,
+    "source": "https://bkimg.cdn.bcebos.com/pic/3b87e950352ac65c10380e6411bfa5119313b07e1cdc",
+    "image_url": "https://bkimg.cdn.bcebos.com/pic/3b87e950352ac65c10380e6411bfa5119313b07e1cdc?x-bce-process=image%2Fformat%2Cf_auto",
+    "treatment": "Flat front cover, sourced"
+  },
+  "https://www.books.com.tw/products/0010905533": {
+    "title": "臺北人",
+    "path": "covers/714c7ddf2e26-flat.webp",
+    "width": 437,
+    "height": 640,
+    "source": "https://images.vocus.cc/87753d33-96ff-40f1-acac-c0efc4d66b87.png",
+    "image_url": "https://resize-image.vocus.cc/resize?compression=6&norotation=true&sign=4XCxNnuK3dL_UoEqZJfUnHibuERdZxbt_5WnUFU3eLY&url=https%3A%2F%2Fimages.vocus.cc%2F87753d33-96ff-40f1-acac-c0efc4d66b87.png&width=740",
+    "treatment": "Flat front cover, sourced"
+  },
+  "https://udlbook.github.io/udlbook/": {
+    "title": "Understanding Deep Learning",
+    "path": "covers/944dee26310e-flat.webp",
+    "width": 400,
+    "height": 467,
+    "source": "https://freecomputerbooks.com/Understanding-Deep-Learning.html",
+    "image_url": "https://freecomputerbooks.com/covers/Understanding-Deep-Learning.jpg",
+    "treatment": "Flat front cover, sourced"
+  },
+  "https://www.bph.com.cn/maodun/detail/2380.html": {
+    "title": "北上",
+    "path": "covers/16e9e421e179-flat.webp",
+    "width": 459,
+    "height": 640,
+    "source": "https://wxjxs.pku.edu.cn/tzgg/3eba018117bb4a6b856a195c6605944e.htm",
+    "image_url": "https://wxjxs.pku.edu.cn/images/2022-11/f25155f2edc740ba9c3d0ea0c1f94675.jpeg",
+    "treatment": "Flat front cover, sourced"
+  },
+  "https://www.floguo.com/books/analog": {
+    "title": "Analog",
+    "path": "covers/0291302e84b0.webp",
+    "width": 457,
+    "height": 640,
+    "source": "https://www.penguin.co.nz/books/analog-9780262544498",
+    "image_url": "https://cdn2.penguin.com.au/covers/original/9780262544498.jpg"
+  },
+  "https://www.floguo.com/books/colors-of-wes-anderson": {
+    "title": "Colors of Wes Anderson",
+    "path": "covers/84f31391a0ac-flat.webp",
+    "width": 480,
+    "height": 627,
+    "source": "https://www.orangecenter.bg/colours-of-wes-anderson-9781836003601.html",
+    "image_url": "https://www.orangecenter.bg/media/catalog/product/cache/556c1bba828a39ab4ce3878b8775b95c/c/o/colours-of-wes-anderson-the-films-in-palettes-hannah-strong-9781836003601.jpg",
+    "generated": true,
+    "treatment": "Front cover reconstructed with imagegen from the referenced product image; perspective and external background removed.",
+    "reference_image": "output/cover-audit/8-2.jpg",
+    "generation_prompt": "Edit this book cover reference into a clean flat front-cover graphic for a website bookshelf. Output ONLY the front cover, full bleed to all four image edges, portrait rectangle with the proportions of the front face in the reference. Remove ALL surrounding background, padding, shadows, visible spine, page edges, bevels, perspective and photographic distortion. It must be an orthographic 2D print artwork, with perfectly rectangular square corners. Preserve the original cover composition, illustration, colours, typography and wording faithfully; do not redesign or add anything. Hannah Strong; COLOURS OF WES ANDERSON; THE FILMS IN PALETTES; Unofficial & Unauthorised. Preserve photograph and colour panels exactly, remove black spine strip."
+  },
+  "https://search.worldcat.org/title/1375149745": {
+    "title": "茶馆",
+    "path": "covers/5c19eb18d900-flat.webp",
+    "width": 468,
+    "height": 640,
+    "source": "https://www.bookschina.com/8114208.htm",
+    "image_url": "https://image12.bookschina.com/2020/20200814/1/8114208.jpg",
+    "generated": true,
+    "treatment": "Front cover reconstructed with imagegen from the referenced product image; perspective and external background removed.",
+    "reference_image": "output/cover-audit/5-2.jpg",
+    "generation_prompt": "Edit this book cover reference into a clean flat front-cover graphic for a website bookshelf. Output ONLY the front cover, full bleed to all four image edges, portrait rectangle with the proportions of the front face in the reference. Remove ALL surrounding background, padding, shadows, visible spine, page edges, bevels, perspective and photographic distortion. It must be an orthographic 2D print artwork, with perfectly rectangular square corners. Preserve the original cover composition, illustration, colours, typography and wording faithfully; do not redesign or add anything. 茶馆; 老舍. Keep the original black typographic tea-house sign illustration and small publisher line on white."
+  },
+  "https://www.floguo.com/books/the-scaling-era": {
+    "title": "The Scaling Era",
+    "path": "covers/1d3384a0edf6.webp",
+    "width": 433,
+    "height": 640,
+    "source": "https://bookshop.org/p/books/an-oral-history-of-the-scaling-era/94c88049d240f97b",
+    "image_url": "https://images-us.bookshop.org/ingram/9781953953551.jpg?v=91ad8b63c06621d1c8c89e68b6a7fae4"
+  },
+  "https://tolstoy.ru/upload/iblock/519/voina-i-mir.pdf": {
+    "title": "Война и мир",
+    "path": "covers/353119c5ff38.webp",
+    "width": 426,
+    "height": 640,
+    "source": "https://www.meloman.kz/russkaya-klassika-18725/tolstoj-l-n-vojna-i-mir.html",
+    "image_url": "https://simg.marwin.kz/media/catalog/product/c/o/cover1_60_655.jpg"
+  },
+  "https://www.floguo.com/books/the-technological-republic": {
+    "title": "The Technological Republic: Hard Power, Soft Belief, and the Future of the West",
+    "path": "covers/4cfc6970318c.webp",
+    "width": 427,
+    "height": 640,
+    "source": "https://newrepublic.com/article/191786/alex-karps-war-west-palantir",
+    "image_url": "https://images.newrepublic.com/d9da687b7f8eb19f9cbf74f176da2ac4e419be5f.jpeg?dpi=2.625&fm=pjpg&h=900&q=65&w=600"
+  },
+  "https://www.floguo.com/books/wabi-sabi": {
+    "title": "Wabi-Sabi for Artists, Designers, Poets, and Philosophers",
+    "path": "covers/f467a78eaf55-flat.webp",
+    "width": 437,
+    "height": 640,
+    "source": "https://www.bellocqtea.com/products/wabi-sabi-for-artists",
+    "image_url": "https://www.bellocqtea.com/cdn/shop/products/wabi_sabi1.jpg?v=1571438500",
+    "generated": true,
+    "treatment": "Front cover reconstructed with imagegen from the referenced product image; perspective and external background removed.",
+    "reference_image": "output/cover-audit/12-2.jpg",
+    "generation_prompt": "Edit this book cover reference into a clean flat front-cover graphic for a website bookshelf. Output ONLY the front cover, full bleed to all four image edges, portrait rectangle with the proportions of the front face in the reference. Remove ALL surrounding background, padding, shadows, visible spine, page edges, bevels, perspective and photographic distortion. It must be an orthographic 2D print artwork, with perfectly rectangular square corners. Preserve the original cover composition, illustration, colours, typography and wording faithfully; do not redesign or add anything. Wabi-Sabi; for Artists, Designers, Poets & Philosophers. Preserve ochre background, leaf and white italic typography."
+  },
+  "https://www.wiley-vch.de/en?isbn=9781509570676&option=com_eshop&title=Broken+China&view=product": {
+    "title": "Broken China: How the Economic Miracle Shattered and What it Means for the World",
+    "path": "covers/421070c751b1.webp",
+    "width": 425,
+    "height": 640,
+    "source": "https://www.mcnallyrobinson.com/9781509570676/logan-wright/broken-china",
+    "image_url": "https://cdn1.bookmanager.com/i/m.php?b=ZNKvTC8zaIE1_zEEH5oKZw&cb=1762387316"
+  },
+  "https://www.floguo.com/books/jasper-morrison-the-unimportance-of-form": {
+    "title": "Jasper Morrison: The Unimportance of Form",
+    "path": "covers/071032f2b6b5-flat.webp",
+    "width": 427,
+    "height": 640,
+    "source": "https://twelve-books.com/products/the-unimportance-of-form-and-other-arguments-by-jasper-morrison",
+    "image_url": "https://twelve-books.com/cdn/shop/files/01_1d31714d-e42a-4005-8107-82ef6e4dc4eb.jpg?v=1775696410",
+    "generated": true,
+    "treatment": "Front cover reconstructed with imagegen from the referenced product image; perspective and external background removed.",
+    "reference_image": "output/cover-audit/9-4.jpg",
+    "generation_prompt": "Edit this book cover reference into a clean flat front-cover graphic for a website bookshelf. Output ONLY the front cover, full bleed to all four image edges, portrait rectangle with the proportions of the front face in the reference. Remove ALL surrounding background, padding, shadows, visible spine, page edges, bevels, perspective and photographic distortion. It must be an orthographic 2D print artwork, with perfectly rectangular square corners. Preserve the original cover composition, illustration, colours, typography and wording faithfully; do not redesign or add anything. Jasper Morrison; The Unimportance of Form; and Other Arguments...; Edited by Sina Sohrab; apartamento. Preserve cream background, red chair drawing and serif typography."
+  },
+  "https://books.google.com/books/about/Le_cin%C3%A9ma_selon_Hitchcock.html?id=Yi7CxwEACAAJ": {
+    "title": "Le Cinéma selon Alfred Hitchcock",
+    "path": "covers/7cd8aa96af0c.webp",
+    "width": 443,
+    "height": 500,
+    "source": "https://www.goodreads.com/book/show/168935408-le-cinema-selon-hitchcock-hitchcock-truffaut",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1698846638i/168935408.jpg"
+  },
+  "https://www.floguo.com/books/looking-forward-to-monday-morning": {
+    "title": "Looking Forward to Monday Morning",
+    "path": "covers/d6190d99ad30-flat.webp",
+    "width": 421,
+    "height": 640,
+    "source": "https://oroeditions.com/product/looking-forward-to-monday-morning",
+    "image_url": "https://oroeditions.com/wp-content/uploads/2024/10/websitehero.png",
+    "generated": true,
+    "treatment": "Front cover reconstructed with imagegen from the referenced product image; perspective and external background removed.",
+    "reference_image": "resources/covers/d6190d99ad30.webp",
+    "generation_prompt": "Edit this book cover reference into a clean flat front-cover graphic for a website bookshelf. Output ONLY the front cover, full bleed to all four image edges, portrait rectangle with the proportions of the front face in the reference. Remove ALL surrounding background, padding, shadows, visible spine, page edges, bevels, perspective and photographic distortion. It must be an orthographic 2D print artwork, with perfectly rectangular square corners. Preserve the original cover composition, illustration, colours, typography and wording faithfully; do not redesign or add anything. Looking Forward to Monday Morning; A Residential Architect’s Compendium; Daniel Frisch, AIA; Essays, Observations, Dispatches. Preserve slate blue-grey background, fine white rectangular frame, centered serif type and white architectural line drawing."
+  },
+  "https://www.youtube.com/watch?v=xQFgk-nEihg&list=PLUl4u3cNGP61AV6bhf4mB3tCyWQrI_uU5": {
+    "title": "Relativistic Quantum Field Theory I",
+    "path": "covers/youtube-xQFgk-nEihg-selected-3bad4163f9.png",
+    "width": 1280,
+    "height": 720,
+    "source": "User-provided image",
+    "supplied": true,
+    "attachment": "codex-clipboard-e319dcce-57f0-4085-9220-e3ecf5162157.png",
+    "kind": "video-thumbnail",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://www.youtube.com/watch?v=WQui_3Hpmmc&list=PL8FB14A2200B87185": {
+    "title": "Financial Markets",
+    "path": "covers/youtube-WQui_3Hpmmc-selected-86ff4526dc.png",
+    "width": 945,
+    "height": 627,
+    "source": "User-provided image",
+    "supplied": true,
+    "attachment": "codex-clipboard-c4852cce-45b3-4447-80fc-994b9de7c1b7.png",
+    "kind": "video-thumbnail",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://www.youtube.com/watch?v=kBdfcR-8hEY&list=PL30C13C91CFFEFEA6": {
+    "title": "Justice: What’s the Right Thing to Do?",
+    "path": "covers/youtube-kBdfcR-8hEY-selected-e3514c8bac.png",
+    "width": 2166,
+    "height": 1330,
+    "source": "User-provided image",
+    "supplied": true,
+    "attachment": "codex-clipboard-063a16ba-1f9b-47e7-868f-bb04604604be.png",
+    "kind": "video-thumbnail",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://www.youtube.com/watch?v=vV7YgnPUxcU&t=34s": {
+    "title": "A.I., Mars and Immortality: Are We Dreaming Big Enough?",
+    "path": "covers/youtube-vV7YgnPUxcU-selected-693db2290d.png",
+    "width": 480,
+    "height": 360,
+    "source": "User-provided image",
+    "supplied": true,
+    "attachment": "codex-clipboard-ecd92fdd-7497-4ee7-878c-61ddee9ebacd.png",
+    "kind": "video-thumbnail",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://www.youtube.com/playlist?list=PL28moiaBC-RnotjZknsNMjKj2kaCRUwlo": {
+    "title": "Born in the USSR: 7 Up",
+    "path": "covers/born-in-ussr-7-up-selected.png",
+    "width": 320,
+    "height": 180,
+    "source": "User-provided image",
+    "supplied": true,
+    "attachment": "codex-clipboard-a869ffdb-4277-4542-b8a4-f1363a75b991.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://fuel-design.com/publishing/soviet-bus-stops/": {
+    "title": "Soviet Bus Stops",
+    "path": "covers/soviet-bus-stops.webp",
+    "width": 400,
+    "height": 317,
+    "source": "https://fuel-design.com/publishing/soviet-bus-stops/",
+    "image_url": "https://fuel-design.com/media/_/uploads/publications/Soviet_Bus_Stops.jpg.400x500_q90.jpg",
+    "kind": "book-cover"
+  },
+  "https://www.nyrb.com/products/life-and-fate": {
+    "title": "Life and Fate",
+    "path": "covers/life-and-fate.webp",
+    "width": 420,
+    "height": 640,
+    "source": "https://www.nyrb.com/products/life-and-fate",
+    "image_url": "https://www.nyrb.com/cdn/shop/products/Life-and-Fate.jpg?v=1528394381",
+    "kind": "book-cover"
+  },
+  "https://www.warnerbros.it/scheda-film/genere-drammatico/la-leggenda-del-pianista-sulloceano/": {
+    "title": "The Legend of 1900",
+    "path": "covers/legend-of-1900-selected-51932c1967.png",
+    "width": 596,
+    "height": 335,
+    "source": "User-provided image",
+    "supplied": true,
+    "attachment": "codex-clipboard-bf478207-6f9b-4dae-b6db-516c3a7a495d.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://www.leaff.org.uk/acityofsadness": {
+    "title": "悲情城市",
+    "path": "covers/city-of-sadness-selected-c40f60f1d9.png",
+    "width": 1800,
+    "height": 1200,
+    "source": "User-provided image",
+    "supplied": true,
+    "attachment": "codex-clipboard-e15bcf24-7ba8-4f76-b112-d283a157cc9f.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://www.criterion.com/films/28894-mirror": {
+    "title": "Зеркало",
+    "path": "covers/mirror-selected-cf80e388ff.png",
+    "width": 1920,
+    "height": 1080,
+    "source": "User-provided image",
+    "supplied": true,
+    "attachment": "codex-clipboard-1624a2ff-f32f-4161-9a14-82444e15c801.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://www.filmlinc.org/films/the-turin-horse/": {
+    "title": "A torinói ló",
+    "path": "covers/turin-horse-selected-ea3e1a8344.png",
+    "width": 730,
+    "height": 411,
+    "source": "User-provided image",
+    "supplied": true,
+    "attachment": "codex-clipboard-c6de266a-950a-4441-9eaf-52aeed55b0d6.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://www.janusfilms.com/films/2021": {
+    "title": "Conte d’hiver",
+    "path": "covers/conte-d-hiver-selected-4fe48731b6.png",
+    "width": 577,
+    "height": 346,
+    "source": "User-provided image",
+    "supplied": true,
+    "attachment": "codex-clipboard-d1eb70a5-8ae6-4b6d-8f69-b3056fdbdc73.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://www.filmfestival.be/en/film/eternity-and-a-day": {
+    "title": "Μια αιωνιότητα και μια μέρα",
+    "path": "covers/eternity-and-a-day-selected-bfd6a395fc.png",
+    "width": 620,
+    "height": 400,
+    "source": "User-provided image",
+    "supplied": true,
+    "attachment": "codex-clipboard-79f551ab-5f09-4080-b052-18c5755acb57.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://www.torinofilmfest.org/en/30-torino-film-festival/film/la-lunga-estate-di-hermann-hesse/13185/": {
+    "title": "La lunga estate di Hermann Hesse",
+    "path": "covers/hesse-long-summer-selected-21b4b19af5.png",
+    "width": 400,
+    "height": 249,
+    "source": "User-provided image",
+    "supplied": true,
+    "attachment": "codex-clipboard-b3910af6-e3a4-4e2e-bb8a-2d1d9b7fab67.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://www.netflix.com/title/70264888": {
+    "title": "Black Mirror",
+    "path": "covers/black-mirror-selected-262518b4a6.png",
+    "width": 650,
+    "height": 365,
+    "source": "User-provided image",
+    "supplied": true,
+    "attachment": "codex-clipboard-b96d723b-1a3e-4a63-aaab-3537a2b07d41.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://kinolorber.com/film/nostalghia": {
+    "title": "Nostalghia",
+    "path": "covers/nostalghia-selected-9d89cd279f.png",
+    "width": 1200,
+    "height": 675,
+    "source": "User-provided image",
+    "supplied": true,
+    "attachment": "codex-clipboard-136f1b2d-6c6b-4d52-8aec-54c657222ede.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://jfdb.jp/en/title/447": {
+    "title": "蒙古草原天氣晴",
+    "path": "covers/puujee-selected-ce7fb9d756.png",
+    "width": 549,
+    "height": 309,
+    "source": "User-provided image",
+    "supplied": true,
+    "attachment": "codex-clipboard-08077004-90d0-4258-8efb-f254230aeb9b.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://www.nealstreetproductions.com/television/the-hollow-crown": {
+    "title": "The Hollow Crown",
+    "path": "covers/hollow-crown-selected-06daa2e717.png",
+    "width": 853,
+    "height": 480,
+    "source": "User-provided image",
+    "supplied": true,
+    "attachment": "codex-clipboard-3e2c36f8-3ec3-4008-8c4f-90eaf519f4e5.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://filminstitut.at/filme/oktober-november": {
+    "title": "Oktober November",
+    "path": "covers/oktober-november-selected-b6e92a6b94.png",
+    "width": 1400,
+    "height": 931,
+    "source": "User-provided image",
+    "supplied": true,
+    "attachment": "codex-clipboard-3777b6ff-3dc2-41e2-8685-bebcaa5036cc.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://trigon-film.org/en/films/winter-sleep/": {
+    "title": "Kış Uykusu",
+    "path": "covers/winter-sleep-selected-b27876605f.png",
+    "width": 1296,
+    "height": 730,
+    "source": "User-provided image",
+    "supplied": true,
+    "attachment": "codex-clipboard-82491abe-16f4-4235-b044-a1e2858a6da0.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://www.festival-cannes.com/en/f/uzak/": {
+    "title": "Uzak",
+    "path": "covers/uzak-selected-a068ada07b.png",
+    "width": 1020,
+    "height": 550,
+    "source": "User-provided image",
+    "supplied": true,
+    "attachment": "codex-clipboard-075961c0-3da4-4fa8-9051-af8ed03068d7.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://www.midnightblurfilms.com/linka-linka": {
+    "title": "一个夜晚与三个夏天",
+    "path": "covers/linka-linka-selected-b452568d67.png",
+    "width": 700,
+    "height": 408,
+    "source": "User-provided image",
+    "supplied": true,
+    "attachment": "codex-clipboard-400f1f31-b860-4d35-a3bb-1abab8944bef.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://press.princeton.edu/books/paperback/9780691018546/on-war": {
+    "title": "On War",
+    "path": "covers/on-war-a7db500bbf.jpg",
+    "width": 320,
+    "height": 500,
+    "source": "https://press.princeton.edu/books/paperback/9780691018546/on-war",
+    "image_url": "https://covers.openlibrary.org/b/isbn/9780691018546-L.jpg",
+    "kind": "book-cover"
+  },
+  "https://www.moma.org/collection/works/147861": {
+    "title": "Eye/Machine I–III",
+    "path": "covers/eye-machine-103afb3cbb.jpg",
+    "width": 600,
+    "height": 300,
+    "source": "https://www.harunfarocki.de/installations/2000s/2000/eye-machine.html",
+    "image_url": "https://www.harunfarocki.de/fileadmin/_processed_/0/4/csm_harun-farocki-auge-maschine_119f958999.jpg",
+    "kind": "installation-view"
+  },
+  "https://www.youtube.com/watch?v=q8FZ7zN-qes": {
+    "title": "柴静对话龙应台",
+    "path": "covers/chai-long-095e2d82e2.jpg",
+    "width": 480,
+    "height": 360,
+    "source": "https://www.youtube.com/watch?v=q8FZ7zN-qes",
+    "image_url": "https://i.ytimg.com/vi/q8FZ7zN-qes/hqdefault.jpg",
+    "kind": "video-thumbnail"
+  },
+  "https://www.simonandschuster.com/books/The-Drowned-and-the-Saved/Primo-Levi/9781501167638": {
+    "title": "The Drowned and the Saved",
+    "path": "covers/the-drowned-and-the-saved-a229d543dc.jpg",
+    "width": 328,
+    "height": 500,
+    "source": "https://www.simonandschuster.com/books/The-Drowned-and-the-Saved/Primo-Levi/9781501167638",
+    "image_url": "https://covers.openlibrary.org/b/isbn/9781501167638-L.jpg",
+    "kind": "book-cover"
+  },
+  "https://a24films.com/films/you-can-see-everything": {
+    "title": "You Can See Everything",
+    "path": "covers/you-can-see-everything-selected-9f653990a4.png",
+    "width": 640,
+    "height": 360,
+    "source": "User-provided image",
+    "supplied": true,
+    "attachment": "codex-clipboard-5daa327a-d3f6-48a0-bc2a-f2b5ca85e57a.png",
+    "kind": "film-still",
+    "treatment": "User-selected image; displayed in the existing 16:9 frame"
+  },
+  "https://www.goodbooks.io/books/the-right-stuff": {
+    "title": "The Right Stuff",
+    "path": "covers/the-right-stuff-39e3a55e94.png",
+    "image_url": "https://cdn.prod.website-files.com/61cb87c118979013b4f7938b/61cb87c1189790c3e0f7a015_the-right-stuff.avif",
+    "width": 400,
+    "height": 600,
+    "source": "https://www.goodbooks.io/books/the-right-stuff",
+    "kind": "book-cover"
+  },
+  "https://www.goodbooks.io/books/the-sovereign-individual": {
+    "title": "The Sovereign Individual",
+    "path": "covers/the-sovereign-individual-67dc3567c1.png",
+    "image_url": "https://cdn.prod.website-files.com/61cb87c118979013b4f7938b/61cb87c11897907d65f7b6e8_the-sovereign-individual.avif",
+    "width": 400,
+    "height": 600,
+    "source": "https://www.goodbooks.io/books/the-sovereign-individual",
+    "kind": "book-cover"
+  },
+  "https://www.goodbooks.io/books/the-founders": {
+    "title": "The Founders",
+    "path": "covers/the-founders-8ef04acb00.png",
+    "image_url": "https://cdn.prod.website-files.com/61cb87c118979013b4f7938b/61d3480c035709a0c0485613_The%20Founders.avif",
+    "width": 400,
+    "height": 600,
+    "source": "https://www.goodbooks.io/books/the-founders",
+    "kind": "book-cover"
+  },
+  "https://us.macmillan.com/books/9780865477636/westwiththenight/": {
+    "title": "West with the Night",
+    "path": "covers/west-with-the-night-3ba5948120.jpg",
+    "width": 303,
+    "height": 500,
+    "image_url": "https://covers.openlibrary.org/b/isbn/9780865477636-L.jpg",
+    "source": "https://us.macmillan.com/books/9780865477636/westwiththenight/",
+    "kind": "book-cover"
+  },
+  "https://www.gutenberg.org/ebooks/2449": {
+    "title": "The Common Law",
+    "path": "covers/the-common-law-2aa28e9419.jpg",
+    "width": 299,
+    "height": 475,
+    "source": "https://covers.openlibrary.org/b/isbn/9780486267463-L.jpg",
+    "image_url": "https://covers.openlibrary.org/b/isbn/9780486267463-L.jpg",
+    "kind": "book-cover"
+  },
+  "https://london.lesmis.com/": {
+    "title": "Les Misérables",
+    "path": "covers/les-miserables-sondheim-user.png",
+    "width": 1038,
+    "height": 576,
+    "source": "User-provided image",
+    "kind": "still"
+  },
+  "https://www.netflix.com/title/81149184": {
+    "title": "tick, tick…BOOM!",
+    "path": "covers/tick-tick-boom-user.png",
+    "width": 700,
+    "height": 467,
+    "source": "User-provided image",
+    "kind": "still"
+  },
+  "https://www.universalpicturesathome.com/movies/seabiscuit": {
+    "title": "Seabiscuit",
+    "path": "covers/seabiscuit-user.png",
+    "width": 583,
+    "height": 245,
+    "source": "User-provided image",
+    "kind": "still"
+  },
+  "https://www.youtube.com/watch?v=L1OBRtfPS34": {
+    "title": "Stanford CS146S: How always-on agents work",
+    "path": "covers/stanford-cs146s-always-on-agents.jpg",
+    "width": 480,
+    "height": 360,
+    "source": "https://www.youtube.com/watch?v=L1OBRtfPS34",
+    "image_url": "https://i.ytimg.com/vi/L1OBRtfPS34/hqdefault.jpg",
+    "kind": "video-thumbnail"
+  },
+  "https://www.imdb.com/title/tt0019254/": {
+    "title": "La Passion de Jeanne d’Arc",
+    "path": "covers/tt0019254-rated-ten.webp",
+    "width": 853,
+    "height": 640,
+    "source": "https://biblioklept.org/2020/07/10/12-still-frames-from-carl-theodor-dreyers-the-passion-of-joan-of-arc/",
+    "image_url": "https://biblioklept.org/wp-content/uploads/2020/07/16-1156.jpg",
+    "kind": "film-still",
+    "treatment": "Reviewed film still; displayed in the existing 16:9 frame"
+  },
+  "https://www.imdb.com/title/tt0031885/": {
+    "title": "La Règle du jeu",
+    "path": "covers/tt0031885-rated-ten.webp",
+    "width": 897,
+    "height": 640,
+    "source": "https://medium.com/%40moosebaek/review-of-the-rules-of-the-game-1939-cd4ba9003151",
+    "image_url": "https://miro.medium.com/v2/resize%3Afit%3A1200/1%2A4kcusjEO-C3Cxv70zbyVIg.jpeg",
+    "kind": "film-still",
+    "treatment": "Reviewed film still; displayed in the existing 16:9 frame"
+  },
+  "https://www.imdb.com/title/tt0053619/": {
+    "title": "L’avventura",
+    "path": "covers/tt0053619-rated-ten.webp",
+    "width": 960,
+    "height": 552,
+    "source": "https://filmscreed.wixsite.com/filmscreed/single-post/2015/11/19/the-sickness-of-eros-lavventura",
+    "image_url": "https://static.wixstatic.com/media/57779e_118c9de2eff248938e91c1fb97fff811.jpg/v1/fill/w_980%2Ch_563%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/57779e_118c9de2eff248938e91c1fb97fff811.jpg",
+    "kind": "film-still",
+    "treatment": "Reviewed film still; displayed in the existing 16:9 frame"
+  },
+  "https://www.imdb.com/title/tt0056801/": {
+    "title": "8½",
+    "path": "covers/tt0056801-rated-ten.webp",
+    "width": 913,
+    "height": 640,
+    "source": "https://www.wowowplus.jp/impressive_scene/",
+    "image_url": "https://www.wowowplus.jp/assets/020f8fa3d479e78b83df80633e47852a.jpg",
+    "kind": "film-still",
+    "treatment": "Reviewed film still; displayed in the existing 16:9 frame"
+  },
+  "https://www.imdb.com/title/tt0095468/": {
+    "title": "Krótki film o zabijaniu",
+    "path": "covers/tt0095468-rated-ten.webp",
+    "width": 960,
+    "height": 506,
+    "source": "https://film.interia.pl/wiadomosci/news-krotki-film-o-zabijaniu-mija-35-lat-od-premiery-glosnego-fil%2CnId%2C6645066",
+    "image_url": "https://i.iplsc.com/000GVBL592JLBUD9-C461.webp",
+    "kind": "film-still",
+    "treatment": "Reviewed film still; displayed in the existing 16:9 frame"
+  },
+  "https://www.imdb.com/title/tt0108394/": {
+    "title": "Trois couleurs : Bleu",
+    "path": "covers/tt0108394-rated-ten.webp",
+    "width": 960,
+    "height": 514,
+    "source": "https://www.sfmoma.org/event/three-colors-blue/",
+    "image_url": "https://d1hhug17qm51in.cloudfront.net/www-media/2018/08/03225950/Blue-1024x548.jpeg",
+    "kind": "film-still",
+    "treatment": "Reviewed film still; displayed in the existing 16:9 frame"
+  },
+  "https://www.imdb.com/title/tt0078788/": {
+    "title": "Apocalypse Now",
+    "path": "covers/tt0078788-rated-ten.webp",
+    "width": 780,
+    "height": 438,
+    "source": "https://www.slashfilm.com/1462271/major-actors-still-alive-apocalypse-now/",
+    "image_url": "https://www.slashfilm.com/img/gallery/major-actors-still-alive-apocalypse-now/intro-1769725773.jpg",
+    "kind": "film-still",
+    "treatment": "Reviewed film still; displayed in the existing 16:9 frame"
+  },
+  "https://www.imdb.com/title/tt0118694/": {
+    "title": "花樣年華",
+    "path": "covers/tt0118694-rated-ten.webp",
+    "width": 960,
+    "height": 576,
+    "source": "https://www.hackwriters.com/MoodDS.htm",
+    "image_url": "https://www.hackwriters.com/images/Moodpic4.jpg",
+    "kind": "film-still",
+    "treatment": "Reviewed film still; displayed in the existing 16:9 frame"
+  },
+  "https://www.imdb.com/title/tt0072684/": {
+    "title": "Barry Lyndon",
+    "path": "covers/tt0072684-rated-ten.webp",
+    "width": 960,
+    "height": 504,
+    "source": "https://www.dallasnews.com/arts-entertainment/movies/2017/11/07/the-best-looking-movie-ever-it-s-hard-to-top-this-candle-lit-beauty/",
+    "image_url": "https://dmn-dallas-news-prod.cdn.arcpublishing.com/resizer/v2/J6ZJ5B56SZYZYJU6PWIWUK2G7A.jpg?auth=ec035746063a15a1f2ec275de8d09fe3294023d3567f1c664ac883b56856d904&height=630&quality=80&smart=true&width=1200",
+    "kind": "film-still",
+    "treatment": "Reviewed film still; displayed in the existing 16:9 frame"
+  },
+  "https://www.imdb.com/title/tt0110882/": {
+    "title": "Пред дождот",
+    "path": "covers/tt0110882-rated-ten.webp",
+    "width": 960,
+    "height": 540,
+    "source": "https://www.flicks.com.au/movie/before-the-rain/",
+    "image_url": "https://d32qys9a6wm9no.cloudfront.net/images/movies/backdrop/4c/5cba49d0aa3a71c92d1a5a352d6a79b6_1280x720.jpg?t=1713875786",
+    "kind": "film-still",
+    "treatment": "Reviewed film still; displayed in the existing 16:9 frame"
+  },
+  "https://www.imdb.com/title/tt0064451/": {
+    "title": "俠女",
+    "path": "covers/tt0064451-rated-ten.webp",
+    "width": 664,
+    "height": 442,
+    "source": "https://www.lemonde.fr/cinema/article/2015/07/28/a-touch-of-zen-king-hu-cineaste-aux-visions-tranchantes_4701764_3476.html",
+    "image_url": "https://img.lemde.fr/2015/07/27/0/420/1025/683/664/0/75/0/7822f09_20521-1w1533k.jpg",
+    "kind": "film-still",
+    "treatment": "Reviewed film still; displayed in the existing 16:9 frame"
+  },
+  "https://www.imdb.com/title/tt0085635/": {
+    "title": "海灘的一天",
+    "path": "covers/tt0085635-rated-ten.webp",
+    "width": 960,
+    "height": 521,
+    "source": "https://filmcentric.wordpress.com/2019/10/01/that-day-on-the-beach-1983/",
+    "image_url": "https://i0.wp.com/filmcentric.wordpress.com/wp-content/uploads/2019/08/hai-tan-de-yi-tian-1983.jpg?fit=1200%2C651&ssl=1",
+    "kind": "film-still",
+    "treatment": "Reviewed film still; displayed in the existing 16:9 frame"
+  },
+  "https://www.imdb.com/title/tt0387898/": {
+    "title": "Caché",
+    "path": "covers/tt0387898-rated-ten.webp",
+    "width": 960,
+    "height": 400,
+    "source": "https://www.rogerebert.com/reviews/great-movie-cache-2005",
+    "image_url": "https://static.rogerebert.com/uploads/review/primary_image/reviews/great-movie-cache-2005/hero_EB20100113REVIEWS08100119986AR.jpg",
+    "kind": "film-still",
+    "treatment": "Reviewed film still; displayed in the existing 16:9 frame"
+  },
+  "https://www.imdb.com/title/tt0101985/": {
+    "title": "牯嶺街少年殺人事件",
+    "path": "covers/tt0101985-rated-ten.webp",
+    "width": 960,
+    "height": 504,
+    "source": "https://www.cinematoday.jp/news/N0090397",
+    "image_url": "https://img.cinematoday.jp/a/OadfYmUavRHE/_size_r1200x630/_v_1490087160/main.jpg",
+    "kind": "film-still",
+    "treatment": "Reviewed film still; displayed in the existing 16:9 frame"
+  },
+  "https://www.imdb.com/title/tt7282468/": {
+    "title": "버닝",
+    "path": "covers/tt7282468-rated-ten.webp",
+    "width": 960,
+    "height": 400,
+    "source": "https://www.rogerebert.com/reviews/burning-2018",
+    "image_url": "https://s3.amazonaws.com/static.rogerebert.com/uploads/review/primary_image/reviews/burning-2018/burning-image-2018.jpg",
+    "kind": "film-still",
+    "treatment": "Reviewed film still; displayed in the existing 16:9 frame"
+  },
+  "https://www.imdb.com/title/tt0090185/": {
+    "title": "童年往事",
+    "path": "covers/tt0090185-rated-ten.webp",
+    "width": 960,
+    "height": 515,
+    "source": "https://medium.com/%40phillkatinkamus/fresh-takes-a-time-to-live-a-time-to-die-1985-where-the-house-stays-and-the-people-dont-9f33abb434b9",
+    "image_url": "https://miro.medium.com/v2/resize%3Afit%3A1400/1%2AGYLEN1HupnbXLUyalk1rTw.jpeg",
+    "kind": "film-still",
+    "treatment": "Reviewed film still; displayed in the existing 16:9 frame"
+  },
+  "https://www.imdb.com/title/tt0093342/": {
+    "title": "خانه دوست کجاست؟",
+    "path": "covers/tt0093342-rated-ten.webp",
+    "width": 900,
+    "height": 600,
+    "source": "https://purson.ir/fa/content/464243/%D8%B1%D9%88%D8%A7%DB%8C%D8%AA%DB%8C-%D8%B4%D9%86%DB%8C%D8%AF%D9%86%DB%8C-%D8%AE%D8%A7%D9%86%D9%87-%D8%AF%D9%88%D8%B3%D8%AA-%DA%A9%D8%AC%D8%A7%D8%B3%D8%AA-%D8%B9%D8%A8%D8%A7%D8%B3-%DA%A9%DB%8C%D8%A7%D8%B1%D8%B3%D8%AA%D9%85%DB%8C",
+    "image_url": "https://purson.ir/Media/Image/1401/12/04/638127441798337698.jpg",
+    "kind": "film-still",
+    "treatment": "Reviewed film still; displayed in the existing 16:9 frame"
+  },
+  "https://www.imdb.com/title/tt0817225/": {
+    "title": "밀양",
+    "path": "covers/tt0817225-rated-ten.webp",
+    "width": 786,
+    "height": 525,
+    "source": "https://www.anothermag.com/design-living/14096/a-brief-guide-to-the-tragic-novelistic-cinema-of-lee-chang-dong",
+    "image_url": "https://images-prod.anothermag.com/786/azure/another-prod/420/1/421252.jpg",
+    "kind": "film-still",
+    "treatment": "Reviewed film still; displayed in the existing 16:9 frame"
+  },
+  "https://www.imdb.com/title/tt0091406/": {
+    "title": "戀戀風塵",
+    "path": "covers/tt0091406-rated-ten.webp",
+    "width": 960,
+    "height": 556,
+    "source": "https://www.imdb.com/title/tt0091406/mediaviewer/rm1585677057/",
+    "image_url": "https://m.media-amazon.com/images/M/MV5BOTFlZWRkYzQtMGJhNi00OGJlLWFiMGEtY2E4OTdmNTJjNmI3XkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+    "kind": "film-still",
+    "treatment": "Reviewed film still; displayed in the existing 16:9 frame"
+  },
+  "https://www.imdb.com/title/tt0083922/": {
+    "title": "Fanny och Alexander",
+    "path": "covers/tt0083922-rated-ten.webp",
+    "width": 867,
+    "height": 640,
+    "source": "https://www.ingmarbergman.se/verk/fanny-och-alexander-jan-malmsjo-bertil-guve/media/8203",
+    "image_url": "https://www.ingmarbergman.se/sites/default/files/styles/gallery/public/fanny_och_alexander_102.jpg?itok=8paiDCjs",
+    "kind": "film-still",
+    "treatment": "Reviewed film still; displayed in the existing 16:9 frame"
+  },
+  "https://www.imdb.com/title/tt0118845/": {
+    "title": "春光乍洩",
+    "path": "covers/tt0118845-rated-ten.webp",
+    "width": 800,
+    "height": 533,
+    "source": "https://popbee.com/lifestyle/movies/wong-kar-wai-happy-together-4k-digital-remastering-rerelease",
+    "image_url": "https://popbee.com/image/2022/02/0217042.jpg",
+    "kind": "film-still",
+    "treatment": "Reviewed film still; displayed in the existing 16:9 frame"
+  },
+  "https://www.imdb.com/title/tt0166924/": {
+    "title": "Mulholland Drive",
+    "path": "covers/tt0166924-rated-ten.webp",
+    "width": 750,
+    "height": 405,
+    "source": "https://natalie.mu/eiga/gallery/news/661666/2811824",
+    "image_url": "https://ogre.natalie.mu/media/news/eiga/2026/0226/DavidLynchallnight_20260226_11.jpg?imdensity=1&imwidth=750",
+    "kind": "film-still",
+    "treatment": "Reviewed film still; displayed in the existing 16:9 frame"
+  },
+  "https://www.imdb.com/title/tt0085180/": {
+    "title": "L’Argent",
+    "path": "covers/tt0085180-rated-ten.webp",
+    "width": 657,
+    "height": 472,
+    "source": "https://robert-bresson.com/Posters/PublicityPhotos/index.html",
+    "image_url": "https://www.robert-bresson.com/Posters/PublicityPhotos/bresson_largent03.jpg",
+    "kind": "film-still",
+    "treatment": "Reviewed film still; displayed in the existing 16:9 frame"
+  },
+  "https://www.imdb.com/title/tt0053168/": {
+    "title": "Pickpocket",
+    "path": "covers/tt0053168-rated-ten.webp",
+    "width": 960,
+    "height": 540,
+    "source": "https://film.nu/filmer/pickpocket/10134441.film",
+    "image_url": "https://image.tmdb.org/t/p/original/sTMqMWhWpU41u8ZvvkiPf3TXoMG.jpg",
+    "kind": "film-still",
+    "treatment": "Reviewed film still; displayed in the existing 16:9 frame"
+  },
+  "https://www.imdb.com/title/tt0068182/": {
+    "title": "Aguirre, der Zorn Gottes",
+    "path": "covers/tt0068182-rated-ten.webp",
+    "width": 960,
+    "height": 540,
+    "source": "https://www.truemythmedia.com/true-myth-media/reviews/aguirre",
+    "image_url": "https://images.squarespace-cdn.com/content/v1/5a7dcf69d7bdce185884a6b5/1561511729540-M7F2Q87F4588C7DLT4VH/a%2B2.jpg",
+    "kind": "film-still",
+    "treatment": "Reviewed film still; displayed in the existing 16:9 frame"
+  },
+  "https://www.imdb.com/title/tt0144020/": {
+    "title": "小武",
+    "path": "covers/tt0144020-rated-ten.webp",
+    "width": 960,
+    "height": 540,
+    "source": "https://www.easternkicks.com/features/restoring-poetry-xiao-wus-ballad-of-loneliness/",
+    "image_url": "https://www.easternkicks.com/wp-content/uploads/2022/03/Xiao-Wu.jpeg",
+    "kind": "film-still",
+    "treatment": "Reviewed film still; displayed in the existing 16:9 frame"
+  },
+  "https://www.imdb.com/title/tt0069467/": {
+    "title": "Viskningar och rop",
+    "path": "covers/tt0069467-rated-ten.webp",
+    "width": 960,
+    "height": 540,
+    "source": "https://www.imdb.com/title/tt0069467/characters/nm0843306/",
+    "image_url": "https://m.media-amazon.com/images/M/MV5BZDg1YjJiY2QtNmViNy00YjA5LWJhOWEtMGE1YTFjYmY3NWNhXkEyXkFqcGc%40._V1_.jpg",
+    "kind": "film-still",
+    "treatment": "Reviewed film still; displayed in the existing 16:9 frame"
+  },
+  "https://www.imdb.com/title/tt0052357/": {
+    "title": "Vertigo",
+    "path": "covers/tt0052357-rated-ten.webp",
+    "width": 800,
+    "height": 449,
+    "source": "https://wyatts-classics.blogspot.com/2010/11/vertigo-alfred-hitchcock-1958.html",
+    "image_url": "https://3.bp.blogspot.com/_zppAOhAUHfM/TPPY1Dz9pjI/AAAAAAAAAIs/LXdtV31aZ_w/s1600/kim-novak-as-judy-as-madeleine-in-vertigo.jpeg",
+    "kind": "film-still",
+    "treatment": "Reviewed film still; displayed in the existing 16:9 frame"
+  },
+  "https://www.imdb.com/title/tt0794374/": {
+    "title": "颐和园",
+    "path": "covers/tt0794374-rated-ten.webp",
+    "width": 740,
+    "height": 510,
+    "source": "https://vocus.cc/article/69079410fd897800018b3d5f",
+    "image_url": "https://resize-image.vocus.cc/resize?norotation=true&quality=80&sign=cZH8X8sjP8j2opqjW2eY5CEOnjDFXRhBNHkkHV9eUAU&url=https%3A%2F%2Fimages.vocus.cc%2Ff2425869-c423-4626-9495-5c8581632560.jpg&width=740",
+    "kind": "film-still",
+    "treatment": "Reviewed film still; displayed in the existing 16:9 frame"
+  },
+  "https://www.imdb.com/title/tt0112659/": {
+    "title": "超級大國民",
+    "path": "covers/tt0112659-rated-ten.webp",
+    "width": 960,
+    "height": 640,
+    "source": "https://www.tfai.org.tw/zh/event/detail/2c9680829be501b8019c88b004850111",
+    "image_url": "https://www.tfai.org.tw/uploadFile/upload/event/2c9680829be501b8019c88ad3eb9010a.jpg",
+    "kind": "film-still",
+    "treatment": "Reviewed film still; displayed in the existing 16:9 frame"
+  },
+  "https://www.imdb.com/title/tt0071360/": {
+    "title": "The Conversation",
+    "path": "covers/tt0071360-rated-ten.webp",
+    "width": 850,
+    "height": 480,
+    "source": "https://humanizingthevacuum.wordpress.com/2017/08/10/the-horror-the-best-of-francis-ford-coppola/",
+    "image_url": "https://filmfork-cdn.s3.amazonaws.com/content/conversation5.jpg",
+    "kind": "film-still",
+    "treatment": "Reviewed film still; displayed in the existing 16:9 frame"
+  },
+  "https://www.taipei-rush.app/": {
+    "title": "臺北狂飆",
+    "path": "covers/game-cd88bde422e8.webp",
+    "width": 960,
+    "height": 540,
+    "source": "https://www.taipei-rush.app/",
+    "image_url": "https://www.taipei-rush.app/title/loader-1600.webp",
+    "kind": "game-preview"
+  },
+  "https://tsuyatt.com/games/clip-clop/": {
+    "title": "おうまパカパカ",
+    "path": "covers/game-3575707dc408.webp",
+    "width": 960,
+    "height": 504,
+    "source": "https://tsuyatt.com/games/clip-clop/",
+    "image_url": "https://tsuyatt.com/assets/game-ogp/clip-clop.jpg",
+    "kind": "game-preview"
+  },
+  "https://yorimichi-games.com/omurice/": {
+    "title": "オムライスシミュレーター",
+    "path": "covers/game-cdee9264d3c5.webp",
+    "width": 960,
+    "height": 504,
+    "source": "https://yorimichi-games.com/omurice/",
+    "image_url": "https://yorimichi-games.com/site/ogp/omurice.jpg",
+    "kind": "game-preview"
+  },
+  "https://tsuyatt.com/games/wall-flip/": {
+    "title": "宙返りロードスター",
+    "path": "covers/game-670d6d7c6c40.webp",
+    "width": 960,
+    "height": 504,
+    "source": "https://tsuyatt.com/games/wall-flip/",
+    "image_url": "https://tsuyatt.com/assets/game-ogp/wall-flip.jpg",
+    "kind": "game-preview"
+  },
+  "https://openlibrary.org/works/OL121058W": {
+    "title": "Delirious New York: A Retroactive Manifesto for Manhattan",
+    "path": "covers/385fcf604a30.webp",
+    "width": 480,
+    "height": 586,
+    "source": "https://www.oma.com/publications/delirious-new-york",
+    "image_url": "https://cdn.sanity.io/images/5azy6oei/production/82a7448e6f75c72f066eed83d321befec9de9969-3296x4019.jpg?w=700&fm=jpg&q=80"
+  },
+  "https://openlibrary.org/works/OL3295029W": {
+    "title": "Fooled by Randomness",
+    "path": "covers/b02ecca1eaa1.webp",
+    "width": 296,
+    "height": 450,
+    "source": "https://www.penguinrandomhouse.com/books/176225/fooled-by-randomness-by-nassim-nicholas-taleb/",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781400067930"
+  },
+  "https://openlibrary.org/works/OL110971W": {
+    "title": "Ficciones",
+    "path": "covers/1440eab2a954.webp",
+    "width": 250,
+    "height": 386,
+    "source": "https://www.penguinlibros.com/es/literatura-contemporanea/30631-libro-ficciones-9788426405739",
+    "image_url": "https://www.penguinlibros.com/es/4408476-home_default/ficciones.jpg"
+  },
+  "https://www.gutenberg.org/ebooks/25717": {
+    "title": "The History of the Decline and Fall of the Roman Empire",
+    "path": "covers/gibbon-portrait-971a8f8fd1.jpg",
+    "width": 317,
+    "height": 450,
+    "source": "https://www.penguinrandomhouse.com/books/223598/decline-and-fall-of-the-roman-empire-the-modern-library-collection-complete-and-unabridged-by-edward-gibbon/9780812984835/",
+    "image_url": "https://images4.penguinrandomhouse.com/cover/9780812984835",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL15297W": {
+    "title": "Le città invisibili",
+    "path": "covers/47fc71d0969b.webp",
+    "width": 326,
+    "height": 500,
+    "source": "https://www.penguin.co.uk/books/357001/invisible-cities-by-italo-calvino/9781446414279",
+    "image_url": "https://cdn.penguin.co.uk/dam-assets/books/9781446414279/9781446414279-jacket-large.jpg"
+  },
+  "https://www.gutenberg.org/ebooks/61868": {
+    "title": "Jean-Christophe",
+    "path": "covers/dde31d3f95d0.webp",
+    "width": 306,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL68141W",
+    "image_url": "https://covers.openlibrary.org/b/id/6847156-L.jpg?default=false"
+  },
+  "https://www.gutenberg.org/ebooks/4061": {
+    "title": "The Fifteen Decisive Battles of the World",
+    "path": "covers/the-fifteen-decisive-battles-of-the-world-18be916d02.png",
+    "image_url": "https://cdn.prod.website-files.com/61cb87c118979013b4f7938b/61cb87c118979054a6f7b21d_the-fifteen-decisive-battles-of-the-world.avif",
+    "width": 400,
+    "height": 600,
+    "source": "https://www.goodbooks.io/books/the-fifteen-decisive-battles-of-the-world",
+    "kind": "book-cover"
+  },
+  "https://www.gutenberg.org/ebooks/38535": {
+    "title": "The Great Illusion",
+    "path": "covers/the-great-illusion-4c1912db1c.png",
+    "image_url": "https://cdn.prod.website-files.com/61cb87c118979013b4f7938b/61cb87c1189790bc3af7b247_the-great-illusion.avif",
+    "width": 400,
+    "height": 600,
+    "source": "https://www.goodbooks.io/books/the-great-illusion",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL74125W": {
+    "title": "Neither Here nor There: Travels in Europe",
+    "path": "covers/76f700046add.webp",
+    "width": 400,
+    "height": 625,
+    "source": "https://www.penguin.com.au/books/neither-here-nor-there-9781784161828",
+    "image_url": "https://cdn2.penguin.com.au/covers/400/9781784161828.jpg"
+  },
+  "https://openlibrary.org/works/OL40873W": {
+    "title": "The Road",
+    "path": "covers/ee0dbb0231bf.webp",
+    "width": 292,
+    "height": 450,
+    "source": "https://www.penguinrandomhouse.com/books/110490/the-road-by-cormac-mccarthy/",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780307387899"
+  },
+  "https://openlibrary.org/works/OL15164456W": {
+    "title": "Vers une architecture",
+    "path": "covers/39d28e732085.webp",
+    "width": 313,
+    "height": 475,
+    "source": "https://openlibrary.org/works/OL15164456W",
+    "image_url": "https://covers.openlibrary.org/b/id/310106-L.jpg?default=false"
+  },
+  "https://openlibrary.org/works/OL221348W": {
+    "title": "The Last Samurai",
+    "path": "covers/1c58c583d040.webp",
+    "width": 415,
+    "height": 640,
+    "source": "https://www.ndbooks.com/book/the-last-samurai/",
+    "image_url": "https://cdn.sanity.io/images/p34gzxcg/production/b67477ba12a538bc6f2809ccf31b685e4fa608e3-475x732.jpg?auto=format&w=1000"
+  },
+  "https://openlibrary.org/works/OL712032W": {
+    "title": "Los detectives salvajes",
+    "path": "covers/45c7ebb4b7c6.webp",
+    "width": 391,
+    "height": 640,
+    "source": "https://www.anagrama-ed.es/libro/narrativas-hispanicas/los-detectives-salvajes/9788433910868/NH_256",
+    "image_url": "https://cms.anagrama-ed.es/uploads/media/portadas/0001/19/thumb_18056_portadas_big.jpeg"
+  },
+  "https://openlibrary.org/works/OL772381W": {
+    "title": "A Year with Swollen Appendices",
+    "path": "covers/819b3ab9b8b2.webp",
+    "width": 370,
+    "height": 475,
+    "source": "https://openlibrary.org/works/OL772381W",
+    "image_url": "https://covers.openlibrary.org/b/id/377239-L.jpg?default=false"
+  },
+  "https://openlibrary.org/works/OL2824011W": {
+    "title": "Envisioning Information",
+    "path": "covers/f413300bb3d5.webp",
+    "width": 396,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL2824011W",
+    "image_url": "https://covers.openlibrary.org/b/id/7026308-L.jpg?default=false"
+  },
+  "https://openlibrary.org/works/OL461693W": {
+    "title": "New Seeds of Contemplation",
+    "path": "covers/a41cad8c8339.webp",
+    "width": 291,
+    "height": 475,
+    "source": "https://openlibrary.org/works/OL461693W",
+    "image_url": "https://covers.openlibrary.org/b/id/859481-L.jpg?default=false"
+  },
+  "https://www.gutenberg.org/ebooks/2499": {
+    "title": "Siddhartha",
+    "path": "covers/0e059b38bc11.webp",
+    "width": 407,
+    "height": 640,
+    "source": "https://www.suhrkamp.de/buch/hermann-hesse-siddhartha-t-9783518188026",
+    "image_url": "https://res.cloudinary.com/suhrkamp/images/c_limit,q_auto,f_auto,w_600/v1742190944/66412/siddhartha_9783518188026_og.webp"
+  },
+  "https://openlibrary.org/works/OL543410W": {
+    "title": "Autobiografia scientifica",
+    "path": "covers/54d026e83710.webp",
+    "width": 432,
+    "height": 640,
+    "source": "https://www.libreriauniversitaria.it/autobiografia-scientifica-rossi-aldo-saggiatore/libro/9788842832676",
+    "image_url": "https://img2.libreriauniversitaria.it/BIT/500/267/9788842832676.jpg"
+  },
+  "https://openlibrary.org/works/OL1980231W": {
+    "title": "Ways of Seeing",
+    "path": "covers/0026a1aff730.webp",
+    "width": 307,
+    "height": 500,
+    "source": "https://www.penguin.co.uk/books/56465/ways-of-seeing-by-berger-john/9780141035796",
+    "image_url": "https://cdn.penguin.co.uk/dam-assets/books/9780141035796/9780141035796-jacket-large.jpg"
+  },
+  "https://www.gutenberg.org/ebooks/47406": {
+    "title": "Aphorismen zur Lebensweisheit",
+    "path": "covers/a41d4dbb4199.webp",
+    "width": 415,
+    "height": 640,
+    "source": "https://www.reclam.de/produktdetail/aphorismen-zur-lebensweisheit-9783150050026",
+    "image_url": "https://www.reclam.de/fileadmin/Reclam/Produkte/Cover/9783150050026.jpg"
+  },
+  "https://openlibrary.org/works/OL17078706W": {
+    "title": "Zero to One",
+    "path": "covers/83e736a33d06-flat.webp",
+    "width": 300,
+    "height": 450,
+    "source": "https://penguinrandomhousesecondaryeducation.com/book/?isbn=9780804139298",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780804139298",
+    "treatment": "Publisher front cover; replaced audiobook artwork"
+  },
+  "https://www.gutenberg.org/ebooks/24264": {
+    "title": "紅樓夢",
+    "path": "covers/8302a3367a9b.webp",
+    "width": 439,
+    "height": 640,
+    "source": "https://jfbooks.org/zh-hans/products/9787020002207",
+    "image_url": "https://jfbooks.org/cdn/shop/files/9787020002207_8418aec5-0c6e-435d-93ec-3bc2432697bd.jpg?v=1754240902"
+  },
+  "https://www.gutenberg.org/ebooks/28054": {
+    "title": "The Brothers Karamazov",
+    "path": "covers/the-brothers-karamazov.jpg",
+    "width": 282,
+    "height": 450,
+    "source": "https://images3.penguinrandomhouse.com/cover/9780679410034",
+    "kind": "book-cover"
+  },
+  "https://www.minecraft.net/en-us/about-minecraft": {
+    "title": "Minecraft",
+    "path": "covers/minecraft-flowers-01dc127e2d.png",
+    "width": 736,
+    "height": 414,
+    "source": "User-provided image",
+    "kind": "game-preview"
+  },
+  "https://littleprince.dev/": {
+    "title": "小王子：星辰之旅",
+    "path": "covers/game-33a2a25f99f1.webp",
+    "width": 960,
+    "height": 540,
+    "source": "https://littleprince.dev/",
+    "image_url": "https://littleprince.dev/keyart.031aa305131370a0e08c9cb92d1b1aaa.jpg",
+    "kind": "game-preview"
+  },
+  "https://openlibrary.org/works/OL362665W": {
+    "title": "Richard II",
+    "path": "covers/book-57f28ce397ad.jpg",
+    "width": 180,
+    "height": 286,
+    "source": "https://openlibrary.org/works/OL362665W",
+    "image_url": "https://covers.openlibrary.org/b/id/9069548-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL1348798W": {
+    "title": "Henry IV, Part 1",
+    "path": "covers/book-1a8d8ed815c2.jpg",
+    "width": 180,
+    "height": 284,
+    "source": "https://openlibrary.org/works/OL1348798W",
+    "image_url": "https://covers.openlibrary.org/b/id/116833-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL362697W": {
+    "title": "Henry IV, Part 2",
+    "path": "covers/book-817e9e04676a.jpg",
+    "width": 180,
+    "height": 321,
+    "source": "https://openlibrary.org/works/OL362697W",
+    "image_url": "https://covers.openlibrary.org/b/id/7339581-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL361466W": {
+    "title": "Henry V",
+    "path": "covers/book-1c44083bd771.jpg",
+    "width": 180,
+    "height": 263,
+    "source": "https://openlibrary.org/works/OL361466W",
+    "image_url": "https://covers.openlibrary.org/b/id/7420215-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL362702W": {
+    "title": "Julius Caesar",
+    "path": "covers/book-688a205fe97f.jpg",
+    "width": 180,
+    "height": 242,
+    "source": "https://openlibrary.org/works/OL362702W",
+    "image_url": "https://covers.openlibrary.org/b/id/7901303-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL362166W": {
+    "title": "Coriolanus",
+    "path": "covers/book-71302f24ad9b.jpg",
+    "width": 180,
+    "height": 236,
+    "source": "https://openlibrary.org/works/OL362166W",
+    "image_url": "https://covers.openlibrary.org/b/id/8222112-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL9170454W": {
+    "title": "Hamlet",
+    "path": "covers/book-c9e08539bae3.jpg",
+    "width": 180,
+    "height": 249,
+    "source": "https://openlibrary.org/works/OL9170454W",
+    "image_url": "https://covers.openlibrary.org/b/id/8281954-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL52456W": {
+    "title": "Faust",
+    "path": "covers/book-cac2c7daea09.jpg",
+    "width": 180,
+    "height": 291,
+    "source": "https://openlibrary.org/works/OL52456W",
+    "image_url": "https://covers.openlibrary.org/b/id/6499459-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL27448W": {
+    "title": "The Lord of the Rings",
+    "path": "covers/book-7cfc4557ed46.jpg",
+    "width": 180,
+    "height": 333,
+    "source": "https://openlibrary.org/works/OL27448W",
+    "image_url": "https://covers.openlibrary.org/b/id/14625765-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL729146W": {
+    "title": "The Winds of War",
+    "path": "covers/book-589f3f718f1a.jpg",
+    "width": 180,
+    "height": 270,
+    "source": "https://openlibrary.org/works/OL729146W",
+    "image_url": "https://covers.openlibrary.org/b/id/191136-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL1388028W": {
+    "title": "The Once and Future King",
+    "path": "covers/book-536ef2f46d49.jpg",
+    "width": 180,
+    "height": 292,
+    "source": "https://openlibrary.org/works/OL1388028W",
+    "image_url": "https://covers.openlibrary.org/b/id/6630521-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL1168007W": {
+    "title": "Animal Farm",
+    "path": "covers/book-121ca8989c40.jpg",
+    "width": 180,
+    "height": 272,
+    "source": "https://openlibrary.org/works/OL1168007W",
+    "image_url": "https://covers.openlibrary.org/b/id/11261770-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL40879W": {
+    "title": "Blood Meridian",
+    "path": "covers/book-15bb8901dadb.jpg",
+    "width": 180,
+    "height": 278,
+    "source": "https://openlibrary.org/works/OL40879W",
+    "image_url": "https://covers.openlibrary.org/b/id/419991-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL82870W": {
+    "title": "The Sound and the Fury",
+    "path": "covers/book-d94d57b67903.jpg",
+    "width": 180,
+    "height": 308,
+    "source": "https://openlibrary.org/works/OL82870W",
+    "image_url": "https://covers.openlibrary.org/b/id/8292212-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL103123W": {
+    "title": "Fahrenheit 451",
+    "path": "covers/book-a2112acab762.jpg",
+    "width": 180,
+    "height": 278,
+    "source": "https://openlibrary.org/works/OL103123W",
+    "image_url": "https://covers.openlibrary.org/b/id/12993656-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL59740W": {
+    "title": "Starship Troopers",
+    "path": "covers/book-c831f6710faa.jpg",
+    "width": 180,
+    "height": 312,
+    "source": "https://openlibrary.org/works/OL59740W",
+    "image_url": "https://covers.openlibrary.org/b/id/14630746-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL59704W": {
+    "title": "The Moon Is a Harsh Mistress",
+    "path": "covers/book-00bce3d9c4d9.jpg",
+    "width": 180,
+    "height": 278,
+    "source": "https://openlibrary.org/works/OL59704W",
+    "image_url": "https://covers.openlibrary.org/b/id/14631258-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL2636675W": {
+    "title": "Gravity’s Rainbow",
+    "path": "covers/book-4d8a2b3e904a.jpg",
+    "width": 180,
+    "height": 274,
+    "source": "https://openlibrary.org/works/OL2636675W",
+    "image_url": "https://covers.openlibrary.org/b/id/97894-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL17415W": {
+    "title": "Childhood’s End",
+    "path": "covers/book-bd660bda82b9.jpg",
+    "width": 180,
+    "height": 269,
+    "source": "https://openlibrary.org/works/OL17415W",
+    "image_url": "https://covers.openlibrary.org/b/id/210200-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL15678067W": {
+    "title": "The Histories",
+    "path": "covers/book-91686083b569.jpg",
+    "width": 180,
+    "height": 294,
+    "source": "https://openlibrary.org/works/OL15678067W",
+    "image_url": "https://covers.openlibrary.org/b/id/6909537-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL762888W": {
+    "title": "History of the Peloponnesian War",
+    "path": "covers/book-814801b6ea3b.jpg",
+    "width": 128,
+    "height": 207,
+    "source": "https://openlibrary.org/works/OL762888W",
+    "image_url": "https://covers.openlibrary.org/b/id/4909161-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL19742371W": {
+    "title": "On Grand Strategy",
+    "path": "covers/book-9f8ce8502ea4.jpg",
+    "width": 180,
+    "height": 271,
+    "source": "https://openlibrary.org/works/OL19742371W",
+    "image_url": "https://covers.openlibrary.org/b/id/8798095-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL1939105W": {
+    "title": "On the Origins of War and the Preservation of Peace",
+    "path": "covers/book-c7550b47572d.jpg",
+    "width": 128,
+    "height": 195,
+    "source": "https://openlibrary.org/works/OL1939105W",
+    "image_url": "https://covers.openlibrary.org/b/id/4610719-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL466594W": {
+    "title": "A Peace to End All Peace",
+    "path": "covers/book-29ed0b4076aa.jpg",
+    "width": 180,
+    "height": 268,
+    "source": "https://openlibrary.org/works/OL466594W",
+    "image_url": "https://covers.openlibrary.org/b/id/580826-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL5274473W": {
+    "title": "Special Providence",
+    "path": "covers/book-4ce34b2e47aa.jpg",
+    "width": 180,
+    "height": 266,
+    "source": "https://openlibrary.org/works/OL5274473W",
+    "image_url": "https://covers.openlibrary.org/b/id/226324-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL1967243W": {
+    "title": "Diplomacy",
+    "path": "covers/book-57143874b55b.jpg",
+    "width": 128,
+    "height": 198,
+    "source": "https://openlibrary.org/works/OL1967243W",
+    "image_url": "https://covers.openlibrary.org/b/id/3945662-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL25348188W": {
+    "title": "Leadership",
+    "path": "covers/book-4fc8340b277c.jpg",
+    "width": 180,
+    "height": 273,
+    "source": "https://openlibrary.org/works/OL25348188W",
+    "image_url": "https://covers.openlibrary.org/b/id/14249975-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL3289930W": {
+    "title": "The Clash of Civilizations and the Remaking of World Order",
+    "path": "covers/book-72153c73702b.jpg",
+    "width": 180,
+    "height": 290,
+    "source": "https://openlibrary.org/works/OL3289930W",
+    "image_url": "https://covers.openlibrary.org/b/id/472725-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL4212689W": {
+    "title": "The Dark Valley: A Panorama of the 1930s",
+    "path": "covers/book-d68ad8549710.jpg",
+    "width": 180,
+    "height": 269,
+    "source": "https://openlibrary.org/works/OL4212689W",
+    "image_url": "https://covers.openlibrary.org/b/id/226050-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL5961064W": {
+    "title": "Troublesome Young Men",
+    "path": "covers/book-4e3f0c12d31f.jpg",
+    "width": 180,
+    "height": 270,
+    "source": "https://openlibrary.org/works/OL5961064W",
+    "image_url": "https://covers.openlibrary.org/b/id/1190320-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL14927156W": {
+    "title": "Modern Times",
+    "path": "covers/book-7ce8126ba018.jpg",
+    "width": 180,
+    "height": 275,
+    "source": "https://openlibrary.org/works/OL14927156W",
+    "image_url": "https://covers.openlibrary.org/b/id/39997-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL109599W": {
+    "title": "The Best and the Brightest",
+    "path": "covers/book-82b0faff8ca9.jpg",
+    "width": 180,
+    "height": 269,
+    "source": "https://openlibrary.org/works/OL109599W",
+    "image_url": "https://covers.openlibrary.org/b/id/419622-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL262946W": {
+    "title": "From Dawn to Decadence",
+    "path": "covers/book-59e4523df2e6.jpg",
+    "width": 180,
+    "height": 287,
+    "source": "https://openlibrary.org/works/OL262946W",
+    "image_url": "https://covers.openlibrary.org/b/id/8657-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL2945418W": {
+    "title": "Absolute Destruction",
+    "path": "covers/book-0f452089e38d.jpg",
+    "width": 180,
+    "height": 243,
+    "source": "https://openlibrary.org/works/OL2945418W",
+    "image_url": "https://covers.openlibrary.org/b/id/564605-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL2259854W": {
+    "title": "Arms and Influence",
+    "path": "covers/book-e8b3239e3639.jpg",
+    "width": 180,
+    "height": 282,
+    "source": "https://openlibrary.org/works/OL2259854W",
+    "image_url": "https://covers.openlibrary.org/b/id/637122-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL285798W": {
+    "title": "The Air Campaign",
+    "path": "covers/book-04cd91398434.jpg",
+    "width": 180,
+    "height": 271,
+    "source": "https://openlibrary.org/works/OL285798W",
+    "image_url": "https://covers.openlibrary.org/b/id/847274-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL25676W": {
+    "title": "The Influence of Sea Power upon History",
+    "path": "covers/book-dc8501cc4831.jpg",
+    "width": 180,
+    "height": 304,
+    "source": "https://openlibrary.org/works/OL25676W",
+    "image_url": "https://covers.openlibrary.org/b/id/5855206-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL1089260W": {
+    "title": "Discourses on Livy",
+    "path": "covers/book-807e5c64ccb3.jpg",
+    "width": 180,
+    "height": 287,
+    "source": "https://openlibrary.org/works/OL1089260W",
+    "image_url": "https://covers.openlibrary.org/b/id/2427518-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL99798W": {
+    "title": "Political Writings",
+    "path": "covers/book-667967bac40e.jpg",
+    "width": 180,
+    "height": 302,
+    "source": "https://openlibrary.org/works/OL99798W",
+    "image_url": "https://covers.openlibrary.org/b/id/7925168-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL22453065W": {
+    "title": "The Federalist Papers",
+    "path": "covers/book-9f4e05b3cc58.jpg",
+    "width": 180,
+    "height": 321,
+    "source": "https://openlibrary.org/works/OL22453065W",
+    "image_url": "https://covers.openlibrary.org/b/id/15201458-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL843379W": {
+    "title": "Reflections on the Revolution in France",
+    "path": "covers/book-50e7518ddcfd.jpg",
+    "width": 180,
+    "height": 286,
+    "source": "https://openlibrary.org/works/OL843379W",
+    "image_url": "https://covers.openlibrary.org/b/id/7141859-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL76827W": {
+    "title": "The Wealth of Nations",
+    "path": "covers/book-6b4a569eaae6.jpg",
+    "width": 180,
+    "height": 270,
+    "source": "https://openlibrary.org/works/OL76827W",
+    "image_url": "https://covers.openlibrary.org/b/id/12816911-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL32342092W": {
+    "title": "Democracy in America",
+    "path": "covers/book-da86a97b2f12.jpg",
+    "width": 180,
+    "height": 257,
+    "source": "https://openlibrary.org/works/OL32342092W",
+    "image_url": "https://covers.openlibrary.org/b/id/13281409-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL15162538W": {
+    "title": "The Marx-Engels Reader",
+    "path": "covers/book-ec77e05711e6.jpg",
+    "width": 180,
+    "height": 293,
+    "source": "https://openlibrary.org/works/OL15162538W",
+    "image_url": "https://covers.openlibrary.org/b/id/248210-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL2938694W": {
+    "title": "The Flight of the Intellectuals",
+    "path": "covers/book-0a06f4a66a8a.jpg",
+    "width": 180,
+    "height": 300,
+    "source": "https://openlibrary.org/works/OL2938694W",
+    "image_url": "https://covers.openlibrary.org/b/id/3062856-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL4326341W": {
+    "title": "Plunkitt of Tammany Hall",
+    "path": "covers/book-606b7da429d3.jpg",
+    "width": 128,
+    "height": 191,
+    "source": "https://openlibrary.org/works/OL4326341W",
+    "image_url": "https://covers.openlibrary.org/b/id/4977940-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL10460640W": {
+    "title": "The Origins of Totalitarianism",
+    "path": "covers/book-9b3b0f8da536.jpg",
+    "width": 180,
+    "height": 268,
+    "source": "https://openlibrary.org/works/OL10460640W",
+    "image_url": "https://covers.openlibrary.org/b/id/10793645-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL2681474W": {
+    "title": "The Conservative Mind",
+    "path": "covers/book-9f8e44434db6.jpg",
+    "width": 180,
+    "height": 307,
+    "source": "https://openlibrary.org/works/OL2681474W",
+    "image_url": "https://covers.openlibrary.org/b/id/9556590-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL20179028W": {
+    "title": "The Oresteia",
+    "path": "covers/book-bdcf26de39a9.jpg",
+    "width": 180,
+    "height": 299,
+    "source": "https://openlibrary.org/works/OL20179028W",
+    "image_url": "https://covers.openlibrary.org/b/id/8826415-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL7979845W": {
+    "title": "City of God",
+    "path": "covers/book-a30ccee16299.jpg",
+    "width": 180,
+    "height": 279,
+    "source": "https://openlibrary.org/works/OL7979845W",
+    "image_url": "https://covers.openlibrary.org/b/id/104325-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL31805824W": {
+    "title": "Two Treatises of Government",
+    "path": "covers/book-9f18d2ee936b.jpg",
+    "width": 180,
+    "height": 273,
+    "source": "https://openlibrary.org/works/OL31805824W",
+    "image_url": "https://covers.openlibrary.org/b/id/13704679-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL80731W": {
+    "title": "The Social Contract",
+    "path": "covers/book-4944f270c93e.jpg",
+    "width": 180,
+    "height": 234,
+    "source": "https://openlibrary.org/works/OL80731W",
+    "image_url": "https://covers.openlibrary.org/b/id/2292601-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL100672W": {
+    "title": "Candide",
+    "path": "covers/book-3891714a3533.jpg",
+    "width": 180,
+    "height": 288,
+    "source": "https://openlibrary.org/works/OL100672W",
+    "image_url": "https://covers.openlibrary.org/b/id/12736044-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL1068091W": {
+    "title": "On Liberty",
+    "path": "covers/book-e1d9113d83df.jpg",
+    "width": 180,
+    "height": 301,
+    "source": "https://openlibrary.org/works/OL1068091W",
+    "image_url": "https://covers.openlibrary.org/b/id/966821-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL678551W": {
+    "title": "The Philosophy of History",
+    "path": "covers/book-cfc8a30a6a8d.jpg",
+    "width": 180,
+    "height": 321,
+    "source": "https://openlibrary.org/works/OL678551W",
+    "image_url": "https://covers.openlibrary.org/b/id/5713680-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL1362868W": {
+    "title": "Politics as a Vocation",
+    "path": "covers/book-7f7376599f07.jpg",
+    "width": 180,
+    "height": 302,
+    "source": "https://openlibrary.org/works/OL1362868W",
+    "image_url": "https://covers.openlibrary.org/b/id/12977771-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL15828959W": {
+    "title": "The World of Yesterday",
+    "path": "covers/book-13b7773157de.jpg",
+    "width": 180,
+    "height": 272,
+    "source": "https://openlibrary.org/works/OL15828959W",
+    "image_url": "https://covers.openlibrary.org/b/id/6793214-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL2665176W": {
+    "title": "Alexander Hamilton",
+    "path": "covers/book-e7509d27ded5.jpg",
+    "width": 180,
+    "height": 273,
+    "source": "https://openlibrary.org/works/OL2665176W",
+    "image_url": "https://covers.openlibrary.org/b/id/8261375-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL2820747W": {
+    "title": "Truman",
+    "path": "covers/book-01481624419f.jpg",
+    "width": 180,
+    "height": 266,
+    "source": "https://openlibrary.org/works/OL2820747W",
+    "image_url": "https://covers.openlibrary.org/b/id/405637-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL134333W": {
+    "title": "The Second World War",
+    "path": "covers/book-80617c35423a.jpg",
+    "width": 180,
+    "height": 264,
+    "source": "https://openlibrary.org/works/OL134333W",
+    "image_url": "https://covers.openlibrary.org/b/id/7347623-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL4195860W": {
+    "title": "The Power Broker",
+    "path": "covers/book-3858d115e063.jpg",
+    "width": 180,
+    "height": 267,
+    "source": "https://openlibrary.org/works/OL4195860W",
+    "image_url": "https://covers.openlibrary.org/b/id/253659-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL892070W": {
+    "title": "Making It",
+    "path": "covers/book-33b64a9fd9bc.jpg",
+    "width": 180,
+    "height": 264,
+    "source": "https://openlibrary.org/works/OL892070W",
+    "image_url": "https://covers.openlibrary.org/b/id/9950428-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL2908806W": {
+    "title": "Memoirs of a Jewish Extremist",
+    "path": "covers/book-48daf8bb5636.jpg",
+    "width": 180,
+    "height": 280,
+    "source": "https://openlibrary.org/works/OL2908806W",
+    "image_url": "https://covers.openlibrary.org/b/id/189130-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL7967161W": {
+    "title": "Storm of Steel",
+    "path": "covers/book-313b69a12ea6.jpg",
+    "width": 180,
+    "height": 274,
+    "source": "https://openlibrary.org/works/OL7967161W",
+    "image_url": "https://covers.openlibrary.org/b/id/108090-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL1086528W": {
+    "title": "Essays",
+    "path": "covers/book-19c4ce67b039.jpg",
+    "width": 180,
+    "height": 279,
+    "source": "https://openlibrary.org/works/OL1086528W",
+    "image_url": "https://covers.openlibrary.org/b/id/104154-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL930388W": {
+    "title": "The Proper Study of Mankind",
+    "path": "covers/book-a5f3ee3e7ec4.jpg",
+    "width": 180,
+    "height": 260,
+    "source": "https://openlibrary.org/works/OL930388W",
+    "image_url": "https://covers.openlibrary.org/b/id/223357-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL1176540W": {
+    "title": "The Irony of American History",
+    "path": "covers/book-52654fc9d4dd.jpg",
+    "width": 180,
+    "height": 267,
+    "source": "https://openlibrary.org/works/OL1176540W",
+    "image_url": "https://covers.openlibrary.org/b/id/6937898-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL76871W": {
+    "title": "The Liberal Imagination",
+    "path": "covers/book-d1ee92fbe9ba.jpg",
+    "width": 128,
+    "height": 190,
+    "source": "https://openlibrary.org/works/OL76871W",
+    "image_url": "https://covers.openlibrary.org/b/id/5444590-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL1925473W": {
+    "title": "Radical Chic & Mau-Mauing the Flak Catchers",
+    "path": "covers/book-6d8f20a23d8d.jpg",
+    "width": 180,
+    "height": 276,
+    "source": "https://openlibrary.org/works/OL1925473W",
+    "image_url": "https://covers.openlibrary.org/b/id/1031012-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL2943594W": {
+    "title": "Consider the Lobster",
+    "path": "covers/book-1639ded8a862.jpg",
+    "width": 111,
+    "height": 360,
+    "source": "https://openlibrary.org/works/OL2943594W",
+    "image_url": "https://covers.openlibrary.org/b/id/188471-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL2943597W": {
+    "title": "A Supposedly Fun Thing I’ll Never Do Again",
+    "path": "covers/book-26992dde0dd3.jpg",
+    "width": 180,
+    "height": 272,
+    "source": "https://openlibrary.org/works/OL2943597W",
+    "image_url": "https://covers.openlibrary.org/b/id/191074-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL19721194W": {
+    "title": "Complete Stories",
+    "path": "covers/book-87afa5b14bd1.jpg",
+    "width": 180,
+    "height": 243,
+    "source": "https://openlibrary.org/works/OL19721194W",
+    "image_url": "https://covers.openlibrary.org/b/id/14453360-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL2747782W": {
+    "title": "Capitalism and Freedom",
+    "path": "covers/book-1cdef9953db1.jpg",
+    "width": 180,
+    "height": 283,
+    "source": "https://openlibrary.org/works/OL2747782W",
+    "image_url": "https://covers.openlibrary.org/b/id/140808-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://www.gutenberg.org/ebooks/6130": {
+    "title": "The Iliad",
+    "path": "covers/book-9c9e7bf3ee6a.jpg",
+    "width": 180,
+    "height": 269,
+    "source": "https://openlibrary.org/works/OL27292338W",
+    "image_url": "https://covers.openlibrary.org/b/id/12621988-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://www.gutenberg.org/ebooks/1727": {
+    "title": "The Odyssey",
+    "path": "covers/book-cc6c0de227bf.jpg",
+    "width": 180,
+    "height": 311,
+    "source": "https://openlibrary.org/works/OL26446888W",
+    "image_url": "https://covers.openlibrary.org/b/id/12474938-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://www.gutenberg.org/ebooks/228": {
+    "title": "The Aeneid",
+    "path": "covers/book-49b55f10e059.jpg",
+    "width": 173,
+    "height": 280,
+    "source": "https://openlibrary.org/works/OL10702987W",
+    "image_url": "https://covers.openlibrary.org/b/id/6715695-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://www.gutenberg.org/ebooks/1342": {
+    "title": "Pride and Prejudice",
+    "path": "covers/book-bb7138ff447a.jpg",
+    "width": 180,
+    "height": 287,
+    "source": "https://openlibrary.org/works/OL66554W",
+    "image_url": "https://covers.openlibrary.org/b/id/14348537-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://www.gutenberg.org/ebooks/1321": {
+    "title": "The Waste Land",
+    "path": "covers/book-c6060ef8aed5.jpg",
+    "width": 180,
+    "height": 307,
+    "source": "https://openlibrary.org/works/OL1142292W",
+    "image_url": "https://covers.openlibrary.org/b/id/115288-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://www.gutenberg.org/ebooks/76": {
+    "title": "Adventures of Huckleberry Finn",
+    "path": "covers/book-918de2b47c6d.jpg",
+    "width": 180,
+    "height": 229,
+    "source": "https://openlibrary.org/works/OL53908W",
+    "image_url": "https://covers.openlibrary.org/b/id/8157718-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://www.gutenberg.org/ebooks/132": {
+    "title": "The Art of War",
+    "path": "covers/book-6441369b78ff.jpg",
+    "width": 128,
+    "height": 192,
+    "source": "https://openlibrary.org/works/OL244537W",
+    "image_url": "https://covers.openlibrary.org/b/id/4849549-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://www.gutenberg.org/ebooks/3207": {
+    "title": "Leviathan",
+    "path": "covers/book-1f77a26797c2.jpg",
+    "width": 180,
+    "height": 274,
+    "source": "https://openlibrary.org/works/OL653987W",
+    "image_url": "https://covers.openlibrary.org/b/id/6525465-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://constudies.nd.edu/assets/643693/12_douglass_what_to_the_slave_is_the_fourth_of_july_1852_.pdf": {
+    "title": "What to the Slave Is the Fourth of July?",
+    "path": "covers/book-7693bb5a5bf3.jpg",
+    "width": 180,
+    "height": 277,
+    "source": "https://openlibrary.org/works/OL24192905W",
+    "image_url": "https://covers.openlibrary.org/b/id/10623836-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://www.gutenberg.org/ebooks/147": {
+    "title": "Common Sense",
+    "path": "covers/book-082bd9402a86.jpg",
+    "width": 180,
+    "height": 302,
+    "source": "https://openlibrary.org/works/OL60358W",
+    "image_url": "https://covers.openlibrary.org/b/id/5921030-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://kimyou-museum.com/cymbal/": {
+    "title": "オーケストラで好きなときにシンバルを鳴らそう",
+    "path": "covers/cymbal-stage.jpg",
+    "width": 1200,
+    "height": 630,
+    "image_url": "https://kimyou-museum.com/cymbal/stage-share.jpg",
+    "source": "https://kimyou-museum.com/cymbal/",
+    "kind": "game-preview"
+  },
+  "https://openlibrary.org/works/OL43069785W": {
+    "title": "The Gulag Archipelago",
+    "path": "covers/book-c4d8d8461f00.jpg",
+    "width": 330,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL272388W",
+    "image_url": "https://covers.openlibrary.org/b/id/12715912-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/search?title=Foundation+Series&author=Isaac+Asimov": {
+    "title": "Foundation Series",
+    "path": "covers/book-dd9db0098901.jpg",
+    "width": 322,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL46390W",
+    "image_url": "https://covers.openlibrary.org/b/id/6502517-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/search?title=Nineteen+Eighty-Four&author=George+Orwell": {
+    "title": "Nineteen Eighty-Four",
+    "path": "covers/book-59964041f275.jpg",
+    "width": 330,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL1168083W",
+    "image_url": "https://covers.openlibrary.org/b/id/9267242-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/search?title=Augustus%3A+The+Life+of+Rome%E2%80%99s+First+Emperor&author=Anthony+Everitt": {
+    "title": "Augustus: The Life of Rome’s First Emperor",
+    "path": "covers/book-12581fbc7ff7.jpg",
+    "width": 331,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL6045933W",
+    "image_url": "https://covers.openlibrary.org/b/id/606198-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/search?title=Lincoln%3A+A+Life+of+Purpose+and+Power&author=Richard+Carwardine": {
+    "title": "Lincoln: A Life of Purpose and Power",
+    "path": "covers/book-48f0f7860bb4.jpg",
+    "width": 309,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL3336443W",
+    "image_url": "https://covers.openlibrary.org/b/id/380788-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/search?title=A+World+Restored&author=Henry+Kissinger": {
+    "title": "A World Restored",
+    "path": "covers/book-32bc861d6026.jpg",
+    "width": 128,
+    "height": 209,
+    "source": "https://openlibrary.org/works/OL1967235W",
+    "image_url": "https://covers.openlibrary.org/b/id/4516420-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL3357599W": {
+    "title": "The Cognitive Challenge of War",
+    "path": "covers/book-82ea5c8d72f3.jpg",
+    "width": 322,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL18568393W",
+    "image_url": "https://covers.openlibrary.org/b/id/8835457-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/search?title=The+Wooden+World%3A+An+Anatomy+of+the+Georgian+Navy&author=N.+A.+M.+Rodger": {
+    "title": "The Wooden World: An Anatomy of the Georgian Navy",
+    "path": "covers/book-ca3b71b9995b.jpg",
+    "width": 314,
+    "height": 475,
+    "source": "https://openlibrary.org/works/OL258149W",
+    "image_url": "https://covers.openlibrary.org/b/id/7575-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL21480486W": {
+    "title": "Why Trilling Matters",
+    "path": "covers/book-95bbfa11f99b.jpg",
+    "width": 346,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL15936407W",
+    "image_url": "https://covers.openlibrary.org/b/id/10568023-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/search?title=Neoconservatism%3A+The+Autobiography+of+an+Idea&author=Irving+Kristol": {
+    "title": "Neoconservatism: The Autobiography of an Idea",
+    "path": "covers/book-bb8df359117d.jpg",
+    "width": 312,
+    "height": 475,
+    "source": "https://openlibrary.org/works/OL1981246W",
+    "image_url": "https://covers.openlibrary.org/b/id/18525-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL41438445W": {
+    "title": "Politics",
+    "path": "covers/book-6d02540be865.jpg",
+    "width": 318,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL16247898W",
+    "image_url": "https://covers.openlibrary.org/b/id/1277085-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/search?title=The+Spirit+of+the+Laws&author=Montesquieu": {
+    "title": "The Spirit of the Laws",
+    "path": "covers/book-4738ed0f0857.jpg",
+    "width": 316,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL453554W",
+    "image_url": "https://covers.openlibrary.org/b/id/8237657-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/search?title=On+the+Genealogy+of+Morals&author=Friedrich+Nietzsche": {
+    "title": "On the Genealogy of Morals",
+    "path": "covers/book-d623983c81aa.jpg",
+    "width": 310,
+    "height": 475,
+    "source": "https://openlibrary.org/works/OL98169W",
+    "image_url": "https://covers.openlibrary.org/b/id/119371-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/search?title=Man%E2%80%99s+Search+for+Meaning&author=Viktor+E.+Frankl": {
+    "title": "Man’s Search for Meaning",
+    "path": "covers/book-346c046e599c.jpg",
+    "width": 277,
+    "height": 475,
+    "source": "https://openlibrary.org/works/OL1268413W",
+    "image_url": "https://covers.openlibrary.org/b/id/8516506-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/search?title=The+Last+Lion&author=William+Manchester+%26+Paul+Reid": {
+    "title": "The Last Lion",
+    "path": "covers/book-d4345313a847.jpg",
+    "width": 325,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL8051866W",
+    "image_url": "https://covers.openlibrary.org/b/id/6529225-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/search?title=The+Years+of+Lyndon+Johnson&author=Robert+A.+Caro": {
+    "title": "The Years of Lyndon Johnson",
+    "path": "covers/book-cad24b040926.jpg",
+    "width": 342,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL4195862W",
+    "image_url": "https://covers.openlibrary.org/b/id/12869907-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL23298231W": {
+    "title": "Like Dreamers",
+    "path": "covers/book-7081ff3e20aa.jpg",
+    "width": 251,
+    "height": 375,
+    "source": "https://openlibrary.org/works/OL17900662W",
+    "image_url": "https://covers.openlibrary.org/b/id/8216071-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL40193982W": {
+    "title": "What Is to Be Done?",
+    "path": "covers/book-75662c218bd7.jpg",
+    "width": 332,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL301491W",
+    "image_url": "https://covers.openlibrary.org/b/id/6646106-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://www.gutenberg.org/ebooks/1600": {
+    "title": "Symposium",
+    "path": "covers/book-90e66123e26e.jpg",
+    "width": 322,
+    "height": 500,
+    "source": "https://openlibrary.org/books/OL7668931M",
+    "image_url": "https://covers.openlibrary.org/b/id/14407664-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://www.gutenberg.org/ebooks/1232": {
+    "title": "The Prince",
+    "path": "covers/book-9c4ade336f13.jpg",
+    "width": 304,
+    "height": 500,
+    "source": "https://openlibrary.org/books/OL58076670M",
+    "image_url": "https://covers.openlibrary.org/b/id/14850533-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://www.gutenberg.org/ebooks/1497": {
+    "title": "The Republic",
+    "path": "covers/book-444c248caf7d.jpg",
+    "width": 314,
+    "height": 500,
+    "source": "https://openlibrary.org/books/OL62674300M",
+    "image_url": "https://covers.openlibrary.org/b/id/15264516-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/search?title=The+Three-Body+Problem+Trilogy&author=Liu+Cixin": {
+    "title": "The Three-Body Problem Trilogy",
+    "path": "covers/book-2780dbe7482b.jpg",
+    "width": 1972,
+    "height": 2613,
+    "source": "https://us.macmillan.com/books/9781250254498/threebodyproblemboxedset/",
+    "image_url": "https://mpd-biblio-covers.imgix.net/9781250254498.jpg",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL38122081W": {
+    "title": "On Settler Colonialism",
+    "path": "covers/book-994400bfa460.jpg",
+    "width": 300,
+    "height": 474,
+    "source": "https://wwnorton.co.uk/books/9781324105343-on-settler-colonialism",
+    "image_url": "https://cdn2.wwnorton.com/wwnproducts/TRADE/3/4/9781324105343/9781324105343_300.jpg",
+    "kind": "book-cover"
+  },
+  "https://www.gutenberg.org/ebooks/10": {
+    "title": "The Bible",
+    "path": "covers/book-b5633770654a.jpg",
+    "width": 327,
+    "height": 500,
+    "source": "https://www.penguin.co.uk/books/60401/the-bible/9780241857250",
+    "image_url": "https://cdn.penguin.co.uk/dam-assets/books/9780241857250/9780241857250-jacket-large.jpg",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/search?title=The+Divine+Comedy&author=Dante+Alighieri": {
+    "title": "The Divine Comedy",
+    "path": "covers/book-870b988680f6.jpg",
+    "width": 292,
+    "height": 450,
+    "source": "https://www.penguinrandomhouse.com/books/36728/the-divine-comedy-by-dante-alighieri/9780804169127/",
+    "image_url": "https://images1.penguinrandomhouse.com/cover/9780804169127",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/search?title=Institutes+of+the+Christian+Religion&author=John+Calvin%2C+translated+by+Henry+Beveridge": {
+    "title": "Institutes of the Christian Religion",
+    "path": "covers/book-f556e2ed8b41.jpg",
+    "width": 417,
+    "height": 500,
+    "source": "https://www.hendricksonpublishers.com/p/institutes-of-the-christian-religion/9781598561685",
+    "image_url": "https://covers.openlibrary.org/b/isbn/9781598561685-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL12940308W": {
+    "title": "What Is the Third Estate?",
+    "path": "covers/book-23c0b4a85836.jpg",
+    "width": 836,
+    "height": 1400,
+    "source": "https://commons.wikimedia.org/wiki/File:Qu%27est_ce_que_le_Tiers_Etat.jpg",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Qu%27est_ce_que_le_Tiers_Etat.jpg",
+    "kind": "book-cover"
+  }
+}

@@ -18,6 +18,7 @@ const PROJECTS = [
   { id:'katakana',   title:'Katakana',       city:'Taipei',         lat:25.0330, lng:121.5654,  img:'https://freight.cargo.site/w/600/q/75/i/C2750890346348100079084459935149/Frame-4.png',         link:null },
   { id:'divly',      title:'Divly',          city:'Stockholm',      lat:59.3293, lng:18.0686,   img:'./images/divly.png',     link:'https://divly.com/en/' },
   { id:'kaon',       title:'Kaon Labs',      city:'Beijing',        lat:39.9088, lng:116.4573,  img:'./kaon.png',               link:'https://kaon.io/' },
+  { id:'rememberverse', title:'Rememberverse', city:'Seoul', lat:37.5665, lng:126.9780, img:'./images/rememberverse-hero.jpg', link:'https://opensea.io/collection/remember-memorial-stone' },
   { id:'substrate',  title:'Substrate',      city:'Palo Alto',      lat:37.4419, lng:-122.1430, img:'https://freight.cargo.site/w/600/q/75/i/J2579367830216556064905875047853/substrate.png',       link:'http://www.substratecapital.xyz/' },
   { id:'atlaslab',   title:'Atlas Lab',      city:'Sacramento',     lat:38.5816, lng:-121.4944, img:'https://freight.cargo.site/w/700/q/75/i/G2295860679372777805815165633965/atlas-lab.png',       link:'https://atlaslab.com/' },
   { id:'spellbrush', title:'Spellbrush',     city:'San Francisco',  lat:37.7780, lng:-122.4150, img:'./Spellbrush.png', link:null },
@@ -25,7 +26,7 @@ const PROJECTS = [
   { id:'azulenelabs',title:'Azulene Labs',   city:'San Francisco',  lat:37.7850, lng:-122.4094, img:'https://freight.cargo.site/w/600/q/75/i/A2579303923740662219230576264621/461.png',              link:null },
   { id:'metaval',    title:'Metaval',        city:'Dubai',          lat:25.2048, lng:55.2708,   img:'./images/metaval.png',   link:'https://metaval.com/' },
   { id:'cozyai',     title:'CozyAI',         city:'Shenzhen',       lat:22.5431, lng:114.0579,  img:'https://freight.cargo.site/w/600/q/75/i/X2756203805356204973465402230189/cozyai.png',          link:'https://apps.apple.com/us/app/cozyai-ai-home-design/id6744885843' },
-  { id:'opoplan',    title:'Opoplan',        city:'Dublin',         lat:53.3498, lng:-6.2603,   img:'https://freight.cargo.site/w/700/q/75/i/P2329052567429505653041226728877/web.png',              link:null },
+  { id:'opoplan',    title:'Opoplan',        city:'Dublin',         lat:53.3498, lng:-6.2603,   img:'./images/opoplan-industrial.jpg',              link:null },
   { id:'mundus',     title:'Mundus',         city:'Berkeley',       lat:37.8780, lng:-122.2600, img:'https://freight.cargo.site/w/600/q/75/i/D2755778654483334754417271260589/Frame-10.png',        link:null },
   { id:'collov',     title:'Collov',         city:'Redwood City',   lat:37.4870, lng:-122.2270, img:'https://freight.cargo.site/w/600/q/75/i/Q2578801080199267923600036742573/Wireframe---19.png',  link:'https://collov.ai/' },
   { id:'fabrique',   title:'Fabrique',       city:'New York City',  lat:40.7128, lng:-74.0060,   img:'https://freight.cargo.site/w/600/q/75/i/P2588783626365162737518352680365/Screenshot-2025-10-07-at-11.47.15PM.png', link:'https://fabrique.se/' },
@@ -96,8 +97,8 @@ map.on('style.load', () => {
   map.setFog({
     'range': [0.5, 10],
     'color': 'rgb(5, 5, 5)',
-    'high-color': 'rgb(2, 2, 2)',
-    'horizon-blend': 0.03,
+    'high-color': ['interpolate', ['linear'], ['zoom'], 4, 'rgb(80, 80, 80)', 8, 'rgb(2, 2, 2)'],
+    'horizon-blend': ['interpolate', ['linear'], ['zoom'], 4, 0, 8, 0.03],
     'space-color': 'rgb(0, 0, 0)',
     'star-intensity': 0.15,
   });
@@ -127,7 +128,7 @@ function customizeDarkStyle() {
 
   // Darken land/background — pure greyscale
   try { map.setPaintProperty('land', 'background-color', '#050505'); } catch(e) {}
-  try { map.setPaintProperty('landcover', 'fill-color', '#080808'); } catch(e) {}
+  if (map.getLayer('landcover')) map.setPaintProperty('landcover', 'fill-color', '#080808');
   try { map.setPaintProperty('landuse', 'fill-color', '#080808'); } catch(e) {}
 
   // Make roads very subtle
@@ -472,6 +473,7 @@ function openProjectPanel(proj) {
   projectPanel.classList.remove('hidden');
   requestAnimationFrame(() => {
     if (activePanelProject !== proj) return;
+    positionPanelNearMarker(proj);
     projectPanel.classList.add('visible');
     connectorSvg.classList.add('visible');
   });
@@ -492,7 +494,19 @@ function positionPanelNearMarker(proj) {
   const sx = point.x;
   const sy = point.y;
 
-  const pw = Math.min(480, window.innerWidth - 32);
+  // Let the image determine the card's proportions. Tall artwork reduces
+  // the whole card's width rather than being cropped or letterboxed.
+  const maxWidth = Math.min(window.innerWidth <= 850 ? 360 : 480, window.innerWidth - 32);
+  projectPanel.style.width = maxWidth + 'px';
+  const info = projectPanel.querySelector('.panel-info');
+  if (panelImage.naturalWidth && panelImage.naturalHeight) {
+    const ratio = panelImage.naturalWidth / panelImage.naturalHeight;
+    for (let pass = 0; pass < 3; pass++) {
+      const imageHeight = Math.max(80, window.innerHeight - 76 - info.offsetHeight);
+      projectPanel.style.width = Math.min(maxWidth, imageHeight * ratio + 2) + 'px';
+    }
+  }
+  const pw = projectPanel.offsetWidth || maxWidth;
   const ph = projectPanel.offsetHeight || 300;
 
   const offsetX = 30;
@@ -530,6 +544,8 @@ function updatePanelPosition() {
 
 // Listen for map movement to reposition panel
 map.on('move', updatePanelPosition);
+panelImage.addEventListener('load', updatePanelPosition);
+window.addEventListener('resize', updatePanelPosition);
 
 function goOverview() {
   stopAutopilot();
@@ -661,3 +677,8 @@ function init() {
 }
 
 init();
+
+// Recorded passage, added without changing the original map or its overview.
+import('./pacificcrossing/map-route.js?v=1').then(({createCrossingMapRoute}) => {
+  createCrossingMapRoute({ map, mapboxgl, pauseRotation: () => { globeSpinning = false; } });
+}).catch(error => console.error('Pacific Crossing route could not load:', error));
