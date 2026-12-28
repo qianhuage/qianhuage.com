@@ -2063,5 +2063,1004 @@
     "source": "https://littleprince.dev/",
     "image_url": "https://littleprince.dev/keyart.031aa305131370a0e08c9cb92d1b1aaa.jpg",
     "kind": "game-preview"
+  },
+  "https://openlibrary.org/works/OL362665W": {
+    "title": "Richard II",
+    "path": "covers/book-57f28ce397ad.jpg",
+    "width": 180,
+    "height": 286,
+    "source": "https://openlibrary.org/works/OL362665W",
+    "image_url": "https://covers.openlibrary.org/b/id/9069548-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL1348798W": {
+    "title": "Henry IV, Part 1",
+    "path": "covers/book-1a8d8ed815c2.jpg",
+    "width": 180,
+    "height": 284,
+    "source": "https://openlibrary.org/works/OL1348798W",
+    "image_url": "https://covers.openlibrary.org/b/id/116833-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL362697W": {
+    "title": "Henry IV, Part 2",
+    "path": "covers/book-817e9e04676a.jpg",
+    "width": 180,
+    "height": 321,
+    "source": "https://openlibrary.org/works/OL362697W",
+    "image_url": "https://covers.openlibrary.org/b/id/7339581-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL361466W": {
+    "title": "Henry V",
+    "path": "covers/book-1c44083bd771.jpg",
+    "width": 180,
+    "height": 263,
+    "source": "https://openlibrary.org/works/OL361466W",
+    "image_url": "https://covers.openlibrary.org/b/id/7420215-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL362702W": {
+    "title": "Julius Caesar",
+    "path": "covers/book-688a205fe97f.jpg",
+    "width": 180,
+    "height": 242,
+    "source": "https://openlibrary.org/works/OL362702W",
+    "image_url": "https://covers.openlibrary.org/b/id/7901303-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL362166W": {
+    "title": "Coriolanus",
+    "path": "covers/book-71302f24ad9b.jpg",
+    "width": 180,
+    "height": 236,
+    "source": "https://openlibrary.org/works/OL362166W",
+    "image_url": "https://covers.openlibrary.org/b/id/8222112-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL9170454W": {
+    "title": "Hamlet",
+    "path": "covers/book-c9e08539bae3.jpg",
+    "width": 180,
+    "height": 249,
+    "source": "https://openlibrary.org/works/OL9170454W",
+    "image_url": "https://covers.openlibrary.org/b/id/8281954-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL52456W": {
+    "title": "Faust",
+    "path": "covers/book-cac2c7daea09.jpg",
+    "width": 180,
+    "height": 291,
+    "source": "https://openlibrary.org/works/OL52456W",
+    "image_url": "https://covers.openlibrary.org/b/id/6499459-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL27448W": {
+    "title": "The Lord of the Rings",
+    "path": "covers/book-7cfc4557ed46.jpg",
+    "width": 180,
+    "height": 333,
+    "source": "https://openlibrary.org/works/OL27448W",
+    "image_url": "https://covers.openlibrary.org/b/id/14625765-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL729146W": {
+    "title": "The Winds of War",
+    "path": "covers/book-589f3f718f1a.jpg",
+    "width": 180,
+    "height": 270,
+    "source": "https://openlibrary.org/works/OL729146W",
+    "image_url": "https://covers.openlibrary.org/b/id/191136-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL1388028W": {
+    "title": "The Once and Future King",
+    "path": "covers/book-536ef2f46d49.jpg",
+    "width": 180,
+    "height": 292,
+    "source": "https://openlibrary.org/works/OL1388028W",
+    "image_url": "https://covers.openlibrary.org/b/id/6630521-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL1168007W": {
+    "title": "Animal Farm",
+    "path": "covers/book-121ca8989c40.jpg",
+    "width": 180,
+    "height": 272,
+    "source": "https://openlibrary.org/works/OL1168007W",
+    "image_url": "https://covers.openlibrary.org/b/id/11261770-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL40879W": {
+    "title": "Blood Meridian",
+    "path": "covers/book-15bb8901dadb.jpg",
+    "width": 180,
+    "height": 278,
+    "source": "https://openlibrary.org/works/OL40879W",
+    "image_url": "https://covers.openlibrary.org/b/id/419991-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL82870W": {
+    "title": "The Sound and the Fury",
+    "path": "covers/book-d94d57b67903.jpg",
+    "width": 180,
+    "height": 308,
+    "source": "https://openlibrary.org/works/OL82870W",
+    "image_url": "https://covers.openlibrary.org/b/id/8292212-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL103123W": {
+    "title": "Fahrenheit 451",
+    "path": "covers/book-a2112acab762.jpg",
+    "width": 180,
+    "height": 278,
+    "source": "https://openlibrary.org/works/OL103123W",
+    "image_url": "https://covers.openlibrary.org/b/id/12993656-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL59740W": {
+    "title": "Starship Troopers",
+    "path": "covers/book-c831f6710faa.jpg",
+    "width": 180,
+    "height": 312,
+    "source": "https://openlibrary.org/works/OL59740W",
+    "image_url": "https://covers.openlibrary.org/b/id/14630746-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL59704W": {
+    "title": "The Moon Is a Harsh Mistress",
+    "path": "covers/book-00bce3d9c4d9.jpg",
+    "width": 180,
+    "height": 278,
+    "source": "https://openlibrary.org/works/OL59704W",
+    "image_url": "https://covers.openlibrary.org/b/id/14631258-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL2636675W": {
+    "title": "Gravity’s Rainbow",
+    "path": "covers/book-4d8a2b3e904a.jpg",
+    "width": 180,
+    "height": 274,
+    "source": "https://openlibrary.org/works/OL2636675W",
+    "image_url": "https://covers.openlibrary.org/b/id/97894-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL17415W": {
+    "title": "Childhood’s End",
+    "path": "covers/book-bd660bda82b9.jpg",
+    "width": 180,
+    "height": 269,
+    "source": "https://openlibrary.org/works/OL17415W",
+    "image_url": "https://covers.openlibrary.org/b/id/210200-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL15678067W": {
+    "title": "The Histories",
+    "path": "covers/book-91686083b569.jpg",
+    "width": 180,
+    "height": 294,
+    "source": "https://openlibrary.org/works/OL15678067W",
+    "image_url": "https://covers.openlibrary.org/b/id/6909537-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL762888W": {
+    "title": "History of the Peloponnesian War",
+    "path": "covers/book-814801b6ea3b.jpg",
+    "width": 128,
+    "height": 207,
+    "source": "https://openlibrary.org/works/OL762888W",
+    "image_url": "https://covers.openlibrary.org/b/id/4909161-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL19742371W": {
+    "title": "On Grand Strategy",
+    "path": "covers/book-9f8ce8502ea4.jpg",
+    "width": 180,
+    "height": 271,
+    "source": "https://openlibrary.org/works/OL19742371W",
+    "image_url": "https://covers.openlibrary.org/b/id/8798095-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL1939105W": {
+    "title": "On the Origins of War and the Preservation of Peace",
+    "path": "covers/book-c7550b47572d.jpg",
+    "width": 128,
+    "height": 195,
+    "source": "https://openlibrary.org/works/OL1939105W",
+    "image_url": "https://covers.openlibrary.org/b/id/4610719-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL466594W": {
+    "title": "A Peace to End All Peace",
+    "path": "covers/book-29ed0b4076aa.jpg",
+    "width": 180,
+    "height": 268,
+    "source": "https://openlibrary.org/works/OL466594W",
+    "image_url": "https://covers.openlibrary.org/b/id/580826-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL5274473W": {
+    "title": "Special Providence",
+    "path": "covers/book-4ce34b2e47aa.jpg",
+    "width": 180,
+    "height": 266,
+    "source": "https://openlibrary.org/works/OL5274473W",
+    "image_url": "https://covers.openlibrary.org/b/id/226324-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL1967243W": {
+    "title": "Diplomacy",
+    "path": "covers/book-57143874b55b.jpg",
+    "width": 128,
+    "height": 198,
+    "source": "https://openlibrary.org/works/OL1967243W",
+    "image_url": "https://covers.openlibrary.org/b/id/3945662-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL25348188W": {
+    "title": "Leadership",
+    "path": "covers/book-4fc8340b277c.jpg",
+    "width": 180,
+    "height": 273,
+    "source": "https://openlibrary.org/works/OL25348188W",
+    "image_url": "https://covers.openlibrary.org/b/id/14249975-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL3289930W": {
+    "title": "The Clash of Civilizations and the Remaking of World Order",
+    "path": "covers/book-72153c73702b.jpg",
+    "width": 180,
+    "height": 290,
+    "source": "https://openlibrary.org/works/OL3289930W",
+    "image_url": "https://covers.openlibrary.org/b/id/472725-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL4212689W": {
+    "title": "The Dark Valley: A Panorama of the 1930s",
+    "path": "covers/book-d68ad8549710.jpg",
+    "width": 180,
+    "height": 269,
+    "source": "https://openlibrary.org/works/OL4212689W",
+    "image_url": "https://covers.openlibrary.org/b/id/226050-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL5961064W": {
+    "title": "Troublesome Young Men",
+    "path": "covers/book-4e3f0c12d31f.jpg",
+    "width": 180,
+    "height": 270,
+    "source": "https://openlibrary.org/works/OL5961064W",
+    "image_url": "https://covers.openlibrary.org/b/id/1190320-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL14927156W": {
+    "title": "Modern Times",
+    "path": "covers/book-7ce8126ba018.jpg",
+    "width": 180,
+    "height": 275,
+    "source": "https://openlibrary.org/works/OL14927156W",
+    "image_url": "https://covers.openlibrary.org/b/id/39997-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL109599W": {
+    "title": "The Best and the Brightest",
+    "path": "covers/book-82b0faff8ca9.jpg",
+    "width": 180,
+    "height": 269,
+    "source": "https://openlibrary.org/works/OL109599W",
+    "image_url": "https://covers.openlibrary.org/b/id/419622-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL262946W": {
+    "title": "From Dawn to Decadence",
+    "path": "covers/book-59e4523df2e6.jpg",
+    "width": 180,
+    "height": 287,
+    "source": "https://openlibrary.org/works/OL262946W",
+    "image_url": "https://covers.openlibrary.org/b/id/8657-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL2945418W": {
+    "title": "Absolute Destruction",
+    "path": "covers/book-0f452089e38d.jpg",
+    "width": 180,
+    "height": 243,
+    "source": "https://openlibrary.org/works/OL2945418W",
+    "image_url": "https://covers.openlibrary.org/b/id/564605-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL2259854W": {
+    "title": "Arms and Influence",
+    "path": "covers/book-e8b3239e3639.jpg",
+    "width": 180,
+    "height": 282,
+    "source": "https://openlibrary.org/works/OL2259854W",
+    "image_url": "https://covers.openlibrary.org/b/id/637122-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL285798W": {
+    "title": "The Air Campaign",
+    "path": "covers/book-04cd91398434.jpg",
+    "width": 180,
+    "height": 271,
+    "source": "https://openlibrary.org/works/OL285798W",
+    "image_url": "https://covers.openlibrary.org/b/id/847274-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL25676W": {
+    "title": "The Influence of Sea Power upon History",
+    "path": "covers/book-dc8501cc4831.jpg",
+    "width": 180,
+    "height": 304,
+    "source": "https://openlibrary.org/works/OL25676W",
+    "image_url": "https://covers.openlibrary.org/b/id/5855206-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL1089260W": {
+    "title": "Discourses on Livy",
+    "path": "covers/book-807e5c64ccb3.jpg",
+    "width": 180,
+    "height": 287,
+    "source": "https://openlibrary.org/works/OL1089260W",
+    "image_url": "https://covers.openlibrary.org/b/id/2427518-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL99798W": {
+    "title": "Political Writings",
+    "path": "covers/book-667967bac40e.jpg",
+    "width": 180,
+    "height": 302,
+    "source": "https://openlibrary.org/works/OL99798W",
+    "image_url": "https://covers.openlibrary.org/b/id/7925168-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL22453065W": {
+    "title": "The Federalist Papers",
+    "path": "covers/book-9f4e05b3cc58.jpg",
+    "width": 180,
+    "height": 321,
+    "source": "https://openlibrary.org/works/OL22453065W",
+    "image_url": "https://covers.openlibrary.org/b/id/15201458-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL843379W": {
+    "title": "Reflections on the Revolution in France",
+    "path": "covers/book-50e7518ddcfd.jpg",
+    "width": 180,
+    "height": 286,
+    "source": "https://openlibrary.org/works/OL843379W",
+    "image_url": "https://covers.openlibrary.org/b/id/7141859-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL76827W": {
+    "title": "The Wealth of Nations",
+    "path": "covers/book-6b4a569eaae6.jpg",
+    "width": 180,
+    "height": 270,
+    "source": "https://openlibrary.org/works/OL76827W",
+    "image_url": "https://covers.openlibrary.org/b/id/12816911-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL32342092W": {
+    "title": "Democracy in America",
+    "path": "covers/book-da86a97b2f12.jpg",
+    "width": 180,
+    "height": 257,
+    "source": "https://openlibrary.org/works/OL32342092W",
+    "image_url": "https://covers.openlibrary.org/b/id/13281409-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL15162538W": {
+    "title": "The Marx-Engels Reader",
+    "path": "covers/book-ec77e05711e6.jpg",
+    "width": 180,
+    "height": 293,
+    "source": "https://openlibrary.org/works/OL15162538W",
+    "image_url": "https://covers.openlibrary.org/b/id/248210-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL2938694W": {
+    "title": "The Flight of the Intellectuals",
+    "path": "covers/book-0a06f4a66a8a.jpg",
+    "width": 180,
+    "height": 300,
+    "source": "https://openlibrary.org/works/OL2938694W",
+    "image_url": "https://covers.openlibrary.org/b/id/3062856-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL4326341W": {
+    "title": "Plunkitt of Tammany Hall",
+    "path": "covers/book-606b7da429d3.jpg",
+    "width": 128,
+    "height": 191,
+    "source": "https://openlibrary.org/works/OL4326341W",
+    "image_url": "https://covers.openlibrary.org/b/id/4977940-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL10460640W": {
+    "title": "The Origins of Totalitarianism",
+    "path": "covers/book-9b3b0f8da536.jpg",
+    "width": 180,
+    "height": 268,
+    "source": "https://openlibrary.org/works/OL10460640W",
+    "image_url": "https://covers.openlibrary.org/b/id/10793645-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL2681474W": {
+    "title": "The Conservative Mind",
+    "path": "covers/book-9f8e44434db6.jpg",
+    "width": 180,
+    "height": 307,
+    "source": "https://openlibrary.org/works/OL2681474W",
+    "image_url": "https://covers.openlibrary.org/b/id/9556590-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL20179028W": {
+    "title": "The Oresteia",
+    "path": "covers/book-bdcf26de39a9.jpg",
+    "width": 180,
+    "height": 299,
+    "source": "https://openlibrary.org/works/OL20179028W",
+    "image_url": "https://covers.openlibrary.org/b/id/8826415-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL7979845W": {
+    "title": "City of God",
+    "path": "covers/book-a30ccee16299.jpg",
+    "width": 180,
+    "height": 279,
+    "source": "https://openlibrary.org/works/OL7979845W",
+    "image_url": "https://covers.openlibrary.org/b/id/104325-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL31805824W": {
+    "title": "Two Treatises of Government",
+    "path": "covers/book-9f18d2ee936b.jpg",
+    "width": 180,
+    "height": 273,
+    "source": "https://openlibrary.org/works/OL31805824W",
+    "image_url": "https://covers.openlibrary.org/b/id/13704679-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL80731W": {
+    "title": "The Social Contract",
+    "path": "covers/book-4944f270c93e.jpg",
+    "width": 180,
+    "height": 234,
+    "source": "https://openlibrary.org/works/OL80731W",
+    "image_url": "https://covers.openlibrary.org/b/id/2292601-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL100672W": {
+    "title": "Candide",
+    "path": "covers/book-3891714a3533.jpg",
+    "width": 180,
+    "height": 288,
+    "source": "https://openlibrary.org/works/OL100672W",
+    "image_url": "https://covers.openlibrary.org/b/id/12736044-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL1068091W": {
+    "title": "On Liberty",
+    "path": "covers/book-e1d9113d83df.jpg",
+    "width": 180,
+    "height": 301,
+    "source": "https://openlibrary.org/works/OL1068091W",
+    "image_url": "https://covers.openlibrary.org/b/id/966821-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL678551W": {
+    "title": "The Philosophy of History",
+    "path": "covers/book-cfc8a30a6a8d.jpg",
+    "width": 180,
+    "height": 321,
+    "source": "https://openlibrary.org/works/OL678551W",
+    "image_url": "https://covers.openlibrary.org/b/id/5713680-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL1362868W": {
+    "title": "Politics as a Vocation",
+    "path": "covers/book-7f7376599f07.jpg",
+    "width": 180,
+    "height": 302,
+    "source": "https://openlibrary.org/works/OL1362868W",
+    "image_url": "https://covers.openlibrary.org/b/id/12977771-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL15828959W": {
+    "title": "The World of Yesterday",
+    "path": "covers/book-13b7773157de.jpg",
+    "width": 180,
+    "height": 272,
+    "source": "https://openlibrary.org/works/OL15828959W",
+    "image_url": "https://covers.openlibrary.org/b/id/6793214-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL2665176W": {
+    "title": "Alexander Hamilton",
+    "path": "covers/book-e7509d27ded5.jpg",
+    "width": 180,
+    "height": 273,
+    "source": "https://openlibrary.org/works/OL2665176W",
+    "image_url": "https://covers.openlibrary.org/b/id/8261375-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL2820747W": {
+    "title": "Truman",
+    "path": "covers/book-01481624419f.jpg",
+    "width": 180,
+    "height": 266,
+    "source": "https://openlibrary.org/works/OL2820747W",
+    "image_url": "https://covers.openlibrary.org/b/id/405637-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL134333W": {
+    "title": "The Second World War",
+    "path": "covers/book-80617c35423a.jpg",
+    "width": 180,
+    "height": 264,
+    "source": "https://openlibrary.org/works/OL134333W",
+    "image_url": "https://covers.openlibrary.org/b/id/7347623-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL4195860W": {
+    "title": "The Power Broker",
+    "path": "covers/book-3858d115e063.jpg",
+    "width": 180,
+    "height": 267,
+    "source": "https://openlibrary.org/works/OL4195860W",
+    "image_url": "https://covers.openlibrary.org/b/id/253659-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL892070W": {
+    "title": "Making It",
+    "path": "covers/book-33b64a9fd9bc.jpg",
+    "width": 180,
+    "height": 264,
+    "source": "https://openlibrary.org/works/OL892070W",
+    "image_url": "https://covers.openlibrary.org/b/id/9950428-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL2908806W": {
+    "title": "Memoirs of a Jewish Extremist",
+    "path": "covers/book-48daf8bb5636.jpg",
+    "width": 180,
+    "height": 280,
+    "source": "https://openlibrary.org/works/OL2908806W",
+    "image_url": "https://covers.openlibrary.org/b/id/189130-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL7967161W": {
+    "title": "Storm of Steel",
+    "path": "covers/book-313b69a12ea6.jpg",
+    "width": 180,
+    "height": 274,
+    "source": "https://openlibrary.org/works/OL7967161W",
+    "image_url": "https://covers.openlibrary.org/b/id/108090-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL1086528W": {
+    "title": "Essays",
+    "path": "covers/book-19c4ce67b039.jpg",
+    "width": 180,
+    "height": 279,
+    "source": "https://openlibrary.org/works/OL1086528W",
+    "image_url": "https://covers.openlibrary.org/b/id/104154-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL930388W": {
+    "title": "The Proper Study of Mankind",
+    "path": "covers/book-a5f3ee3e7ec4.jpg",
+    "width": 180,
+    "height": 260,
+    "source": "https://openlibrary.org/works/OL930388W",
+    "image_url": "https://covers.openlibrary.org/b/id/223357-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL1176540W": {
+    "title": "The Irony of American History",
+    "path": "covers/book-52654fc9d4dd.jpg",
+    "width": 180,
+    "height": 267,
+    "source": "https://openlibrary.org/works/OL1176540W",
+    "image_url": "https://covers.openlibrary.org/b/id/6937898-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL76871W": {
+    "title": "The Liberal Imagination",
+    "path": "covers/book-d1ee92fbe9ba.jpg",
+    "width": 128,
+    "height": 190,
+    "source": "https://openlibrary.org/works/OL76871W",
+    "image_url": "https://covers.openlibrary.org/b/id/5444590-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL1925473W": {
+    "title": "Radical Chic & Mau-Mauing the Flak Catchers",
+    "path": "covers/book-6d8f20a23d8d.jpg",
+    "width": 180,
+    "height": 276,
+    "source": "https://openlibrary.org/works/OL1925473W",
+    "image_url": "https://covers.openlibrary.org/b/id/1031012-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL2943594W": {
+    "title": "Consider the Lobster",
+    "path": "covers/book-1639ded8a862.jpg",
+    "width": 111,
+    "height": 360,
+    "source": "https://openlibrary.org/works/OL2943594W",
+    "image_url": "https://covers.openlibrary.org/b/id/188471-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL2943597W": {
+    "title": "A Supposedly Fun Thing I’ll Never Do Again",
+    "path": "covers/book-26992dde0dd3.jpg",
+    "width": 180,
+    "height": 272,
+    "source": "https://openlibrary.org/works/OL2943597W",
+    "image_url": "https://covers.openlibrary.org/b/id/191074-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL19721194W": {
+    "title": "Complete Stories",
+    "path": "covers/book-87afa5b14bd1.jpg",
+    "width": 180,
+    "height": 243,
+    "source": "https://openlibrary.org/works/OL19721194W",
+    "image_url": "https://covers.openlibrary.org/b/id/14453360-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL2747782W": {
+    "title": "Capitalism and Freedom",
+    "path": "covers/book-1cdef9953db1.jpg",
+    "width": 180,
+    "height": 283,
+    "source": "https://openlibrary.org/works/OL2747782W",
+    "image_url": "https://covers.openlibrary.org/b/id/140808-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://www.gutenberg.org/ebooks/6130": {
+    "title": "The Iliad",
+    "path": "covers/book-9c9e7bf3ee6a.jpg",
+    "width": 180,
+    "height": 269,
+    "source": "https://openlibrary.org/works/OL27292338W",
+    "image_url": "https://covers.openlibrary.org/b/id/12621988-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://www.gutenberg.org/ebooks/1727": {
+    "title": "The Odyssey",
+    "path": "covers/book-cc6c0de227bf.jpg",
+    "width": 180,
+    "height": 311,
+    "source": "https://openlibrary.org/works/OL26446888W",
+    "image_url": "https://covers.openlibrary.org/b/id/12474938-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://www.gutenberg.org/ebooks/228": {
+    "title": "The Aeneid",
+    "path": "covers/book-49b55f10e059.jpg",
+    "width": 173,
+    "height": 280,
+    "source": "https://openlibrary.org/works/OL10702987W",
+    "image_url": "https://covers.openlibrary.org/b/id/6715695-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://www.gutenberg.org/ebooks/1342": {
+    "title": "Pride and Prejudice",
+    "path": "covers/book-bb7138ff447a.jpg",
+    "width": 180,
+    "height": 287,
+    "source": "https://openlibrary.org/works/OL66554W",
+    "image_url": "https://covers.openlibrary.org/b/id/14348537-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://www.gutenberg.org/ebooks/1321": {
+    "title": "The Waste Land",
+    "path": "covers/book-c6060ef8aed5.jpg",
+    "width": 180,
+    "height": 307,
+    "source": "https://openlibrary.org/works/OL1142292W",
+    "image_url": "https://covers.openlibrary.org/b/id/115288-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://www.gutenberg.org/ebooks/76": {
+    "title": "Adventures of Huckleberry Finn",
+    "path": "covers/book-918de2b47c6d.jpg",
+    "width": 180,
+    "height": 229,
+    "source": "https://openlibrary.org/works/OL53908W",
+    "image_url": "https://covers.openlibrary.org/b/id/8157718-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://www.gutenberg.org/ebooks/132": {
+    "title": "The Art of War",
+    "path": "covers/book-6441369b78ff.jpg",
+    "width": 128,
+    "height": 192,
+    "source": "https://openlibrary.org/works/OL244537W",
+    "image_url": "https://covers.openlibrary.org/b/id/4849549-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://www.gutenberg.org/ebooks/3207": {
+    "title": "Leviathan",
+    "path": "covers/book-1f77a26797c2.jpg",
+    "width": 180,
+    "height": 274,
+    "source": "https://openlibrary.org/works/OL653987W",
+    "image_url": "https://covers.openlibrary.org/b/id/6525465-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://constudies.nd.edu/assets/643693/12_douglass_what_to_the_slave_is_the_fourth_of_july_1852_.pdf": {
+    "title": "What to the Slave Is the Fourth of July?",
+    "path": "covers/book-7693bb5a5bf3.jpg",
+    "width": 180,
+    "height": 277,
+    "source": "https://openlibrary.org/works/OL24192905W",
+    "image_url": "https://covers.openlibrary.org/b/id/10623836-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://www.gutenberg.org/ebooks/147": {
+    "title": "Common Sense",
+    "path": "covers/book-082bd9402a86.jpg",
+    "width": 180,
+    "height": 302,
+    "source": "https://openlibrary.org/works/OL60358W",
+    "image_url": "https://covers.openlibrary.org/b/id/5921030-M.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://kimyou-museum.com/cymbal/": {
+    "title": "オーケストラで好きなときにシンバルを鳴らそう",
+    "path": "covers/cymbal-stage.jpg",
+    "width": 1200,
+    "height": 630,
+    "image_url": "https://kimyou-museum.com/cymbal/stage-share.jpg",
+    "source": "https://kimyou-museum.com/cymbal/",
+    "kind": "game-preview"
+  },
+  "https://openlibrary.org/works/OL43069785W": {
+    "title": "The Gulag Archipelago",
+    "path": "covers/book-c4d8d8461f00.jpg",
+    "width": 330,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL272388W",
+    "image_url": "https://covers.openlibrary.org/b/id/12715912-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/search?title=Foundation+Series&author=Isaac+Asimov": {
+    "title": "Foundation Series",
+    "path": "covers/book-dd9db0098901.jpg",
+    "width": 322,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL46390W",
+    "image_url": "https://covers.openlibrary.org/b/id/6502517-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/search?title=Nineteen+Eighty-Four&author=George+Orwell": {
+    "title": "Nineteen Eighty-Four",
+    "path": "covers/book-59964041f275.jpg",
+    "width": 330,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL1168083W",
+    "image_url": "https://covers.openlibrary.org/b/id/9267242-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/search?title=Augustus%3A+The+Life+of+Rome%E2%80%99s+First+Emperor&author=Anthony+Everitt": {
+    "title": "Augustus: The Life of Rome’s First Emperor",
+    "path": "covers/book-12581fbc7ff7.jpg",
+    "width": 331,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL6045933W",
+    "image_url": "https://covers.openlibrary.org/b/id/606198-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/search?title=Lincoln%3A+A+Life+of+Purpose+and+Power&author=Richard+Carwardine": {
+    "title": "Lincoln: A Life of Purpose and Power",
+    "path": "covers/book-48f0f7860bb4.jpg",
+    "width": 309,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL3336443W",
+    "image_url": "https://covers.openlibrary.org/b/id/380788-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/search?title=A+World+Restored&author=Henry+Kissinger": {
+    "title": "A World Restored",
+    "path": "covers/book-32bc861d6026.jpg",
+    "width": 128,
+    "height": 209,
+    "source": "https://openlibrary.org/works/OL1967235W",
+    "image_url": "https://covers.openlibrary.org/b/id/4516420-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL3357599W": {
+    "title": "The Cognitive Challenge of War",
+    "path": "covers/book-82ea5c8d72f3.jpg",
+    "width": 322,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL18568393W",
+    "image_url": "https://covers.openlibrary.org/b/id/8835457-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/search?title=The+Wooden+World%3A+An+Anatomy+of+the+Georgian+Navy&author=N.+A.+M.+Rodger": {
+    "title": "The Wooden World: An Anatomy of the Georgian Navy",
+    "path": "covers/book-ca3b71b9995b.jpg",
+    "width": 314,
+    "height": 475,
+    "source": "https://openlibrary.org/works/OL258149W",
+    "image_url": "https://covers.openlibrary.org/b/id/7575-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL21480486W": {
+    "title": "Why Trilling Matters",
+    "path": "covers/book-95bbfa11f99b.jpg",
+    "width": 346,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL15936407W",
+    "image_url": "https://covers.openlibrary.org/b/id/10568023-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/search?title=Neoconservatism%3A+The+Autobiography+of+an+Idea&author=Irving+Kristol": {
+    "title": "Neoconservatism: The Autobiography of an Idea",
+    "path": "covers/book-bb8df359117d.jpg",
+    "width": 312,
+    "height": 475,
+    "source": "https://openlibrary.org/works/OL1981246W",
+    "image_url": "https://covers.openlibrary.org/b/id/18525-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL41438445W": {
+    "title": "Politics",
+    "path": "covers/book-6d02540be865.jpg",
+    "width": 318,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL16247898W",
+    "image_url": "https://covers.openlibrary.org/b/id/1277085-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/search?title=The+Spirit+of+the+Laws&author=Montesquieu": {
+    "title": "The Spirit of the Laws",
+    "path": "covers/book-4738ed0f0857.jpg",
+    "width": 316,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL453554W",
+    "image_url": "https://covers.openlibrary.org/b/id/8237657-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/search?title=On+the+Genealogy+of+Morals&author=Friedrich+Nietzsche": {
+    "title": "On the Genealogy of Morals",
+    "path": "covers/book-d623983c81aa.jpg",
+    "width": 310,
+    "height": 475,
+    "source": "https://openlibrary.org/works/OL98169W",
+    "image_url": "https://covers.openlibrary.org/b/id/119371-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/search?title=Man%E2%80%99s+Search+for+Meaning&author=Viktor+E.+Frankl": {
+    "title": "Man’s Search for Meaning",
+    "path": "covers/book-346c046e599c.jpg",
+    "width": 277,
+    "height": 475,
+    "source": "https://openlibrary.org/works/OL1268413W",
+    "image_url": "https://covers.openlibrary.org/b/id/8516506-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/search?title=The+Last+Lion&author=William+Manchester+%26+Paul+Reid": {
+    "title": "The Last Lion",
+    "path": "covers/book-d4345313a847.jpg",
+    "width": 325,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL8051866W",
+    "image_url": "https://covers.openlibrary.org/b/id/6529225-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/search?title=The+Years+of+Lyndon+Johnson&author=Robert+A.+Caro": {
+    "title": "The Years of Lyndon Johnson",
+    "path": "covers/book-cad24b040926.jpg",
+    "width": 342,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL4195862W",
+    "image_url": "https://covers.openlibrary.org/b/id/12869907-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL23298231W": {
+    "title": "Like Dreamers",
+    "path": "covers/book-7081ff3e20aa.jpg",
+    "width": 251,
+    "height": 375,
+    "source": "https://openlibrary.org/works/OL17900662W",
+    "image_url": "https://covers.openlibrary.org/b/id/8216071-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL40193982W": {
+    "title": "What Is to Be Done?",
+    "path": "covers/book-75662c218bd7.jpg",
+    "width": 332,
+    "height": 500,
+    "source": "https://openlibrary.org/works/OL301491W",
+    "image_url": "https://covers.openlibrary.org/b/id/6646106-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://www.gutenberg.org/ebooks/1600": {
+    "title": "Symposium",
+    "path": "covers/book-90e66123e26e.jpg",
+    "width": 322,
+    "height": 500,
+    "source": "https://openlibrary.org/books/OL7668931M",
+    "image_url": "https://covers.openlibrary.org/b/id/14407664-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://www.gutenberg.org/ebooks/1232": {
+    "title": "The Prince",
+    "path": "covers/book-9c4ade336f13.jpg",
+    "width": 304,
+    "height": 500,
+    "source": "https://openlibrary.org/books/OL58076670M",
+    "image_url": "https://covers.openlibrary.org/b/id/14850533-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://www.gutenberg.org/ebooks/1497": {
+    "title": "The Republic",
+    "path": "covers/book-444c248caf7d.jpg",
+    "width": 314,
+    "height": 500,
+    "source": "https://openlibrary.org/books/OL62674300M",
+    "image_url": "https://covers.openlibrary.org/b/id/15264516-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/search?title=The+Three-Body+Problem+Trilogy&author=Liu+Cixin": {
+    "title": "The Three-Body Problem Trilogy",
+    "path": "covers/book-2780dbe7482b.jpg",
+    "width": 1972,
+    "height": 2613,
+    "source": "https://us.macmillan.com/books/9781250254498/threebodyproblemboxedset/",
+    "image_url": "https://mpd-biblio-covers.imgix.net/9781250254498.jpg",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL38122081W": {
+    "title": "On Settler Colonialism",
+    "path": "covers/book-994400bfa460.jpg",
+    "width": 300,
+    "height": 474,
+    "source": "https://wwnorton.co.uk/books/9781324105343-on-settler-colonialism",
+    "image_url": "https://cdn2.wwnorton.com/wwnproducts/TRADE/3/4/9781324105343/9781324105343_300.jpg",
+    "kind": "book-cover"
+  },
+  "https://www.gutenberg.org/ebooks/10": {
+    "title": "The Bible",
+    "path": "covers/book-b5633770654a.jpg",
+    "width": 327,
+    "height": 500,
+    "source": "https://www.penguin.co.uk/books/60401/the-bible/9780241857250",
+    "image_url": "https://cdn.penguin.co.uk/dam-assets/books/9780241857250/9780241857250-jacket-large.jpg",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/search?title=The+Divine+Comedy&author=Dante+Alighieri": {
+    "title": "The Divine Comedy",
+    "path": "covers/book-870b988680f6.jpg",
+    "width": 292,
+    "height": 450,
+    "source": "https://www.penguinrandomhouse.com/books/36728/the-divine-comedy-by-dante-alighieri/9780804169127/",
+    "image_url": "https://images1.penguinrandomhouse.com/cover/9780804169127",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/search?title=Institutes+of+the+Christian+Religion&author=John+Calvin%2C+translated+by+Henry+Beveridge": {
+    "title": "Institutes of the Christian Religion",
+    "path": "covers/book-f556e2ed8b41.jpg",
+    "width": 417,
+    "height": 500,
+    "source": "https://www.hendricksonpublishers.com/p/institutes-of-the-christian-religion/9781598561685",
+    "image_url": "https://covers.openlibrary.org/b/isbn/9781598561685-L.jpg?default=false",
+    "kind": "book-cover"
+  },
+  "https://openlibrary.org/works/OL12940308W": {
+    "title": "What Is the Third Estate?",
+    "path": "covers/book-23c0b4a85836.jpg",
+    "width": 836,
+    "height": 1400,
+    "source": "https://commons.wikimedia.org/wiki/File:Qu%27est_ce_que_le_Tiers_Etat.jpg",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Qu%27est_ce_que_le_Tiers_Etat.jpg",
+    "kind": "book-cover"
   }
 }

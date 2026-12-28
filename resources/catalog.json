@@ -3,6 +3,13 @@
   "imported": "2026-10-15",
   "resources": [
     {
+      "title": "AI Hardware — Joseph Zhou",
+      "url": "https://josephzhou.me/ai/",
+      "format": "explore",
+      "topic": "Interactive AI device collection",
+      "date": "2026-10-22"
+    },
+    {
       "title": "Der achtzehnte Brumaire des Louis Bonaparte",
       "author": "Karl Marx",
       "year": 1852,
@@ -53,6 +60,22 @@
       "access_checked": "2026-10-21"
     },
     {
+      "title": "Война и мир",
+      "author": "Leo Tolstoy",
+      "year": 1869,
+      "title_language": "ru",
+      "url": "https://tolstoy.ru/upload/iblock/519/voina-i-mir.pdf",
+      "aliases": [
+        "War and Peace",
+        "戰爭與和平",
+        "战争与和平",
+        "Lev Tolstoy",
+        "Лев Толстой"
+      ],
+      "format": "books",
+      "date": "2026-10-16"
+    },
+    {
       "title": "The Almanack of Naval Ravikant",
       "author": "Eric Jorgenson",
       "url": "https://www.navalmanack.com/home",
@@ -75,40 +98,6 @@
       "access_checked": "2026-10-21"
     },
     {
-      "title": "Probabilistic Machine Learning: An Introduction",
-      "author": "Kevin P. Murphy",
-      "url": "https://probml.github.io/pml-book/book1.html",
-      "format": "books",
-      "date": "2026-10-15",
-      "year": 2022,
-      "title_language": "en"
-    },
-    {
-      "title": "Septologien",
-      "author": "Jon Fosse",
-      "year": "2019–2021",
-      "title_language": "nn",
-      "url": "https://fitzcarraldoeditions.com/books/septology/",
-      "format": "books",
-      "date": "2026-10-16",
-      "aliases": [
-        "Septology",
-        "七部曲"
-      ]
-    },
-    {
-      "title": "Det er Ales",
-      "author": "Jon Fosse",
-      "year": 2004,
-      "title_language": "nn",
-      "url": "https://fitzcarraldoeditions.com/books/aliss-at-the-fire/",
-      "format": "books",
-      "date": "2026-10-16",
-      "aliases": [
-        "Aliss at the Fire"
-      ]
-    },
-    {
       "title": "West with the Night",
       "author": "Beryl Markham",
       "year": 1942,
@@ -121,28 +110,6 @@
         "夜航西飛",
         "柏瑞尔·马卡姆"
       ]
-    },
-    {
-      "title": "The Common Law",
-      "author": "Oliver Wendell Holmes Jr.",
-      "year": 1881,
-      "url": "https://www.gutenberg.org/ebooks/2449",
-      "format": "books",
-      "date": "2026-10-19",
-      "title_language": "en",
-      "aliases": [
-        "普通法",
-        "霍姆斯"
-      ]
-    },
-    {
-      "title": "Foundations of Machine Learning, 2nd Edition",
-      "author": "Mehryar Mohri, Afshin Rostamizadeh & Ameet Talwalkar",
-      "url": "https://cs.nyu.edu/~mohri/mlbook/",
-      "format": "books",
-      "date": "2026-10-15",
-      "year": 2018,
-      "title_language": "en"
     },
     {
       "title": "On War",
@@ -181,23 +148,6 @@
       "date": "2026-10-18"
     },
     {
-      "title": "The History of the Decline and Fall of the Roman Empire",
-      "author": "Edward Gibbon",
-      "url": "https://www.gutenberg.org/ebooks/25717",
-      "format": "books",
-      "title_language": "en",
-      "aliases": [
-        "罗马帝国衰亡史",
-        "羅馬帝國衰亡史",
-        "吉本"
-      ],
-      "date": "2026-10-18",
-      "access_label": "Free text · all six volumes",
-      "access_note": "Project Gutenberg: read online or download.",
-      "previous_url": "https://www.penguinrandomhouse.com/books/213088/the-decline-and-fall-of-the-roman-empire-volumes-1-to-6-by-edward-gibbon-introduction-by-hugh-trevor-roper/",
-      "access_checked": "2026-10-21"
-    },
-    {
       "title": "Also sprach Zarathustra: Ein Buch für Alle und Keinen",
       "author": "Friedrich Nietzsche",
       "year": "1883–1885",
@@ -230,16 +180,6 @@
       "access_note": "Open Library lists editions and reading options. Borrowing requires an account and depends on edition availability.",
       "previous_url": "https://www.penguin.co.uk/books/357001/invisible-cities-by-italo-calvino/9781446414279",
       "access_checked": "2026-10-21"
-    },
-    {
-      "date": "2026-10-15",
-      "format": "books",
-      "title": "The Scaling Era",
-      "url": "https://www.floguo.com/books/the-scaling-era",
-      "author": "Dwarkesh Patel with Gavin Leech",
-      "year": 2025,
-      "source": "https://www.floguo.com/books",
-      "title_language": "en"
     },
     {
       "title": "Jean-Christophe",
@@ -338,15 +278,6 @@
       "title_language": "en"
     },
     {
-      "title": "The Founders",
-      "author": "Jimmy Soni",
-      "year": 2022,
-      "url": "https://www.goodbooks.io/books/the-founders",
-      "format": "books",
-      "date": "2026-10-19",
-      "title_language": "en"
-    },
-    {
       "title": "The Death and Life of Great American Cities",
       "author": "Jane Jacobs",
       "year": 1961,
@@ -355,60 +286,6 @@
       "aliases": [],
       "format": "books",
       "date": "2026-10-16"
-    },
-    {
-      "title": "Broken China: How the Economic Miracle Shattered and What it Means for the World",
-      "author": "Logan Wright",
-      "year": 2026,
-      "title_language": "en",
-      "url": "https://www.wiley-vch.de/en?isbn=9781509570676&option=com_eshop&title=Broken+China&view=product",
-      "format": "books",
-      "date": "2026-10-16"
-    },
-    {
-      "title": "臺北人",
-      "author": "白先勇",
-      "url": "https://www.books.com.tw/products/0010905533",
-      "format": "books",
-      "date": "2026-10-15",
-      "title_language": "zh-Hant"
-    },
-    {
-      "title": "看见",
-      "author": "柴静",
-      "year": 2013,
-      "url": "https://books.google.com/books?id=2378lgEACAAJ",
-      "format": "books",
-      "date": "2026-10-16",
-      "title_language": "zh-Hans",
-      "aliases": [
-        "看見",
-        "柴靜",
-        "Chai Jing",
-        "Seeing"
-      ]
-    },
-    {
-      "title": "Distributional Reinforcement Learning",
-      "author": "Marc G. Bellemare, Will Dabney & Mark Rowland",
-      "url": "https://www.distributional-rl.org/",
-      "format": "books",
-      "date": "2026-10-15",
-      "year": 2023,
-      "title_language": "en"
-    },
-    {
-      "title": "Neither Here nor There: Travels in Europe",
-      "author": "Bill Bryson",
-      "year": 1991,
-      "title_language": "en",
-      "url": "https://openlibrary.org/works/OL74125W",
-      "format": "books",
-      "date": "2026-10-16",
-      "access_label": "Library editions",
-      "access_note": "Open Library lists editions and reading options. Borrowing requires an account and depends on edition availability.",
-      "previous_url": "https://www.penguin.com.au/books/neither-here-nor-there-9781784161828",
-      "access_checked": "2026-10-21"
     },
     {
       "title": "Multi-Agent Reinforcement Learning: Foundations and Modern Approaches",
@@ -449,18 +326,1005 @@
       "access_checked": "2026-10-21"
     },
     {
-      "title": "Война и мир",
-      "author": "Leo Tolstoy",
-      "year": 1869,
-      "title_language": "ru",
-      "url": "https://tolstoy.ru/upload/iblock/519/voina-i-mir.pdf",
+      "title": "The Iliad",
+      "author": "Homer",
+      "url": "https://www.gutenberg.org/ebooks/6130",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Literature",
+      "title_language": "en",
+      "access_label": "Free text · Project Gutenberg"
+    },
+    {
+      "title": "The Odyssey",
+      "author": "Homer",
+      "url": "https://www.gutenberg.org/ebooks/1727",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Literature",
+      "title_language": "en",
+      "access_label": "Free text · Project Gutenberg"
+    },
+    {
+      "title": "Symposium",
+      "author": "Plato",
+      "url": "https://www.gutenberg.org/ebooks/1600",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Literature",
+      "title_language": "en",
+      "access_label": "Free text · Project Gutenberg"
+    },
+    {
+      "title": "The Aeneid",
+      "author": "Virgil",
+      "url": "https://www.gutenberg.org/ebooks/228",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Literature",
+      "title_language": "en",
+      "access_label": "Free text · Project Gutenberg"
+    },
+    {
+      "title": "Richard II",
+      "author": "William Shakespeare",
+      "url": "https://openlibrary.org/works/OL362665W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Literature",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "Henry IV, Part 1",
+      "author": "William Shakespeare",
+      "url": "https://openlibrary.org/works/OL1348798W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Literature",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "Henry IV, Part 2",
+      "author": "William Shakespeare",
+      "url": "https://openlibrary.org/works/OL362697W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Literature",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "Henry V",
+      "author": "William Shakespeare",
+      "url": "https://openlibrary.org/works/OL361466W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Literature",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "Julius Caesar",
+      "author": "William Shakespeare",
+      "url": "https://openlibrary.org/works/OL362702W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Literature",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "Hamlet",
+      "author": "William Shakespeare",
+      "url": "https://openlibrary.org/works/OL9170454W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Literature",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "Faust",
+      "author": "Johann Wolfgang von Goethe",
+      "url": "https://openlibrary.org/works/OL52456W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Literature",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "The Winds of War",
+      "author": "Herman Wouk",
+      "url": "https://openlibrary.org/works/OL729146W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Literature",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "The Once and Future King",
+      "author": "T. H. White",
+      "url": "https://openlibrary.org/works/OL1388028W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Literature",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "The Gulag Archipelago",
+      "author": "Aleksandr Solzhenitsyn",
+      "url": "https://openlibrary.org/works/OL43069785W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Literature",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "Foundation Series",
+      "author": "Isaac Asimov",
+      "url": "https://openlibrary.org/search?title=Foundation+Series&author=Isaac+Asimov",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Literature",
+      "title_language": "en",
+      "access_label": "Find editions",
+      "access_note": "Search by title and author; exact edition not yet verified."
+    },
+    {
+      "title": "Nineteen Eighty-Four",
+      "author": "George Orwell",
+      "url": "https://openlibrary.org/search?title=Nineteen+Eighty-Four&author=George+Orwell",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Literature",
+      "title_language": "en",
+      "access_label": "Find editions",
+      "access_note": "Search by title and author; exact edition not yet verified.",
       "aliases": [
-        "War and Peace",
-        "戰爭與和平",
-        "战争与和平",
-        "Lev Tolstoy",
-        "Лев Толстой"
-      ],
+        "1984"
+      ]
+    },
+    {
+      "title": "Animal Farm",
+      "author": "George Orwell",
+      "url": "https://openlibrary.org/works/OL1168007W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Literature",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "Blood Meridian",
+      "author": "Cormac McCarthy",
+      "url": "https://openlibrary.org/works/OL40879W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Literature",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "The Waste Land",
+      "author": "T. S. Eliot",
+      "url": "https://www.gutenberg.org/ebooks/1321",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Literature",
+      "title_language": "en",
+      "access_label": "Free text · Project Gutenberg"
+    },
+    {
+      "title": "Adventures of Huckleberry Finn",
+      "author": "Mark Twain",
+      "url": "https://www.gutenberg.org/ebooks/76",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Literature",
+      "title_language": "en",
+      "access_label": "Free text · Project Gutenberg"
+    },
+    {
+      "title": "The Sound and the Fury",
+      "author": "William Faulkner",
+      "url": "https://openlibrary.org/works/OL82870W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Literature",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "Fahrenheit 451",
+      "author": "Ray Bradbury",
+      "url": "https://openlibrary.org/works/OL103123W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Literature",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "Starship Troopers",
+      "author": "Robert A. Heinlein",
+      "url": "https://openlibrary.org/works/OL59740W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Literature",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "The Moon Is a Harsh Mistress",
+      "author": "Robert A. Heinlein",
+      "url": "https://openlibrary.org/works/OL59704W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Literature",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "The Three-Body Problem Trilogy",
+      "author": "Liu Cixin",
+      "url": "https://openlibrary.org/search?title=The+Three-Body+Problem+Trilogy&author=Liu+Cixin",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Literature",
+      "title_language": "en",
+      "access_label": "Find editions",
+      "access_note": "Search by title and author; exact edition not yet verified."
+    },
+    {
+      "title": "Gravity’s Rainbow",
+      "author": "Thomas Pynchon",
+      "url": "https://openlibrary.org/works/OL2636675W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Literature",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "Childhood’s End",
+      "author": "Arthur C. Clarke",
+      "url": "https://openlibrary.org/works/OL17415W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Literature",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "The Art of War",
+      "author": "Sun Tzu",
+      "url": "https://www.gutenberg.org/ebooks/132",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "History and World Affairs",
+      "title_language": "en",
+      "access_label": "Free text · Project Gutenberg"
+    },
+    {
+      "title": "The Histories",
+      "author": "Herodotus",
+      "url": "https://openlibrary.org/works/OL15678067W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "History and World Affairs",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "History of the Peloponnesian War",
+      "author": "Thucydides",
+      "url": "https://openlibrary.org/works/OL762888W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "History and World Affairs",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "Augustus: The Life of Rome’s First Emperor",
+      "author": "Anthony Everitt",
+      "url": "https://openlibrary.org/search?title=Augustus%3A+The+Life+of+Rome%E2%80%99s+First+Emperor&author=Anthony+Everitt",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "History and World Affairs",
+      "title_language": "en",
+      "access_label": "Find editions",
+      "access_note": "Search by title and author; exact edition not yet verified."
+    },
+    {
+      "title": "On Grand Strategy",
+      "author": "John Lewis Gaddis",
+      "url": "https://openlibrary.org/works/OL19742371W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "History and World Affairs",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "On the Origins of War and the Preservation of Peace",
+      "author": "Donald Kagan",
+      "url": "https://openlibrary.org/works/OL1939105W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "History and World Affairs",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "A Peace to End All Peace",
+      "author": "David Fromkin",
+      "url": "https://openlibrary.org/works/OL466594W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "History and World Affairs",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "Special Providence",
+      "author": "Walter Russell Mead",
+      "url": "https://openlibrary.org/works/OL5274473W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "History and World Affairs",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "Diplomacy",
+      "author": "Henry Kissinger",
+      "url": "https://openlibrary.org/works/OL1967243W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "History and World Affairs",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "A World Restored",
+      "author": "Henry Kissinger",
+      "url": "https://openlibrary.org/search?title=A+World+Restored&author=Henry+Kissinger",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "History and World Affairs",
+      "title_language": "en",
+      "access_label": "Find editions",
+      "access_note": "Search by title and author; exact edition not yet verified."
+    },
+    {
+      "title": "Leadership",
+      "author": "Henry Kissinger",
+      "url": "https://openlibrary.org/works/OL25348188W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "History and World Affairs",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "The Clash of Civilizations and the Remaking of World Order",
+      "author": "Samuel P. Huntington",
+      "url": "https://openlibrary.org/works/OL3289930W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "History and World Affairs",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "Troublesome Young Men",
+      "author": "Lynne Olson",
+      "url": "https://openlibrary.org/works/OL5961064W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "History and World Affairs",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "Modern Times",
+      "author": "Paul Johnson",
+      "url": "https://openlibrary.org/works/OL14927156W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "History and World Affairs",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "The Best and the Brightest",
+      "author": "David Halberstam",
+      "url": "https://openlibrary.org/works/OL109599W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "History and World Affairs",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "From Dawn to Decadence",
+      "author": "Jacques Barzun",
+      "url": "https://openlibrary.org/works/OL262946W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "History and World Affairs",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "Absolute Destruction",
+      "author": "Isabel V. Hull",
+      "url": "https://openlibrary.org/works/OL2945418W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "History and World Affairs",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "The Cognitive Challenge of War",
+      "author": "Peter Paret",
+      "url": "https://openlibrary.org/works/OL3357599W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "History and World Affairs",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "Arms and Influence",
+      "author": "Thomas C. Schelling",
+      "url": "https://openlibrary.org/works/OL2259854W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "History and World Affairs",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "The Air Campaign",
+      "author": "John A. Warden III",
+      "url": "https://openlibrary.org/works/OL285798W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "History and World Affairs",
+      "title_language": "en",
+      "access_label": "Library editions",
+      "edition_preference": "Revised edition"
+    },
+    {
+      "title": "The Influence of Sea Power upon History",
+      "author": "Alfred Thayer Mahan",
+      "url": "https://openlibrary.org/works/OL25676W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "History and World Affairs",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "The Wooden World: An Anatomy of the Georgian Navy",
+      "author": "N. A. M. Rodger",
+      "url": "https://openlibrary.org/search?title=The+Wooden+World%3A+An+Anatomy+of+the+Georgian+Navy&author=N.+A.+M.+Rodger",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "History and World Affairs",
+      "title_language": "en",
+      "access_label": "Find editions",
+      "access_note": "Search by title and author; exact edition not yet verified."
+    },
+    {
+      "title": "The Prince",
+      "author": "Niccolò Machiavelli",
+      "url": "https://www.gutenberg.org/ebooks/1232",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Politics and Society",
+      "title_language": "en",
+      "access_label": "Free text · Project Gutenberg"
+    },
+    {
+      "title": "Discourses on Livy",
+      "author": "Niccolò Machiavelli",
+      "url": "https://openlibrary.org/works/OL1089260W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Politics and Society",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "Political Writings",
+      "author": "Immanuel Kant",
+      "url": "https://openlibrary.org/works/OL99798W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Politics and Society",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "Reflections on the Revolution in France",
+      "author": "Edmund Burke",
+      "url": "https://openlibrary.org/works/OL843379W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Politics and Society",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "The Wealth of Nations",
+      "author": "Adam Smith",
+      "url": "https://openlibrary.org/works/OL76827W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Politics and Society",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "Democracy in America",
+      "author": "Alexis de Tocqueville",
+      "url": "https://openlibrary.org/works/OL32342092W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Politics and Society",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "The Marx-Engels Reader",
+      "author": "Karl Marx & Friedrich Engels, edited by Robert C. Tucker",
+      "url": "https://openlibrary.org/works/OL15162538W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Politics and Society",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "The Flight of the Intellectuals",
+      "author": "Paul Berman",
+      "url": "https://openlibrary.org/works/OL2938694W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Politics and Society",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "Plunkitt of Tammany Hall",
+      "author": "William L. Riordon",
+      "url": "https://openlibrary.org/works/OL4326341W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Politics and Society",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "Why Trilling Matters",
+      "author": "Adam Kirsch",
+      "url": "https://openlibrary.org/works/OL21480486W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Politics and Society",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "On Settler Colonialism",
+      "author": "Adam Kirsch",
+      "url": "https://openlibrary.org/works/OL38122081W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Politics and Society",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "The Origins of Totalitarianism",
+      "author": "Hannah Arendt",
+      "url": "https://openlibrary.org/works/OL10460640W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Politics and Society",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "Neoconservatism: The Autobiography of an Idea",
+      "author": "Irving Kristol",
+      "url": "https://openlibrary.org/search?title=Neoconservatism%3A+The+Autobiography+of+an+Idea&author=Irving+Kristol",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Politics and Society",
+      "title_language": "en",
+      "access_label": "Find editions",
+      "access_note": "Search by title and author; exact edition not yet verified."
+    },
+    {
+      "title": "The Conservative Mind",
+      "author": "Russell Kirk",
+      "url": "https://openlibrary.org/works/OL2681474W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Politics and Society",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "The Republic",
+      "author": "Plato",
+      "url": "https://www.gutenberg.org/ebooks/1497",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Religion and Philosophy",
+      "title_language": "en",
+      "access_label": "Free text · Project Gutenberg"
+    },
+    {
+      "title": "Politics",
+      "author": "Aristotle",
+      "url": "https://openlibrary.org/works/OL41438445W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Religion and Philosophy",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "The Oresteia",
+      "author": "Aeschylus",
+      "url": "https://openlibrary.org/works/OL20179028W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Religion and Philosophy",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "City of God",
+      "author": "Augustine",
+      "url": "https://openlibrary.org/works/OL7979845W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Religion and Philosophy",
+      "title_language": "en",
+      "access_label": "Library editions",
+      "reading_scope": "Selections"
+    },
+    {
+      "title": "The Divine Comedy",
+      "author": "Dante Alighieri",
+      "url": "https://openlibrary.org/search?title=The+Divine+Comedy&author=Dante+Alighieri",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Religion and Philosophy",
+      "title_language": "en",
+      "access_label": "Find editions",
+      "access_note": "Search by title and author; exact edition not yet verified."
+    },
+    {
+      "title": "Institutes of the Christian Religion",
+      "author": "John Calvin, translated by Henry Beveridge",
+      "url": "https://openlibrary.org/search?title=Institutes+of+the+Christian+Religion&author=John+Calvin%2C+translated+by+Henry+Beveridge",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Religion and Philosophy",
+      "title_language": "en",
+      "access_label": "Find editions",
+      "access_note": "Search by title and author; exact edition not yet verified.",
+      "edition_preference": "Henry Beveridge translation"
+    },
+    {
+      "title": "Leviathan",
+      "author": "Thomas Hobbes",
+      "url": "https://www.gutenberg.org/ebooks/3207",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Religion and Philosophy",
+      "title_language": "en",
+      "access_label": "Free text · Project Gutenberg"
+    },
+    {
+      "title": "The Spirit of the Laws",
+      "author": "Montesquieu",
+      "url": "https://openlibrary.org/search?title=The+Spirit+of+the+Laws&author=Montesquieu",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Religion and Philosophy",
+      "title_language": "en",
+      "access_label": "Find editions",
+      "access_note": "Search by title and author; exact edition not yet verified."
+    },
+    {
+      "title": "The Social Contract",
+      "author": "Jean-Jacques Rousseau",
+      "url": "https://openlibrary.org/works/OL80731W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Religion and Philosophy",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "Candide",
+      "author": "Voltaire",
+      "url": "https://openlibrary.org/works/OL100672W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Religion and Philosophy",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "On Liberty",
+      "author": "John Stuart Mill",
+      "url": "https://openlibrary.org/works/OL1068091W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Religion and Philosophy",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "The Philosophy of History",
+      "author": "Georg Wilhelm Friedrich Hegel",
+      "url": "https://openlibrary.org/works/OL678551W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Religion and Philosophy",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "On the Genealogy of Morals",
+      "author": "Friedrich Nietzsche",
+      "url": "https://openlibrary.org/search?title=On+the+Genealogy+of+Morals&author=Friedrich+Nietzsche",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Religion and Philosophy",
+      "title_language": "en",
+      "access_label": "Find editions",
+      "access_note": "Search by title and author; exact edition not yet verified."
+    },
+    {
+      "title": "Man’s Search for Meaning",
+      "author": "Viktor E. Frankl",
+      "url": "https://openlibrary.org/search?title=Man%E2%80%99s+Search+for+Meaning&author=Viktor+E.+Frankl",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Religion and Philosophy",
+      "title_language": "en",
+      "access_label": "Find editions",
+      "access_note": "Search by title and author; exact edition not yet verified."
+    },
+    {
+      "title": "The World of Yesterday",
+      "author": "Stefan Zweig",
+      "url": "https://openlibrary.org/works/OL15828959W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Biography and Memoir",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "Making It",
+      "author": "Norman Podhoretz",
+      "url": "https://openlibrary.org/works/OL892070W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Biography and Memoir",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "Storm of Steel",
+      "author": "Ernst Jünger",
+      "url": "https://openlibrary.org/works/OL7967161W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Biography and Memoir",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "Essays",
+      "author": "Michel de Montaigne",
+      "url": "https://openlibrary.org/works/OL1086528W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Essays",
+      "title_language": "en",
+      "access_label": "Library editions",
+      "reading_scope": "Selections"
+    },
+    {
+      "title": "The Proper Study of Mankind",
+      "author": "Isaiah Berlin",
+      "url": "https://openlibrary.org/works/OL930388W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Essays",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "The Irony of American History",
+      "author": "Reinhold Niebuhr",
+      "url": "https://openlibrary.org/works/OL1176540W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Essays",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "The Liberal Imagination",
+      "author": "Lionel Trilling",
+      "url": "https://openlibrary.org/works/OL76871W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Essays",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "Radical Chic & Mau-Mauing the Flak Catchers",
+      "author": "Tom Wolfe",
+      "url": "https://openlibrary.org/works/OL1925473W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Essays",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "Common Sense",
+      "author": "Thomas Paine",
+      "url": "https://www.gutenberg.org/ebooks/147",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Essays",
+      "title_language": "en",
+      "access_label": "Free text · Project Gutenberg"
+    },
+    {
+      "title": "Consider the Lobster",
+      "author": "David Foster Wallace",
+      "url": "https://openlibrary.org/works/OL2943594W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Essays",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "A Supposedly Fun Thing I’ll Never Do Again",
+      "author": "David Foster Wallace",
+      "url": "https://openlibrary.org/works/OL2943597W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Essays",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "Complete Stories",
+      "author": "Kurt Vonnegut",
+      "url": "https://openlibrary.org/works/OL19721194W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Essays",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "What Is to Be Done?",
+      "author": "Vladimir Lenin",
+      "url": "https://openlibrary.org/works/OL40193982W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Essays",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "What Is the Third Estate?",
+      "author": "Emmanuel Joseph Sieyès",
+      "url": "https://openlibrary.org/works/OL12940308W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Essays",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "Capitalism and Freedom",
+      "author": "Milton Friedman",
+      "url": "https://openlibrary.org/works/OL2747782W",
+      "format": "books",
+      "date": "2026-12-26",
+      "reading_group": "Essays",
+      "title_language": "en",
+      "access_label": "Library editions"
+    },
+    {
+      "title": "臺北人",
+      "author": "白先勇",
+      "url": "https://www.books.com.tw/products/0010905533",
+      "format": "books",
+      "date": "2026-10-15",
+      "title_language": "zh-Hant"
+    },
+    {
+      "title": "Distributional Reinforcement Learning",
+      "author": "Marc G. Bellemare, Will Dabney & Mark Rowland",
+      "url": "https://www.distributional-rl.org/",
+      "format": "books",
+      "date": "2026-10-15",
+      "year": 2023,
+      "title_language": "en"
+    },
+    {
+      "title": "Neither Here nor There: Travels in Europe",
+      "author": "Bill Bryson",
+      "year": 1991,
+      "title_language": "en",
+      "url": "https://openlibrary.org/works/OL74125W",
+      "format": "books",
+      "date": "2026-10-16",
+      "access_label": "Library editions",
+      "access_note": "Open Library lists editions and reading options. Borrowing requires an account and depends on edition availability.",
+      "previous_url": "https://www.penguin.com.au/books/neither-here-nor-there-9781784161828",
+      "access_checked": "2026-10-21"
+    },
+    {
+      "title": "Septologien",
+      "author": "Jon Fosse",
+      "year": "2019–2021",
+      "title_language": "nn",
+      "url": "https://fitzcarraldoeditions.com/books/septology/",
+      "format": "books",
+      "date": "2026-10-16",
+      "aliases": [
+        "Septology",
+        "七部曲"
+      ]
+    },
+    {
+      "title": "Det er Ales",
+      "author": "Jon Fosse",
+      "year": 2004,
+      "title_language": "nn",
+      "url": "https://fitzcarraldoeditions.com/books/aliss-at-the-fire/",
+      "format": "books",
+      "date": "2026-10-16",
+      "aliases": [
+        "Aliss at the Fire"
+      ]
+    },
+    {
+      "title": "Broken China: How the Economic Miracle Shattered and What it Means for the World",
+      "author": "Logan Wright",
+      "year": 2026,
+      "title_language": "en",
+      "url": "https://www.wiley-vch.de/en?isbn=9781509570676&option=com_eshop&title=Broken+China&view=product",
       "format": "books",
       "date": "2026-10-16"
     },
@@ -476,15 +1340,6 @@
       ],
       "format": "books",
       "date": "2026-10-16"
-    },
-    {
-      "title": "Understanding Deep Learning",
-      "author": "Simon J. D. Prince",
-      "url": "https://udlbook.github.io/udlbook/",
-      "format": "books",
-      "date": "2026-10-15",
-      "year": 2023,
-      "title_language": "en"
     },
     {
       "title": "Die Gesellschaft der Singularitäten: Zum Strukturwandel der Moderne",
@@ -873,16 +1728,16 @@
     {
       "title": "OpenAlternative",
       "url": "https://openalternative.co/",
-      "format": "design",
-      "topic": "Design Galleries",
+      "format": "build",
+      "topic": "Tool directories",
       "date": "2026-10-15",
       "source": "https://www.designeer.xyz/"
     },
     {
       "title": "Everywhere Tools",
       "url": "https://everywhere.tools/",
-      "format": "design",
-      "topic": "Design Galleries",
+      "format": "build",
+      "topic": "Tool directories",
       "date": "2026-10-15",
       "source": "https://www.designeer.xyz/"
     },
@@ -1081,7 +1936,7 @@
     {
       "title": "Uiuno",
       "url": "https://uiuno.com/",
-      "format": "design",
+      "format": "build",
       "topic": "Component Libraries",
       "date": "2026-10-15",
       "source": "https://www.designeer.xyz/"
@@ -1217,7 +2072,7 @@
     {
       "title": "Open Design",
       "url": "https://open-design.ai/",
-      "format": "design",
+      "format": "build",
       "topic": "Agents & MCP",
       "date": "2026-10-15",
       "source": "https://www.designeer.xyz/"
@@ -1257,7 +2112,7 @@
     {
       "title": "HyperFrames",
       "url": "https://www.hyperframes.dev/",
-      "format": "design",
+      "format": "build",
       "topic": "Agents & MCP",
       "date": "2026-10-15",
       "source": "https://www.designeer.xyz/"
@@ -1297,7 +2152,7 @@
     {
       "title": "Scira",
       "url": "https://scira.ai/",
-      "format": "design",
+      "format": "build",
       "topic": "Agents & MCP",
       "date": "2026-10-15",
       "source": "https://www.designeer.xyz/"
@@ -1353,7 +2208,7 @@
     {
       "title": "Spline",
       "url": "https://spline.design/",
-      "format": "design",
+      "format": "build",
       "topic": "Interface Design",
       "date": "2026-10-15",
       "source": "https://www.designeer.xyz/"
@@ -1385,7 +2240,7 @@
     {
       "title": "Wakamai Fondue",
       "url": "https://wakamaifondue.com/",
-      "format": "design",
+      "format": "build",
       "topic": "Type",
       "date": "2026-10-15",
       "source": "https://www.designeer.xyz/"
@@ -1409,7 +2264,7 @@
     {
       "title": "OKLCH",
       "url": "https://oklch.com/",
-      "format": "design",
+      "format": "build",
       "topic": "Color",
       "date": "2026-10-15",
       "source": "https://www.designeer.xyz/"
@@ -1417,7 +2272,7 @@
     {
       "title": "Color.review",
       "url": "https://color.review/",
-      "format": "design",
+      "format": "build",
       "topic": "Color",
       "date": "2026-10-15",
       "source": "https://www.designeer.xyz/"
@@ -1433,7 +2288,7 @@
     {
       "title": "Blender",
       "url": "https://blender.org/",
-      "format": "design",
+      "format": "build",
       "topic": "3D",
       "date": "2026-10-15",
       "source": "https://www.designeer.xyz/"
@@ -1537,7 +2392,7 @@
     {
       "title": "Playgrnd",
       "url": "https://www.playgrnd.tools/",
-      "format": "design",
+      "format": "build",
       "topic": "Utilities",
       "date": "2026-10-15",
       "source": "https://www.designeer.xyz/"
@@ -1561,7 +2416,7 @@
     {
       "title": "ASCII (Kracked Devs)",
       "url": "https://ascii.krackeddevs.com/",
-      "format": "design",
+      "format": "build",
       "topic": "Utilities",
       "date": "2026-10-15",
       "source": "https://www.designeer.xyz/"
@@ -1569,7 +2424,7 @@
     {
       "title": "Dither Lab",
       "url": "https://literate-enigma-snowy.vercel.app/",
-      "format": "design",
+      "format": "build",
       "topic": "Utilities",
       "date": "2026-10-15",
       "source": "https://www.designeer.xyz/"
@@ -1577,7 +2432,7 @@
     {
       "title": "Tooooools",
       "url": "https://www.tooooools.app/",
-      "format": "design",
+      "format": "build",
       "topic": "Utilities",
       "date": "2026-10-15",
       "source": "https://www.designeer.xyz/"
@@ -1593,7 +2448,7 @@
     {
       "title": "Mesurer",
       "url": "https://mesurer.dev/",
-      "format": "design",
+      "format": "build",
       "topic": "Utilities",
       "date": "2026-10-15",
       "source": "https://www.designeer.xyz/"
@@ -1633,7 +2488,7 @@
     {
       "title": "ASCII Studio",
       "url": "https://www.asciistudio.space/",
-      "format": "design",
+      "format": "build",
       "topic": "Utilities",
       "date": "2026-10-15",
       "source": "https://www.designeer.xyz/"
@@ -1641,7 +2496,7 @@
     {
       "title": "Rynix Studio",
       "url": "https://studio.rynix.in/edit",
-      "format": "design",
+      "format": "build",
       "topic": "Utilities",
       "date": "2026-10-15",
       "source": "https://www.designeer.xyz/"
@@ -1657,7 +2512,7 @@
     {
       "title": "Screenshot Studio",
       "url": "https://www.screenshot-studio.com/",
-      "format": "design",
+      "format": "build",
       "topic": "Utilities",
       "date": "2026-10-15",
       "source": "https://www.designeer.xyz/"
@@ -1665,7 +2520,7 @@
     {
       "title": "Raycast",
       "url": "https://raycast.com/",
-      "format": "design",
+      "format": "build",
       "topic": "Desktop",
       "date": "2026-10-15",
       "source": "https://www.designeer.xyz/"
@@ -1689,7 +2544,7 @@
     {
       "title": "Granola",
       "url": "https://granola.ai/",
-      "format": "design",
+      "format": "build",
       "topic": "Desktop",
       "date": "2026-10-15",
       "source": "https://www.designeer.xyz/"
@@ -1697,7 +2552,7 @@
     {
       "title": "LocalSend",
       "url": "https://localsend.org/",
-      "format": "design",
+      "format": "build",
       "topic": "Desktop",
       "date": "2026-10-15",
       "source": "https://www.designeer.xyz/"
@@ -1705,7 +2560,7 @@
     {
       "title": "Supaste",
       "url": "https://supaste.com/",
-      "format": "design",
+      "format": "build",
       "topic": "Desktop",
       "date": "2026-10-15",
       "source": "https://www.designeer.xyz/"
@@ -1713,7 +2568,7 @@
     {
       "title": "Zen Browser",
       "url": "https://zen-browser.app/",
-      "format": "design",
+      "format": "build",
       "topic": "Desktop",
       "date": "2026-10-15",
       "source": "https://www.designeer.xyz/"
@@ -1721,7 +2576,7 @@
     {
       "title": "Screen Studio",
       "url": "https://screen.studio/",
-      "format": "design",
+      "format": "build",
       "topic": "Video & Capture",
       "date": "2026-10-15",
       "source": "https://www.designeer.xyz/"
@@ -1737,7 +2592,7 @@
     {
       "title": "DaVinci Resolve",
       "url": "https://www.blackmagicdesign.com/products/davinciresolve",
-      "format": "design",
+      "format": "build",
       "topic": "Video & Capture",
       "date": "2026-10-15",
       "source": "https://www.designeer.xyz/"
@@ -1745,7 +2600,7 @@
     {
       "title": "Descript",
       "url": "https://descript.com/",
-      "format": "design",
+      "format": "build",
       "topic": "Video & Capture",
       "date": "2026-10-15",
       "source": "https://www.designeer.xyz/"
@@ -1753,7 +2608,7 @@
     {
       "title": "Gifski",
       "url": "https://gif.ski/",
-      "format": "design",
+      "format": "build",
       "topic": "Video & Capture",
       "date": "2026-10-15",
       "source": "https://www.designeer.xyz/"
@@ -1769,7 +2624,7 @@
     {
       "title": "Recordly",
       "url": "https://recordly.dev/",
-      "format": "design",
+      "format": "build",
       "topic": "Video & Capture",
       "date": "2026-10-15",
       "source": "https://www.designeer.xyz/"
@@ -1777,7 +2632,7 @@
     {
       "title": "tldraw",
       "url": "https://tldraw.com/",
-      "format": "design",
+      "format": "build",
       "topic": "Whiteboard",
       "date": "2026-10-15",
       "source": "https://www.designeer.xyz/"
@@ -1785,7 +2640,7 @@
     {
       "title": "Excalidraw",
       "url": "https://excalidraw.com/",
-      "format": "design",
+      "format": "build",
       "topic": "Whiteboard",
       "date": "2026-10-15",
       "source": "https://www.designeer.xyz/"
@@ -1793,8 +2648,8 @@
     {
       "title": "Obsidian",
       "url": "https://obsidian.md/",
-      "format": "design",
-      "topic": "Whiteboard",
+      "format": "build",
+      "topic": "Notes & knowledge management",
       "date": "2026-10-15",
       "source": "https://www.designeer.xyz/"
     },
@@ -1919,33 +2774,6 @@
         "悠悠歲月",
         "悠悠岁月"
       ]
-    },
-    {
-      "title": "Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow, 3rd Edition",
-      "author": "Aurélien Géron",
-      "url": "https://www.oreilly.com/library/view/hands-on-machine-learning/9781098125967/",
-      "format": "books",
-      "date": "2026-10-15",
-      "year": 2022,
-      "title_language": "en"
-    },
-    {
-      "title": "Los detectives salvajes",
-      "author": "Roberto Bolaño",
-      "year": 1998,
-      "title_language": "es",
-      "url": "https://openlibrary.org/works/OL712032W",
-      "format": "books",
-      "date": "2026-10-16",
-      "aliases": [
-        "The Savage Detectives",
-        "荒野偵探",
-        "荒野侦探"
-      ],
-      "access_label": "Library editions",
-      "access_note": "Open Library lists editions and reading options. Borrowing requires an account and depends on edition availability.",
-      "previous_url": "https://www.anagrama-ed.es/libro/narrativas-hispanicas/los-detectives-salvajes/9788433910868/NH_256",
-      "access_checked": "2026-10-21"
     },
     {
       "title": "Dithering — Part 1",
@@ -3777,6 +4605,62 @@
       "date": "2026-11-06"
     },
     {
+      "title": "ISS Tracker",
+      "url": "https://isstracker.space/",
+      "topic": "Space · Live tracking",
+      "note": "Track the International Space Station and find visible passes.",
+      "format": "explore",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "tree.fm",
+      "url": "https://tree.fm/",
+      "topic": "Nature · Soundscapes",
+      "note": "Listen to field recordings of forests around the world.",
+      "format": "explore",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Stuff in Space",
+      "url": "https://stuffin.space/",
+      "topic": "Space · Orbital map",
+      "note": "Explore an orbital map of satellites and space debris. Site availability could not be confirmed when added.",
+      "format": "explore",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Rainy Mood",
+      "url": "https://www.rainymood.com/",
+      "topic": "Nature · Soundscapes",
+      "note": "An ambient rain soundscape for listening and unwinding.",
+      "format": "explore",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Virtual Railfan",
+      "url": "https://virtualrailfan.com/",
+      "topic": "Transport · Live cameras",
+      "note": "Watch railway activity through a network of live train cameras.",
+      "format": "explore",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Virtual Cave Tour — Ogof Ffynnon Ddu",
+      "url": "https://www.ogof.net/",
+      "topic": "Nature · Virtual tour",
+      "note": "Explore the passages, waterfalls, and formations of a cave system in South Wales.",
+      "format": "explore",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "Lightning Maps",
+      "url": "https://www.lightningmaps.org/",
+      "topic": "Weather · Live map",
+      "note": "Explore lightning detections on a real-time map.",
+      "format": "explore",
+      "date": "2026-12-26"
+    },
+    {
       "title": "臺北狂飆",
       "creator": "TAIPEI RUSH",
       "title_language": "zh-Hant",
@@ -3848,6 +4732,19 @@
       "date": "2026-10-21"
     },
     {
+      "title": "オーケストラで好きなときにシンバルを鳴らそう",
+      "creator": "奇妙な美術館",
+      "url": "https://kimyou-museum.com/cymbal/",
+      "format": "game",
+      "date": "2026-12-26",
+      "title_language": "ja",
+      "aliases": [
+        "Cymbal",
+        "Orchestra cymbal",
+        "交響樂團鈸"
+      ]
+    },
+    {
       "date": "2026-10-15",
       "format": "books",
       "title": "A Promised Land",
@@ -3866,20 +4763,6 @@
       "year": 2019,
       "source": "https://www.floguo.com/books",
       "title_language": "en"
-    },
-    {
-      "date": "2026-10-15",
-      "format": "books",
-      "title": "A Year with Swollen Appendices",
-      "url": "https://openlibrary.org/works/OL772381W",
-      "author": "Brian Eno",
-      "year": 1996,
-      "source": "https://www.floguo.com/books",
-      "title_language": "en",
-      "access_label": "Library editions",
-      "access_note": "Open Library lists editions and reading options. Borrowing requires an account and depends on edition availability.",
-      "previous_url": "https://www.floguo.com/books/a-year-with-swollen-appendices",
-      "access_checked": "2026-10-21"
     },
     {
       "date": "2026-10-15",
@@ -4411,15 +5294,6 @@
       "url": "https://www.agentation.com/"
     },
     {
-      "title": "Designing Machine Learning Systems",
-      "author": "Chip Huyen",
-      "url": "https://www.oreilly.com/library/view/designing-machine-learning-systems/9781098107956/",
-      "format": "books",
-      "date": "2026-10-15",
-      "year": 2022,
-      "title_language": "en"
-    },
-    {
       "date": "2026-07-12",
       "format": "build",
       "title": "emilkowalski/skills",
@@ -4445,7 +5319,7 @@
     },
     {
       "date": "2026-03-27",
-      "format": "design",
+      "format": "build",
       "title": "shadowLab",
       "url": "https://shadowlab.mocarski.design/"
     },
@@ -4555,6 +5429,89 @@
       "date": "2026-10-21",
       "topic": "Science · Research news",
       "note": "Research news across science, health, technology, and the environment, with references to underlying studies."
+    },
+    {
+      "title": "Ninety-Five Theses",
+      "author": "Martin Luther",
+      "url": "https://editions.mml.ox.ac.uk/editions/luther-95-theses/",
+      "format": "read",
+      "date": "2026-12-26",
+      "reading_group": "Religion and Philosophy",
+      "title_language": "en",
+      "topic": "Martin Luther · Theses"
+    },
+    {
+      "title": "Politics as a Vocation",
+      "author": "Max Weber",
+      "url": "https://openlibrary.org/works/OL1362868W",
+      "format": "read",
+      "date": "2026-12-26",
+      "reading_group": "Religion and Philosophy",
+      "title_language": "en",
+      "access_label": "Library editions",
+      "topic": "Max Weber · Lecture"
+    },
+    {
+      "title": "What to the Slave Is the Fourth of July?",
+      "author": "Frederick Douglass",
+      "url": "https://constudies.nd.edu/assets/643693/12_douglass_what_to_the_slave_is_the_fourth_of_july_1852_.pdf",
+      "format": "read",
+      "date": "2026-12-26",
+      "reading_group": "Essays",
+      "title_language": "en",
+      "topic": "Frederick Douglass · Speech"
+    },
+    {
+      "title": "The Geographical Pivot of History",
+      "author": "Halford J. Mackinder",
+      "url": "https://ondisc.nd.edu/assets/422105/mackinder_1904_heartland_article_17_pages.pdf",
+      "format": "read",
+      "date": "2026-12-26",
+      "reading_group": "Essays",
+      "title_language": "en",
+      "topic": "Halford J. Mackinder · Essay"
+    },
+    {
+      "title": "The Sources of Soviet Conduct",
+      "author": "George F. Kennan",
+      "url": "https://www.cfr.org/education/learn/resource-collections/primary-sources-cold-war/george-kennan-the-sources-of-soviet-conduct-foreign-affairs-1947",
+      "format": "read",
+      "date": "2026-12-26",
+      "reading_group": "Essays",
+      "title_language": "en",
+      "topic": "George F. Kennan · Essay · X Article"
+    },
+    {
+      "title": "The End of History?",
+      "author": "Francis Fukuyama",
+      "url": "https://www.jstor.org/stable/24027184",
+      "format": "read",
+      "date": "2026-12-26",
+      "reading_group": "Essays",
+      "title_language": "en",
+      "reading_scope": "1989 essay, not The End of History and the Last Man",
+      "topic": "Francis Fukuyama · Essay · 1989"
+    },
+    {
+      "title": "The American Crisis, No. 1",
+      "author": "Thomas Paine",
+      "url": "https://www.gutenberg.org/ebooks/3741",
+      "format": "read",
+      "date": "2026-12-26",
+      "reading_group": "Essays",
+      "title_language": "en",
+      "reading_scope": "No. 1",
+      "topic": "Thomas Paine · Essay"
+    },
+    {
+      "title": "The Inner Ring",
+      "author": "C. S. Lewis",
+      "url": "https://www.lewissociety.org/innerring/",
+      "format": "read",
+      "date": "2026-12-26",
+      "reading_group": "Essays",
+      "title_language": "en",
+      "topic": "C. S. Lewis · Lecture"
     },
     {
       "date": "2026-03-10",
@@ -4676,6 +5633,57 @@
       "access_note": "Project Gutenberg: read online or download.",
       "previous_url": "https://www.penguinrandomhouse.com/books/241840/the-brothers-karamazov-by-fyodor-dostoevsky-translated-by-richard-pevear-and-larissa-volokhonsky-introduction-by-malcolm-jones/",
       "access_checked": "2026-10-21"
+    },
+    {
+      "title": "The Founders",
+      "author": "Jimmy Soni",
+      "year": 2022,
+      "url": "https://www.goodbooks.io/books/the-founders",
+      "format": "books",
+      "date": "2026-10-19",
+      "title_language": "en"
+    },
+    {
+      "title": "The History of the Decline and Fall of the Roman Empire",
+      "author": "Edward Gibbon",
+      "url": "https://www.gutenberg.org/ebooks/25717",
+      "format": "books",
+      "title_language": "en",
+      "aliases": [
+        "罗马帝国衰亡史",
+        "羅馬帝國衰亡史",
+        "吉本"
+      ],
+      "date": "2026-10-18",
+      "access_label": "Free text · all six volumes",
+      "access_note": "Project Gutenberg: read online or download.",
+      "previous_url": "https://www.penguinrandomhouse.com/books/213088/the-decline-and-fall-of-the-roman-empire-volumes-1-to-6-by-edward-gibbon-introduction-by-hugh-trevor-roper/",
+      "access_checked": "2026-10-21"
+    },
+    {
+      "date": "2026-10-15",
+      "format": "books",
+      "title": "The Scaling Era",
+      "url": "https://www.floguo.com/books/the-scaling-era",
+      "author": "Dwarkesh Patel with Gavin Leech",
+      "year": 2025,
+      "source": "https://www.floguo.com/books",
+      "title_language": "en"
+    },
+    {
+      "title": "看见",
+      "author": "柴静",
+      "year": 2013,
+      "url": "https://books.google.com/books?id=2378lgEACAAJ",
+      "format": "books",
+      "date": "2026-10-16",
+      "title_language": "zh-Hans",
+      "aliases": [
+        "看見",
+        "柴靜",
+        "Chai Jing",
+        "Seeing"
+      ]
     }
   ],
   "sources": [
